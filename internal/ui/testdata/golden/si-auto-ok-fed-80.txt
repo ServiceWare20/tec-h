@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  ╭─ Question from Jitter sorter on devbox ──────────────────────────────────╮  
+  │ Push                                                  3 of 3  one choice │  
+  │ Push after?                                                              │  
+  │                                                                          │  
+  │ ✓ Yes                                                                    │  
+  │   No                                                                     │  
+  │   Other: type an answer                                                  │  
+  │                                                                          │  
+  │   Send answers                                                / Sending… │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ devbox │ Signed in to T3 for 30 days                                           
+ j/k move  enter send  tab next question  w answer in T3  esc close  ? help     

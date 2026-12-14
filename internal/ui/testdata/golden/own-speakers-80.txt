@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ✓ done  claude:work · opus-5-5        0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── you · 17:53 ───────────────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Add a retry to the invoice sync.           │
+│ GAMMA        ~/GAMMA       1 ││ ── claude:work · 17:53 ───────────────────── │
+│ Gull         ~/W/G/Gull   17 ││   Added a retry with backoff in sync.go.     │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✓ Add retry to the invo… now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✓ done                
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

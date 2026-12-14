@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮╭─ [4] T3 CLI Availability ──────────────────────────────────────────────────────╮╭─ [a] Agents ───────────────────────────────────────╮
+│›● this Mac                                         reachable ││ ✢ Working…  claudeAgent · opus-5-5                              checked 0s ago ││ Agent tree unavailable.                            │
+╰──────────────────────────────────────────────────────────────╯├────────────────────────────────────────────────────────────────────────────────┤│ local answered: unknown verb agents                │
+╭─ [2] Projects  4 ────────────────────────────────────────────╮│ Start of chat                                                                  ││ local runs an older tec-h. Install the new one     │
+│›No project            ~/.t3/scratch                  27  now ││ ── claudeAgent · 17:51 ─────────────────────────────────────────────────────── ││ there; this pane tries again every 10 s.           │
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││   Accepted and stored. Starting layout phase 2 for the user schedules in       ││                                                    │
+│ GAMMA                 ~/GAMMA                         1  19h ││   sequence.                                                                    ││                                                    │
+│ Gull                  ~/Work/GitHub_Repo/Gull        17   1h ││ ── you · 17:52 ─────────────────────────────────────────────────────────────── ││                                                    │
+╰──────────────────────────────────────────────────────────────╯│   progress, and minimize answers                                               ││                                                    │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                ││                                                    │
+│›✢ T3 CLI Availability                        opus-5-5    now ││                                                                                ││                                                    │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5     6m ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              │╰────────────────────────────────────────────────────────────────────────────────╯╰────────────────────────────────────────────────────╯
+│                                                              │╭─ [5] Message ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                              ││ › Type a message                                                                                                                     │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                                                                                                                    
+ j/k move  enter read  o order  / filter  l expand  h collapse  a close  < > width  tab pane  v split  ctrl+p commands  E full text  ? help                                                             

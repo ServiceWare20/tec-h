@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ esc                Leave the message box                                             box, branch │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Chat                                                                                             │                                                  
+                                                  │ enter              Send the message                                                          box │                                                  
+                                                  │ i                  Type a message                                                     transcript │                                                  
+                                                  │ )                  Select the next agent or run marker                                transcript │                                                  
+                                                  │ (                  Select the previous marker                                         transcript │                                                  
+                                                  │ enter              Open the selected agent marker's chat                              transcript │                                                  
+                                                  │ n                  New chat in this project                                             browsing │                                                  
+                                                  │ B                  New chat in a worktree                                               browsing │                                                  
+                                                  │ enter              Use this branch, then write the message                                branch │                                                  
+                                                  │ M                  Model for new chats                                                  browsing │                                                  
+                                                  │ s                  Show or hide settled chats                                           browsing │                                                  
+                                                  │ o                  Order and filter this list                               chats, agents, stats │                                                  
+                                                  │ tab                Next picker column or menu group                                       picker │                                                  
+                                                  │ shift+tab          Previous picker column or menu group                                   picker │                                                  
+                                                  │ 1, 2, 3, 4, 5, 6,  Choose a model by its number (1-9)                                     picker │                                                  
+                                                  │ 7, 8, 9                                                                                          │                                                  
+                                                  │ *                  Add or remove a favorite                                               picker │                                                  
+                                                  │ F                  Standard or Fast                                                       picker │                                                  
+                                                  │ U                  Ultracode on or off                                                    picker │                                                  
+                                                  │ T                  Update T3 on this machine                                              picker │                                                  
+                                                  │ R                  Answer the waiting question                                          browsing │                                                  
+                                                  │ space              Pick or unpick an option                                               picker │                                                  
+                                                  │ K                  Stop a chat's runaway process                         chats, agents, transcr… │                                                  
+                                                  │ (none)             Fallback                                                             browsing │                                                  
+                                                  │ (none)             Confirm rules.json                                                   browsing │                                                  
+                                                  │ (none)             Modes for this chat                                                  browsing │                                                  
+                                                  │ x                  Stop this run                                               transcript, chats │                                                  
+                                                  │ down               Next / command                                                          slash │                                                  
+                                                  │ up                 Previous / command                                                      slash │                                                  
+                                                  │ tab, enter         Put the / command in the box                                            slash │                                                  
+                                                  │ esc                Close the / menu, keep the text                                         slash │                                                  
+                                                  │ (none)             Slash commands                                                  browsing, box │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Agents                                                                                           │                                                  
+                                                  │ a                  Show or hide agents                                                  browsing │                                                  
+                                                  │ l, right           Expand agent                                                           agents │                                                  
+                                                  │ h, left            Collapse agent                                                         agents │                                                  
+                                                  │ enter              Read an agent's thread                                                 agents │                                                  
+                                                  │ >                  Agent pane or side detail wider                                      browsing │                                                  
+                                                  │ <                  Agent pane or side detail narrower                                   browsing │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ picker.column  default tab                                                                       │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ╰───────────────────────────────────────────────────────────────────────────────────────── 72/197 ─╯                                                  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close                                                                                                                            

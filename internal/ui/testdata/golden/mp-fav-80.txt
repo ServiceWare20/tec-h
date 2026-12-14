@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Model for new chats on this Mac ────────────────────────────────────────╮  
+  │ Providers        / Search models                       Reasoning Opus 5… │  
+  │›Favorites        1 GPT-6.2-Sol        Codex            Low               │  
+  │ Codex            2 Claude Opus 5.5    Claude       ✓   Medium  default ✓ │  
+  │ Claude           3 Claude Sonnet 5.5  Claude           High              │  
+  │ Claude (Max)     4 Claude Opus 5      Claude (Max)     Extra High        │  
+  │ Antigravity  ✕   5 Gemini 3.8 Flash   Antigravity      Max               │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ Claude Opus 5.5  Claude · claudeAgent  claude-opus-5-5                   │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ F Standard / Fast   U Ultracode off                    Access: set by T3 │  
+  ╰──────────────────────────────────────────────────────────── 5 favorites ─╯  
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 · medium                
+ j/k move  tab column  enter choose  / search  * star  esc close  ? help        

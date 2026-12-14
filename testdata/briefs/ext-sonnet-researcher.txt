@@ -1,0 +1,9 @@
+Board ID: deployflow/X1   Model: sonnet researcher (general-purpose, read-only)
+
+Goal: Find exactly why production deploys of main fail, on Vercel (web) and Railway (API), and what gates them. Output feeds a plan to make every deploy go smoothly.
+
+Owner's words: "Merge and solve the flow so that each deploy goes smoothly"
+
+Skills: none
+
+Read first: repo /Users/testuser/.t3/worktrees/Acme/task-cvedit-ac688a85050d3a02 (a worktree of ExampleCorp20/Acme): .github/workflows/ci.yml (the `required` job), post-deploy.yml, nightly.yml; any vercel.json / railway config (railway.json, railway.toml, Dockerfile under apps/core-api); docs/ for deploy docs (grep -ri "railway\|vercel\|deploy" docs .claude/skills/acme-devops). Evidence so far: GitHub deployments for main 4a87f77e: Vercel "Production" state failure with description "Checks for Deployment have failed" (Vercel Deployment Checks gate on GitHub checks); main CI run for 4a87f77e failed (`required` failed because "Web journeys in a browser (1

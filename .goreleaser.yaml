@@ -1,0 +1,73 @@
+# The release build. Local check: make snapshot (builds into ./dist, publishes nothing).
+# The same flags as the Makefile's SHIPFLAGS; archives are named and filled like make dist's, so
+# scripts/get-tec-h.sh installs from either.
+version: 2
+project_name: tec-h
+
+# get-tec-h.sh with this release's download address, uploaded beside the archives (release.extra_files).
+# GitHub Actions sets the repo; a local snapshot gets a stand-in owner.
+before:
+  hooks:
+    - make stamp DIST=.stamp BASE_URL=https://github.com/{{ envOrDefault "GITHUB_REPOSITORY" "ServiceWare20/tec-h" }}/releases/download/{{ .Tag }}
+
+builds:
+  - binary: tec-h
+    env: [CGO_ENABLED=0]
+    goos: [darwin, linux]
+    goarch: [amd64, arm64]
+    flags: [-trimpath]
+    ldflags: -s -w -X main.version={{ .Version }} -X main.commit={{ .ShortCommit }}
+    mod_timestamp: "{{ .CommitTimestamp }}"
+
+archives:
+  - formats: [tar.gz]
+    name_template: "{{ .ProjectName }}_v{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    # root-owned, commit-dated tar headers: no builder user name in them (as make dist's 0:0)
+    builds_info: &info
+      owner: root
+      group: root
+      mtime: "{{ .CommitDate }}"
+    files:
+      - src: scripts/install.sh
+        strip_parent: true
+        info: *info
+      - src: README.md
+        info: *info
+      - src: LICENSE
+        info: *info
+      - src: NOTICE
+        info: *info
+      - src: LICENSES/Apache-2.0.txt
+        info: *info
+
+checksum:
+  name_template: checksums.txt
+
+# named, not taken from the git remote, so check and snapshot also run in a clone with no remote
+release:
+  github:
+    owner: '{{ envOrDefault "GITHUB_REPOSITORY_OWNER" "ServiceWare20" }}'
+    name: tec-h
+  extra_files:
+    - glob: .stamp/get-tec-h.sh
+
+# uploaded only when the HOMEBREW_TAP_TOKEN secret is set
+homebrew_casks:
+  - name: tec-h
+    repository:
+      owner: '{{ envOrDefault "GITHUB_REPOSITORY_OWNER" "ServiceWare20" }}'
+      name: homebrew-tap
+      token: '{{ envOrDefault "HOMEBREW_TAP_TOKEN" "" }}'
+    skip_upload: '{{ if envOrDefault "HOMEBREW_TAP_TOKEN" "" }}false{{ else }}true{{ end }}'
+    homepage: https://github.com/ServiceWare20/tec-h
+    description: Terminal client for Claude Code and Codex chats
+    binaries: [tec-h]
+    # the old name, as get-tec-h.sh links it
+    custom_block: |
+      binary "tec-h", target: "t3c"
+    hooks:
+      post:
+        install_steps: |
+          on_macos do
+            run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{ .StagedPath }}/tec-h"]
+          end

@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Model for new chats on devbox ──────────────────────────────────────────╮  
+  │ Providers        / Search models                       Reasoning GPT-6.… │  
+  │›Favorites        1 GPT-6.2-Sol        Codex        ✓   Low     default   │  
+  │ Codex            2 Claude Opus 5.5    Claude           Medium            │  
+  │ Claude                                                 High              │  
+  │                                                        Extra High        │  
+  │                                                        Max               │  
+  │                                                        Ultra             │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ GPT-6.2-Sol  Codex · codex  gpt-6.2-sol                                  │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ needs a newer T3 on devbox   T send agent to update    Access: set by T3 │  
+  ╰──────────────────────────────────────────────────────────── 2 favorites ─╯  
+                                                                                
+ devbox │ /home/x/.t3/scratch │ new: codex · gpt-6.2-sol                        
+ j/k move  tab column  enter choose  T update T3  / search  esc close  ? help   

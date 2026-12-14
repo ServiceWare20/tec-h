@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ✓ done  codex · opus-5-5      checked 0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   …billing-api 27 ││ ── claude:work · 17:51 ───────────────────── │
+│ GAMMA        …x/W/G/GAMMA  7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        /U/x/GAMMA    1 ││   2 for the user schedules in sequence.      │
+│ Gull         …/x/W/G/Gull 17 ││ → Moved to codex · default at 17:52          │
+╰──────────────────────────────╯│   claude:work hit its usage limit at 17:52;  │
+╭─ [3] Chats  No project ──────╮│   it resets at 20:53. codex can't read       │
+│›✓ Add retry to the invo… now ││   claude's chat, so tec-h sent it this       │
+│ ✓ Precomputes Sample Pr…  6m ││   chat's first message and the last 6 turns  │
+│                              ││   (7.4 KB). Step 3 of 3 in Fallback. Shown   │
+│                              ││   to you only.                               │
+│                              ││ ── tec-h Fallback · 17:52 ────────────────── │
+│                              ││   progress, and minimize answers             │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ on codex since 17:52 │ tokens not measured │ new: claudeA… │ ✓ done 
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

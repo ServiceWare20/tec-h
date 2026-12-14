@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ esc                Clear filter, or go back      lists, agents, transcr… │  
+  │ k, up              Machine cursor up                             machine │  
+  │ j, down            Machine cursor down                           machine │  
+  │ g, home            Transcript top                             transcript │  
+  │ G, end             Transcript bottom                          transcript │  
+  │ esc                Leave the message box                     box, branch │  
+  │                                                                          │  
+  │ Chat                                                                     │  
+  │ enter              Send the message                                  box │  
+  │ i                  Type a message                             transcript │  
+  │ )                  Select the next agent or run               transcript │  
+  │                    marker                                                │  
+  │ (                  Select the previous marker                 transcript │  
+  │ enter              Open the selected agent                    transcript │  
+  │                    marker's chat                                         │  
+  │ n                  New chat in this project                     browsing │  
+  │ B                  New chat in a worktree                       browsing │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ chat.new  default n                                                      │  
+  │                                                                          │  
+  ╰───────────────────────────────────────────────────────────────── 41/209 ─╯  
+ this Mac │ Reset: New chat in this project is n again                          
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close    

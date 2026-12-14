@@ -1,0 +1,36 @@
+tec-h
+Copyright (c) 2026 Tec-h contributors. Licensed under the MIT License (see LICENSE).
+
+tec-h ports or borrows code from these projects. Each file named below says in its header comment
+what it took.
+
+t3code (https://github.com/pingdotgg/t3code), MIT License, Copyright (c) 2026 T3 Tools Inc.
+  Claude and Codex event mapping and usage-limit handling (internal/own/claude.go, internal/own/codex.go),
+  the Fallback guards and idempotency key (internal/control/fallback.go), the slash command lists and
+  ranking (internal/data/commands.go, internal/ui/slash.go).
+
+lazygit (https://github.com/jesseduffield/lazygit), MIT License, Copyright (c) 2018 Jesse Duffield
+  The commit graph layout (internal/graph/graph.go).
+
+cc-safety-net (https://github.com/kenryu42/cc-safety-net), MIT License, Copyright (c) 2026 J Liew
+  The destructive command pack's logic (internal/control/rules_pack.go) and the interpreter source
+  check, codeCheck (internal/control/rules_shell.go).
+
+claude-agent-sdk-python (https://github.com/anthropics/claude-agent-sdk-python), MIT License,
+Copyright (c) 2025 Anthropic, PBC
+  The Claude control protocol handling (internal/own/claude.go).
+
+codex-sdk-go (https://github.com/pmenglund/codex-sdk-go), Apache License 2.0, the codex-sdk-go authors
+  The -32601 answer to unsupported server requests (internal/own/codex.go).
+
+motty (https://github.com/t8y2/motty), Apache License 2.0, Copyright 2026 Motty contributors
+  Turning off the CLI's own MCP servers by name in the light profile (internal/own/lightprofile.go).
+
+Design ideas only, no code copied: acpx (https://github.com/openclaw/acpx, MIT, Copyright (c) 2025
+OpenClaw Team) for the ACP driver (internal/own/acp.go), and Hermes Agent
+(https://github.com/NousResearch/hermes-agent, MIT, Copyright (c) 2025 Nous Research) for the shape
+of `tec-h setup` (setup.go).
+
+The Apache License 2.0 text is in LICENSES/Apache-2.0.txt. Go module
+dependencies, such as github.com/coder/acp-go-sdk (Apache License 2.0), keep their own licenses in
+their modules (go.mod).

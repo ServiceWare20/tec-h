@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  ╭─ Confirm rules for billing-api ──────────────────────────────────────────╮  
+  │ ◆ Guard rules are paused in this project until you confirm.              │  
+  │ ~/code/billing-api/.tec-h/rules.json was removed. It was last confirmed  │  
+  │ on 9 Dec, 15:53.                                                         │  
+  │                                                                          │  
+  │ .tec-h/rules.json  -1                                                    │  
+  │ - {"block":[{"id":"no-deploy","prefix":["make","deploy"],"reason":"depl… │  
+  │                                                                          │  
+  │ Removing it ends rule no-deploy: agents could run make deploy again.     │  
+  │                                                                          │  
+  │ Confirm: no project rules here                                           │  
+  │ Not now: keep Guard rules paused here                                    │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ Guard rules paused: confirm rules.json │ new: claudeAgent… │ ✓ done 
+ j/k move  enter choose  esc not now  ? help                                    

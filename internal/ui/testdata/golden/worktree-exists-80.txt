@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] New chat in GAMMA ──────────────────────╮
+│›● this Mac                   ││ + new chat in a worktree  claudeAgent · opu… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ branch  tec-h/3f9a1c                         │
+│ No project   ~/.t/scratch 27 ││ folder  chosen by T3, under ~/.t3/worktrees  │
+│›GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││ branch tec-h/3f9a1c already exists           │
+│ Gull         ~/W/G/Gull   17 ││ Type another name, then press enter.         │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  GAMMA ───────────╮│                                              │
+│›◆ Deploy to Integration… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › hi                                         │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ Couldn't start the chat: branch tec-h/3f9a1c already exists         
+ enter use branch  esc leave  ctrl+p commands  esc ? help  ctrl+c quit          

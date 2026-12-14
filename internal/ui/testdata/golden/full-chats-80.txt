@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Chat ───────────────────────────────────╮
+│›● this Mac                   ││                                              │
+╰──────────────────────────────╯│ No chat open.                                │
+╭─ [2] Projects  5 ────────────╮│ Pick a chat on the left with enter, or press │
+│›No project   ~/.t/scratch 27 ││ n for a new chat.                            │
+│ GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││                                              │
+│ Gull         ~/W/G/Gull   17 ││                                              │
+│ Fitness-Not… …ok-monorepo  0 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│ ✢ T3 CLI Availability    now ││                                              │
+│ ✓ 2.2 Saved answers: ru…  6m ││                                              │
+├──────────────────────────────┤│                                              │
+│ 2.2 Saved answers: rule and  ││                                              │
+│ matching, with ruling (Opus  ││                                              │
+│ 5.5 implementer)             ││                                              │
+│ ✓ done  claudeAgent ·        ││                                              │
+│   opus-5-5                   │╰──────────────────────────────────────────────╯
+│ 2 open PRs  active 6m ago    │╭─ [5] Message ────────────────────────────────╮
+│ this Mac                     ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter open  E close  tab pane  o order  @ git  z hide sidebar  ? help  q quit  

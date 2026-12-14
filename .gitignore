@@ -1,0 +1,6 @@
+/t3c
+/tec-h
+/dist/
+/.stamp/
+.pipeline/
+.worktrees/

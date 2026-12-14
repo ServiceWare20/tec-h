@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ )                  Select the next agent or run               transcript │  
+  │                    marker                                                │  
+  │ (                  Select the previous marker                 transcript │  
+  │ enter              Open the selected agent                    transcript │  
+  │                    marker's chat                                         │  
+  │ n                  New chat in this project                     browsing │  
+  │ B                  New chat in a worktree                       browsing │  
+  │ enter              Use this branch, then write                    branch │  
+  │                    the message                                           │  
+  │ M                  Model for new chats                          browsing │  
+  │ s                  Show or hide settled chats                   browsing │  
+  │ o                  Order and filter this list       chats, agents, stats │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ New chat in this project  browsing                                       │  
+  │ s is used by Show or hide settled chats (browsing).                      │  
+  │   Swap (Show or hide settled chats gets n)                               │  
+  │   Use alt+s                                                              │  
+  │   Use ctrl+s                                                             │  
+  │   Take it anyway (Show or hide settled chats will have no key)           │  
+  │   Cancel                                                                 │  
+  ╰───────────────────────────────────────────────────────────────── 36/199 ─╯  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ j/k move  enter choose  esc cancel                                             

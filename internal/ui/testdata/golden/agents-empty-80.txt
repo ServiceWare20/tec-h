@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [a] Agents ─────────────────────────────────╮
+│›● this Mac                   ││ No agents in this chat yet.                  │
+╰──────────────────────────────╯│ Agents it starts show here as a tree.        │
+╭─ [2] Projects  4 ────────────╮│                                              │
+│›No project   ~/.t/scratch 27 ││                                              │
+│ GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││                                              │
+│ Gull         ~/W/G/Gull   17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…            
+ j/k move  enter read  o order  l expand  h collapse  a close  v split  ? help  

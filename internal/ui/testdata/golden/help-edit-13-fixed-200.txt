@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ %                  Kit: what is loaded, Context saver, History                          browsing │                                                  
+                                                  │ ]                  Next view                                                            browsing │                                                  
+                                                  │ [                  Previous view                                                        browsing │                                                  
+                                                  │ T                  Pin or unpin the tab bar                                             browsing │                                                  
+                                                  │ }                  Next sub-view                                                 git, stats, kit │                                                  
+                                                  │ {                  Previous sub-view                                             git, stats, kit │                                                  
+                                                  │ f                  Fallback settings, from Kit                                               kit │                                                  
+                                                  │ m                  Mode picker, from Kit                                                     kit │                                                  
+                                                  │ a                  Next account in Kit                                                       kit │                                                  
+                                                  │ e                  Side detail on or off                                        git, stats, apps │                                                  
+                                                  │ S                  Token column on or off                                               browsing │                                                  
+                                                  │ A                  Sub-agents on or off                                                    stats │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Git                                                                                              │                                                  
+                                                  │ c                  Open the chat that made it                                                git │                                                  
+                                                  │ y                  Copy the full commit hash                                                 git │                                                  
+                                                  │ D                  Remove the selected branch's worktree                                     git │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Open elsewhere                                                                                   │                                                  
+                                                  │ v                  Open chat in a right split                                           browsing │                                                  
+                                                  │ t                  Open chat in a new tab                                               browsing │                                                  
+                                                  │ V                  Open chat in a split below                                           browsing │                                                  
+                                                  │ P                  Choose where to open the chat                                        browsing │                                                  
+                                                  │ w                  Open in the web app                                          browsing, picker │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ App                                                                                              │                                                  
+                                                  │ ctrl+p             Open or close commands                                               anywhere │                                                  
+                                                  │ enter              Run the selected command                                              palette │                                                  
+                                                  │ up                 Command cursor up                                                     palette │                                                  
+                                                  │ down               Command cursor down                                                   palette │                                                  
+                                                  │ ?                  Keys and help                                              browsing, overlays │                                                  
+                                                  │ esc                Clear filter, or close                                  picker, help, palette │                                                  
+                                                  │ q                  Quit                                                  lists, git, stats, apps │                                                  
+                                                  │ ctrl+c             Quit now                                                      anywhere, fixed │                                                  
+                                                  │ enter              Change the selected key                                                  help │                                                  
+                                                  │ backspace          Put back the default key                                                 help │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Lists  built in, cannot be rebound                                                               │                                                  
+                                                  │ up, k              Up                                                    projects, chats, picke… │                                                  
+                                                  │ down, j            Down                                                  projects, chats, picke… │                                                  
+                                                  │ left, h, pgup, b,  Previous page                                         projects, chats, picke… │                                                  
+                                                  │ u                                                                                                │                                                  
+                                                  │ right, l, pgdown,  Next page                                             projects, chats, picke… │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ quit.force  default ctrl+c                                                                       │                                                  
+                                                  │ Fixed: ctrl+c always quits tec-h, so it cannot be changed.                                       │                                                  
+                                                  ╰──────────────────────────────────────────────────────────────────────────────────────── 132/197 ─╯                                                  
+ this Mac │ Quit now is fixed                                                                                                                                                                           
+ j/k move  pgdown page  ?/esc close                                                                                                                                                                     

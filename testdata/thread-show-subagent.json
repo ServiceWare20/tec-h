@@ -1,0 +1,1 @@
+{"thread":{"threadId":"thread:subagent:a1","title":"engineer","status":"idle","runCount":0,"latestRunId":null,"activeRunId":null,"providerInstanceId":"claudeAgent","model":"claude-opus-5-5","pendingRequestCount":0,"settled":false,"pinned":false,"updatedAt":"2026-12-10T19:50:00.000Z"},"messages":[{"role":"user","text":"brief"}]}

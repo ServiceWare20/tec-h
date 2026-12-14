@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                             ╭─ Open in Ghostty ──────────────────────────╮                                                                             
+                                                                             │ T3 CLI Availability                        │                                                                             
+                                                                             │                                            │                                                                             
+                                                                             │ Right of tec-h                           v │                                                                             
+                                                                             │ Below tec-h                              V │                                                                             
+                                                                             │ Below the last pane tec-h opened           │                                                                             
+                                                                             │ Right of the last pane tec-h opened        │                                                                             
+                                                                             │ New tab                                  t │                                                                             
+                                                                             │ New window                                 │                                                                             
+                                                                             │                                            │                                                                             
+                                                                             │ No pane opened yet, so these two open      │                                                                             
+                                                                             │ below tec-h.                               │                                                                             
+                                                                             ╰────────────────────────────────────────────╯                                                                             
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                                                                                                                    
+ j/k move  enter open here  esc close  ? help                                                                                                                                                           

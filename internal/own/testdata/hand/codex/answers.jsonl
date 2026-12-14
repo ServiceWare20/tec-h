@@ -1,0 +1,7 @@
+{"id":1,"result":{"userAgent":"tec-h/0.177.1 (Mac OS 26.4.0; arm64) unknown (tec-h; 0)","codexHome":"/Users/example/.codex","platformFamily":"unix","platformOs":"macos"}}
+{"id":2,"result":{"thread":{"id":"thr-1","status":{"type":"idle"},"turns":[]},"model":"gpt-6-astra","modelProvider":"openai","cwd":"/tmp/project","approvalPolicy":"untrusted","approvalsReviewer":"user","sandbox":{"type":"readOnly"}}}
+{"id":3,"result":{"turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}
+{"method":"turn/started","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}
+{"method":"item/permissions/requestApproval","id":0,"params":{"threadId":"thr-1","turnId":"turn-1","itemId":"perm-1","cwd":"/tmp/project","environmentId":"local","reason":"fetch a URL","startedAtMs":1797125632001,"permissions":{"network":{"enabled":true}}}}
+{"method":"item/tool/requestUserInput","id":1,"params":{"threadId":"thr-1","turnId":"turn-1","itemId":"ask-1","isBlocking":true,"questions":[{"id":"q1","header":"Write","question":"Write hello.txt?","isOther":false,"isSecret":false,"options":[{"label":"yes","description":"write it"}]}]}}
+{"method":"turn/completed","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"summary","status":"completed","error":null,"durationMs":300}}}

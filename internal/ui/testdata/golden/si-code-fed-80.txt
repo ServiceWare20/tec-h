@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+  ╭─ Question from Jitter sorter on devbox ──────────────────────────────────╮  
+  │ Push                                                  3 of 3  one choice │  
+  │ Push after?                                                              │  
+  │                                                                          │  
+  │ ✓ Yes                                                                    │  
+  │   No                                                                     │  
+  │   Other: type an answer                                                  │  
+  │                                                                          │  
+  │ Make a Full access code for devbox in the T3 app and type it here        │  
+  │   Code: ∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙                                                │  
+  │                                                                          │  
+  │ or on devbox:                                                            │  
+  │   t3 auth pairing create --scope orchestration:read \                    │  
+  │     --scope orchestration:operate --scope settings:write \               │  
+  │     --scope source-control:write --ttl 5m                                │  
+  │ Option-drag over the three lines copies one command.                     │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+                                                                                
+ devbox │ /home/x/.t3/scratch │ new: codex · gpt-6.2-sol                        
+ enter sign in  esc cancel  ctrl+p commands  ctrl+c quit                        

@@ -1,0 +1,40 @@
+                  ╭─ Turn on Fallback ───────────────────────────────────────────────────────────────╮                  
+                  │ What Fallback does                                                               │                  
+                  │ When a chat hits its usage limit, tec-h moves it to the next step in your list   │                  
+                  │ on its own. It moves only when the provider says the limit is reached: never     │                  
+                  │ before, never to spread load, never back and forth inside one limit. It does not │                  
+                  │ move back when that limit resets.                                                │                  
+                  │ Every move is shown to you in the chat, in the status bar and in Kit › History,  │                  
+                  │ with the step that fired. That notice is not sent to the model. The next model   │                  
+                  │ gets the chat so far, or a handoff text that starts "Continued from              │                  
+                  │ <account/model> after a usage limit."; a T3 chat moved in place gets the message │                  
+                  │ "Continue where you left off."                                                   │                  
+                  │ For a step on another provider, earlier turns of the chat are sent to the next   │                  
+                  │ provider: the first message and recent turns in tec-h's own chats, every earlier │                  
+                  │ turn in a T3 chat moved in place.                                                │                  
+                  │ For T3 chats: Fallback runs once tec-h has started since you logged in.          │                  
+                  │ tec-h never reads your sign-in tokens. Each account signs in through its own     │                  
+                  │ program.                                                                         │                  
+                  │                                                                                  │                  
+                  │ The risk, in the providers' words                                                │                  
+                  │ Anthropic: "Advertised usage limits for Pro, Max, and Ultra plans assume         │                  
+                  │ ordinary, individual usage of Claude Code and the Agent SDK."                    │                  
+                  │ Anthropic Consumer Terms: no access "through automated or non-human means,       │                  
+                  │ whether through a bot, script, or otherwise", and no "bypassing any of our       │                  
+                  │ systems or protective measures".                                                 │                  
+                  │ OpenAI: you may not "circumvent any rate limits or restrictions or bypass any    │                  
+                  │ protective measures or safety mitigations we put on our Services."               │                  
+                  │ Moving to another account of the same provider when its limit hits is the case   │                  
+                  │ these lines may cover. tec-h can't tell you it is allowed. Read the pages and    │                  
+                  │ decide:                                                                          │                  
+                  │ https://code.claude.com/docs/en/legal-and-compliance                             │                  
+                  │ https://www.anthropic.com/legal/consumer-terms                                   │                  
+                  │ https://openai.com/policies/row-terms-of-use/                                    │                  
+                  │                                                                                  │                  
+                  │ You can turn Fallback off here at any time.                                      │                  
+                  │                                                                                  │                  
+                  │ Agree and turn Fallback on                                                       │                  
+                  │ Not now                                                                          │                  
+                  ╰──────────────────────────────────────────────────────────────────────────────────╯                  
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                             
+ j/k move  enter choose  esc not now  ? help                                                                            

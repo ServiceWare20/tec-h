@@ -1,0 +1,24 @@
+                                                            
+  ╭─ Model for new chats on this Mac ────────────────────╮  
+  │ Providers        / Search models    Reasoning claud… │  
+  │›Favorites        1 claude-opu…  ✓   No reasoning     │  
+  │                  2 claude-son…      levels for this  │  
+  │                                     model.           │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  │                                                      │  
+  ├──────────────────────────────────────────────────────┤  
+  │ claude-opus-5-5  claudeAgent  claude-opus-5-5        │  
+  ├──────────────────────────────────────────────────────┤  
+  │                                    Access: set by T3 │  
+  ╰──────────────────────────────────────── 2 favorites ─╯  
+                                                            
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5     
+ j/k move  tab column  enter choose  esc close  ? help      

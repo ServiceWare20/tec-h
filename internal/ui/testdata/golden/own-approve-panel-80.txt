@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  ╭─ Approval for Precomputes Sample Previews on CPU ────────────────────────╮  
+  │ Command                                                 claudeAgent asks │  
+  │ npm run migrate -- --env staging                                         │  
+  │ in ~/.t3/scratch                                                         │  
+  │ Codex offers no plain deny for this command: Deny ends this turn.        │  
+  │                                                                          │  
+  │ Allow                                                                    │  
+  │   run it this once                                                       │  
+  │ Deny                                                                     │  
+  │   codex stops; the turn ends and the chat waits for you                  │  
+  │                                                                          │  
+  │ Nothing runs until you choose.                                           │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ◆ waiting for you     
+ j/k move  enter choose  esc close  ? help                                      

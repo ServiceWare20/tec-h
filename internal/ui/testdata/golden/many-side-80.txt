@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Commit b133c0de ────────────────────────────╮
+╰──────────────────────────────╯│ ci: bump the actions group across 1          │
+╭─ [2] Projects  4 ────────────╮│ directory with 3 updates                     │
+│›No project   ~/.t/scratch 27 ││ dependabot[bot]  Sun 29 Nov 18:10, 1d ago    │
+│ GAMMA        ~/W/G/GAMMA   7 ││ origin/dependabot/github_actions/actions-0f0 │
+│ GAMMA        ~/GAMMA       1 ││ f0c0de0                                      │
+│ Gull         ~/W/G/Gull   17 ││                                              │
+╰──────────────────────────────╯│ Made in 2 chats  9 entries                   │
+╭─ [3] Chats  No project ──────╮│ Lepuba Nomesag PR Tecore                     │
+│›● T3 CLI Availability    now ││   run 9  merged its PR on GitHub             │
+│ ✓ Precomputes Sample Pr… now ││   22 Nov 15:16                               │
+│                              ││   ─ Plan check r1 ACM-512                    │
+│                              ││   run 9  merged its PR on GitHub             │
+│                              ││   22 Nov 15:16                               │
+│                              ││   ─ Plan check r2 ACM-512                    │
+│                              ││   run 9  merged its PR on GitHub             │
+│                              ││   22 Nov 15:16                               │
+│                              ││ +6 more entries                              │
+│                              ││ c lists them                                 │
+│                              ││ enter shows the full diff                    │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ e esc back to list  j/k move  enter open  ctrl+p commands  ? help  q quit      

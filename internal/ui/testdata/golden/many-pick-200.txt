@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                                                     No project on this Mac 
+│›● this Mac                                         reachable │╭─ Git  Graph · Branches · PRs ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+╰──────────────────────────────────────────────────────────────╯│                                                                                                                                      │
+╭─ [2] Projects  4 ────────────────────────────────────────────╮│                                                                                                                                      │
+│›No project            ~/.t3/scratch                  27  now ││                                                                                                                                      │
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││                                                                                                                                      │
+│ GAMMA                 ~/GAMMA                         1  now ││                                                                                                                                      │
+│ Gull                  ~/Work/GitHub_Repo/Gull        17  now ││                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────╯│                                                                                                                                      │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                                                                      │
+│›● T3 CLI Availability                        opus-5-5    now ││                                                                                                                                      │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5    now ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                               ╭─ Chats that made 2c10c0de ───────────────────────────────────────────╮                               │
+│                                                              ││                               │ Lepuba Nomesag PR Tecore                        run 9   made it   8d │                               │
+│                                                              ││                               │ Rivalsee vs Acmex Product Gaps                  run 47  made it   8d │                               │
+│                                                              ││                               │ Cipi Workbuilder                                run 15  made it   8d │                               │
+│                                                              ││                               ╰──────────────────────────────────────────────────────────── 3 chats ─╯                               │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰───────────────────────────────────────────────────────────────────────────────────────────── chat links: 6 of 60  ·  checked 0s ago ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  enter open chat  esc close  ? help                                                                                                                                                           

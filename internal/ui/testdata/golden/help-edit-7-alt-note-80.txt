@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ )                  Select the next agent or run               transcript │  
+  │                    marker                                                │  
+  │ (                  Select the previous marker                 transcript │  
+  │ enter              Open the selected agent                    transcript │  
+  │                    marker's chat                                         │  
+  │ alt+b              New chat in this project                     browsing │  
+  │                    Ghostty types a character for Option+b on this        │  
+  │                    keyboard; tec-h never sees alt+b                      │  
+  │ B                  New chat in a worktree                       browsing │  
+  │ enter              Use this branch, then write                    branch │  
+  │                    the message                                           │  
+  │ M                  Model for new chats                          browsing │  
+  │ s                  Show or hide settled chats                   browsing │  
+  │ o                  Order and filter this list       chats, agents, stats │  
+  │ tab                Next picker column or menu                     picker │  
+  │                    group                                                 │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ chat.new  default n  keys file line 2                                    │  
+  │ Ghostty also sends alt+b for alt+left. tec-h saved alt+b, the key it     │  
+  │ receives.                                                                │  
+  ╰───────────────────────────────────────────────────────────────── 50/211 ─╯  
+ this Mac │ Saved: New chat in this project is now alt+b                        
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close    

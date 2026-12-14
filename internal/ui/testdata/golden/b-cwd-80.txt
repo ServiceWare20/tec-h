@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ✓ done  Guard rules: cwd-based  claude · op… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   …billing-api 27 ││ ── claude · 17:51 ────────────────────────── │
+│ GAMMA        …x/W/G/GAMMA  7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        /U/x/GAMMA    1 ││   2 for the user schedules in sequence.      │
+│ Gull         …/x/W/G/Gull 17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✓ Add retry to the invo… now ││ Guard rules: cwd-based (chat not known to    │
+│ ✓ Precomputes Sample Pr…  6m ││ tec-h). Rules come from the folder the agent │
+│                              ││ is in, and a cd can change that folder.      │
+│                              ││ Guard rules protect edits and common shell   │
+│                              ││ writes, not every write a program makes.     │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/code/billing-api │ new: claudeAgent · opus-5-5 │ ✓ done           
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

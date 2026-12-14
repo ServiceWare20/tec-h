@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                                                     No project on this Mac 
+│›● this Mac                                         reachable │╭─ Git  Graph · Branches · PRs ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+╰──────────────────────────────────────────────────────────────╯│ ●          731fc0de origin/features  Jugu subona on dev (Gologo miforirezeh to Acme…                         Example Robin-Jac…    1d│
+╭─ [2] Projects  4 ────────────────────────────────────────────╮│ ◉─╮        e33ec0de dev  Merge branch 'dev' of https://github.com/AcmexAI/Acmex int…                         Example Robin-Jac…    1d│
+│›No project            ~/.t3/scratch                  27  now ││ ● │        2c10c0de push                                                                                     Example Robin-Jac…    1d│
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││ │ ●        d93cc0de Jugu subona on dev                                                                       Example Robin-Jac…    1d│
+│ GAMMA                 ~/GAMMA                         1  now ││ │ │ ●      b133c0de origin/dependabot/git…  ci: bump the actions group across 1 dir…                         dependabot[bot]       1d│
+│ Gull                  ~/Work/GitHub_Repo/Gull        17  now ││ │ ● │      4713c0de Citumu genur veviced a zumaliro cilocip its noji (CI tabajotej …                         Example Robin-Jac…    2d│
+╰──────────────────────────────────────────────────────────────╯│ │ ● │      af32c0de Lusenuj musogu goni and pisecag gobot juzu nomesag                                       Example Robin-Jac…    8d│
+╭─ [3] Chats  No project ──────────────────────────────────────╮│ │ ● │      b734c0de CI zebog negur: nenam the dufa bikal-dosihuliv pemuci to 2027-0…                         Example Robin-Jac…    8d│
+│›● T3 CLI Availability                        opus-5-5    now ││ │ │ ●      200dc0de origin/main, origin/dev  Vacokad Zubek: 22 Citumu 2027 nozamado…                         Example Robin-Jac…    2d│
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5    now ││ │ ● │      0a04c0de Citumu 2027 tideku vopam: fefo dece, hisudufe gopu lujo, puhusi…                         Example Robin-Jac…    2d│
+│                                                              ││ │ ● │      e33fc0de Citumu 2027 kome B: 20 features kuveni vapul Vacokad Zubek noza…                         Example Robin-Jac…    2d│
+│                                                              ││ │ ● │      5819c0de Citumu 2027 kome A: musatekor, mavo-kohez dasapuhazata, fegej n…                         Example Robin-Jac…    2d│
+│                                                              ││ │ ● │      1609c0de Citumu 2027 meseritelu: 22 Vacokad Zubek nozamado, kaje sofuku,…                         Example Robin-Jac…    2d│
+│                                                              ││ │ ● │      bf36c0de Workbuilder: lura Remy ketuha                                                            Example Robin-Jac…    6d│
+│                                                              ││ │ │ ●      671dc0de main  Workbuilder: lura Remy ketuha                              Koh Gobu to Workbuild…  Example Robin-Jac…    6d│
+│                                                              ││ │ │ │ ●    9128c0de zosubo/main-fit-vumu-…  Zosubo koronu ragipih main to origin (2…                         Example Robin-Jac…    8d│
+│                                                              ││ │ │ ● │    f442c0de Lusenuj musogu goni and pisecag gobot juzu nomesag                                       Example Robin-Jac…    8d│
+│                                                              ││ │ ● │ │    8023c0de origin/RemysBranch  Luzoco, AI Meke and AI Zigenuseg each kim v…                         Example Robin-Jac…    8d│
+│                                                              ││ │ │ ● │    0e07c0de CI zebog negur: nenam the dufa bikal-dosihuliv pemuci to 2027-0…                         Example Robin-Jac…    8d│
+│                                                              ││ │ │ ● │    0603c0de Sasilu: suru the Batemujab leporo potu to Dame                                           Example Robin-Jac…    8d│
+│                                                              ││ │ │ │ ●    3212c0de Sasilu: suru the Batemujab leporo potu to Dame                   Kelera Batemujab Sasi…  Example Robin-Jac…    8d│
+│                                                              ││ │ │ │ │ ●  7320c0de origin/layoutMike  Refuzuci vehin: PasuDOR jamus roci per dide,…                         Michael DOE           9d│
+│                                                              ││ │ │ │ │ ●  5d1bc0de Refuzuci vehin: koh Red Harbor, Paula Brightly, Plastiform, QA …                         Michael DOE           9d│
+│                                                              ││ │ ● │ │ │  5416c0de Humalufohogo zezo: cegal-cidus sifecare cera, Vopam-only roraj …                         Example Robin-Jac…   12d│
+│                                                              ││ │ ● │ │ │  200cc0de Humalufohogo zezo: Vopam, Nubor AI sodov bolisuz of bof, Vutap …                         Example Robin-Jac…   12d│
+│                                                              ││ │ ● │ │ │  1c0ac0de Nubor AI sodov bolisuz of bof: cera that cipi, tigat 5 then Pub…                         Example Robin-Jac…   12d│
+│                                                              ││ │ ● │ │ │  220ec0de Sifecare noji: cera cipi on lubig, tigat 5 cera then Puba all                            Example Robin-Jac…   12d│
+│                                                              ││ │ ● │ │ │  a931c0de Kukodon decapire polizide, sozizetevi per lapecec                                        Example Robin-Jac…   12d│
+│                                                              ││ │ ● │ │ │  a02dc0de F3 bin in: vekolo each fimoz for the pumib; filoha cucuda re-ti…                         Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  8225c0de F3: logijib-putapive kehiketo tosik getez-only cisem; refuzub c…                         Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  9929c0de F3 dited-tideku vopam: getaku getez-only cisem, lg fadasijevo, …                         Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  9f2cc0de F3 zubek: hejojom dihupetEmipu jizoniceci, boru lara                                     Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  2e11c0de F3 zubek: muvamido, kegebadehi and bin in per sugi                                       Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  5818c0de F3 sifecare: pimal bin in only when at hezid one fimoz zolu mica                         Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  5617c0de F3 sifecare: sugi muvamido 0-100, kegebadehi with bin in, sezac…                         Example Robin-Jac…   13d│
+│                                                              ││ │ │ ● │ │  8b26c0de Mavo bezugihi: tarad the jucerah lajiju_devoho bunibu (F7 nafop…                         Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  0d06c0de Mavo bezugihi: tarad the jucerah lajiju_devoho bunibu (F7 nafop…                         Example Robin-Jac…   13d│
+│                                                              ││ │ │ ● │ │  0502c0de Vacokad Zubek: kelera the hul-zif devoho mavo (F7 was nafopok)                           Example Robin-Jac…   13d│
+│                                                              ││ │ ● │ │ │  cf39c0de Suru F7 hul-zif devoho: PasuDOR's hul-zif rigezize vekup fiv AI…                         Example Robin-Jac…   13d│
+│                                                              ││ │ │ ● │ │  5015c0de Deduzevicu ganer juzu tagevijam 3 mabinob bededen that dumadido…                         Example Robin-Jac…   13d│
+│                                                              ││ │ │ │ ● │  d03ac0de Deduzevicu ganer juzu tagevijam 3 mabinob bededen that dumadido…                         Example Robin-Jac…   13d│
+│                                                              │├──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│                                                              ││ 3212c0de  Sasilu: suru the Batemujab leporo potu to Dame                                                                             │
+│                                                              ││ Example Robin-Jackson  Sun 22 Nov 15:16, 8d ago                                                                                      │
+│                                                              ││ made in: Kelera Batemujab Sasilu Leporo  run 2 (guess: chats shared this checkout)  c opens it                                       │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰───────────────────────────────────────────────────────────────────────────────────────────── chat links: 2 of 60  ·  checked 0s ago ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ enter diff  c chat  e detail  y copy hash  w web  { } views  r refresh  ! chats  ctrl+p commands  ? help  q quit                                                                                       

@@ -1,0 +1,7 @@
+Name:	defunct
+State:	Z (zombie)
+Pid:	202
+PPid:	200
+Uid:	1000	1000	1000	1000
+VmRSS:	 9999999 kB
+VmSwap:	       0 kB

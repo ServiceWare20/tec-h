@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Chat ───────────────────────────────────╮
+│›● this Mac                   ││                                              │
+╰──────────────────────────────╯│ No chat open.                                │
+╭─ [2] Projects ───────────────╮│ Pick a chat on the left with enter, or press │
+│ / Loading projects…          ││ n for a new chat.                            │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats ──────────────────╮│                                              │
+│ Pick a project above.        ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac                                                                       
+ enter open  tab pane  @ git  ctrl+p commands  z hide sidebar  ? help  q quit   

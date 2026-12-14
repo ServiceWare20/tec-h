@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ Move                                                                     │  
+  │ tab                Next panel                              browsing, box │  
+  │ shift+tab          Previous panel                          browsing, box │  
+  │ 1                  Machine panel                                browsing │  
+  │ 2                  Projects panel                               browsing │  
+  │ 3                  Chats panel                                  browsing │  
+  │ 4                  Transcript                                   browsing │  
+  │ 5                  Message box                                  browsing │  
+  │ alt+1              Machine panel, from anywhere                 anywhere │  
+  │                    Ghostty types a character for Option+1 on this        │  
+  │                    keyboard; tec-h never sees alt+1                      │  
+  │ alt+2              Projects panel, from anywhere                anywhere │  
+  │                    Ghostty types a character for Option+2 on this        │  
+  │                    keyboard; tec-h never sees alt+2                      │  
+  │ alt+3              Chats panel, from anywhere                   anywhere │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ Next panel  browsing, box                                                │  
+  │ ›    Press the new key. esc cancels.                                     │  
+  │ Next panel also works while typing, so it cannot use J. Pick another     │  
+  │ key.                                                                     │  
+  ╰───────────────────────────────────────────────────────────────── 15/209 ─╯  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ esc cancel  ctrl+c quit                                                        

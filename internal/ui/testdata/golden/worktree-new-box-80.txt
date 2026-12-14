@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] New chat in GAMMA ──────────────────────╮
+│›● this Mac                   ││ + new chat in a worktree  claudeAgent · opu… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ branch  tec-h/3f9a1c                         │
+│ No project   ~/.t/scratch 27 ││ folder  chosen by T3, under ~/.t3/worktrees  │
+│›GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││ Type the first message and press enter. It   │
+│ Gull         ~/W/G/Gull   17 ││ starts a chat on the new branch              │
+╰──────────────────────────────╯│ tec-h/3f9a1c, cut from the current branch    │
+╭─ [3] Chats  GAMMA ───────────╮│ (or commit), in its own worktree, with       │
+│›◆ Deploy to Integration… now ││ claudeAgent · opus-5-5.                      │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5              
+ enter send  shift+tab branch  ctrl+j new line  esc leave box  esc ? help       

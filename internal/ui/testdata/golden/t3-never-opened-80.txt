@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Chat ───────────────────────────────────╮
+│›● this Mac                   ││                                              │
+╰──────────────────────────────╯│ No chat open.                                │
+╭─ [2] Projects ───────────────╮│ Pick a chat on the left with enter, or press │
+│ T3 Code has not been opened  ││ n for a new chat.                            │
+│ on this Mac yet.             ││                                              │
+│ t3 v0.1.11 is here, but T3   ││                                              │
+│ has no data folder yet       ││                                              │
+│ (~/.t3/userdata).            ││                                              │
+│ Start T3 Code once, then run ││                                              │
+│ tec-h setup.                 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats ──────────────────╮│                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac                                                                       
+ enter open  tab pane  @ git  ctrl+p commands  z hide sidebar  ? help  q quit   

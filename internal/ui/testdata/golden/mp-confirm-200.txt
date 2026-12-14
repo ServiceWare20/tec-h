@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                  ╭─ Model for new chats on devbox ──────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ Providers                  / Search models                                  Reasoning GPT-6.2-S… │                                                  
+                                                  │›Favorites                  1 GPT-6.2-Sol                   Codex        ✓   Low        default   │                                                  
+                                                  │ Codex                      2 Claude Opus 5.5               Claude           Medium               │                                                  
+                                                  │ Claude                                                                      High                 │                                                  
+                                                  │                                                                             Extra High           │                                                  
+                                                  │                                                                             Max                  │                                                  
+                                                  │                                                                             Ultra                │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ GPT-6.2-Sol  Codex · codex  gpt-6.2-sol                                                          │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ Start an agent on devbox that updates T3 to v0.1.11? T again to start, esc to cancel             │                                                  
+                                                  ╰──────────────────────────────────────────────────────────────────────────────────── 2 favorites ─╯                                                  
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ devbox │ /home/x/.t3/scratch │ new: codex · gpt-6.2-sol                                                                                                                                                
+ T start the update  esc cancel  ? help                                                                                                                                                                 

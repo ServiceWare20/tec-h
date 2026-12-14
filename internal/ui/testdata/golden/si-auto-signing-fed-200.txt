@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                        ╭─ Question from Jitter sorter on devbox ──────────────────────────────────────────────╮                                                        
+                                                        │ Push                                                              3 of 3  one choice │                                                        
+                                                        │ Push after?                                                                          │                                                        
+                                                        │                                                                                      │                                                        
+                                                        │ ✓ Yes                                                                                │                                                        
+                                                        │   No                                                                                 │                                                        
+                                                        │   Other: type an answer                                                              │                                                        
+                                                        │                                                                                      │                                                        
+                                                        │   / Signing in…                                                          esc cancels │                                                        
+                                                        ╰──────────────────────────────────────────────────────────────────────────────────────╯                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ devbox │ /home/x/.t3/scratch │ new: codex · gpt-6.2-sol                                                                                                                                                
+ esc cancel  w answer in T3  ? help                                                                                                                                                                     

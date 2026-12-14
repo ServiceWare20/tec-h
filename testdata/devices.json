@@ -1,0 +1,32 @@
+{
+  "waiting": [
+    {
+      "proofKeyThumbprint": "SECRET_WAIT_THUMBPRINT_999",
+      "verificationCode": "SECRET-WAIT-CODE-888",
+      "client": {
+        "label": "T3 Code Mobile",
+        "ipAddress": "10.99.88.77",
+        "userAgent": "Mozilla/5.0 SecretUA",
+        "deviceType": "mobile",
+        "os": "iOS",
+        "browser": "Safari"
+      },
+      "requestedAt": "2026-12-09T10:15:00Z"
+    }
+  ],
+  "trusted": [
+    {
+      "proofKeyThumbprint": "SECRET_TRUST_THUMBPRINT_111",
+      "verificationCode": "SECRET-TRUST-CODE-222",
+      "client": {
+        "label": "T3 Code Desktop",
+        "ipAddress": "192.168.42.99",
+        "userAgent": "Electron/Secret",
+        "deviceType": "desktop",
+        "os": "macOS",
+        "browser": "Electron"
+      },
+      "approvedAt": "2026-12-08T14:30:00Z"
+    }
+  ]
+}

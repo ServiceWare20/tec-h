@@ -1,0 +1,24 @@
+                                                            
+                                                            
+                                                            
+                                                            
+       ╭─ Open in tmux ─────────────────────────────╮       
+       │ No window to open over ssh.                │       
+       │ Run tec-h in tmux to open chats beside it: │       
+       │   tmux new -A -s tec-h tec-h               │       
+       │                                            │       
+       │ Start tmux and reopen tec-h inside it, on  │       
+       │ 2.2 Saved searches and filters for every   │       
+       │ remote machine?                            │       
+       │ Yes, start tmux                            │       
+       │ No                                         │       
+       │                                            │       
+       │ tec-h closes here and opens again in tmux  │       
+       │ session tec-h.                             │       
+       ╰────────────────────────────────────────────╯       
+                                                            
+                                                            
+                                                            
+                                                            
+ this Mac │ No project │ 2.2 Saved searches a… │ ✢ Working… 
+ j/k move  enter choose  esc close  ? help                  

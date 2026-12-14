@@ -1,0 +1,7 @@
+Board ID: cp/C2   Model: opus checker (round 3, final)
+
+Goal: Confirm that the one finding of your round-2 verdict for row R2 of plan cp is fixed, and write the final verdict to .harness/tasks/cp/verdict-R2.json (PASS or FIX, round 3). The page code is now committed on branch task/cp in /Users/testuser/Work/GitHub_Repo/Acme (commits 000516b4, 2b722b94, cc0640fa; apps/web/src/components/app/company/*).
+
+Owner's words (exact): "C is the best, but: get rid of oldest role and Roles closed, on signal, keep the normal mascot, with oval eyes. In the hero, get rid of the \"Company\" dot, never use that style, is screams AI, make the first section our green, where we have the company logo, then in the right of the logo, the name, under the name, the status signal: Acrively hiring, slowly hiring, just open positions, stale (this will also be in the signal section, etc and under all the description"; and "Add also a preview mode for the jobs, like on the jobs page".
+
+Skills: your agent frontmatte

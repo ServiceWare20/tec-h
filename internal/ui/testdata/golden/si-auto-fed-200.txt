@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                        ╭─ Question from Jitter sorter on devbox ──────────────────────────────────────────────╮                                                        
+                                                        │ Push                                                              3 of 3  one choice │                                                        
+                                                        │ Push after?                                                                          │                                                        
+                                                        │                                                                                      │                                                        
+                                                        │ ✓ Yes                                                                                │                                                        
+                                                        │   No                                                                                 │                                                        
+                                                        │   Other: type an answer                                                              │                                                        
+                                                        │                                                                                      │                                                        
+                                                        │   Sign in to T3 on devbox                                 tec-h makes a one-use code │                                                        
+                                                        │   Sign in to T3 with a code                                     code from the T3 app │                                                        
+                                                        │ devbox did not finish signing in within 30 s                                         │                                                        
+                                                        │ Your picks are kept.                                                                 │                                                        
+                                                        ╰──────────────────────────────────────────────────────────────────────────────────────╯                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ devbox │ /home/x/.t3/scratch │ new: codex · gpt-6.2-sol                                                                                                                                                
+ j/k move  enter sign in  tab next question  w answer in T3  esc close  ? help                                                                                                                          

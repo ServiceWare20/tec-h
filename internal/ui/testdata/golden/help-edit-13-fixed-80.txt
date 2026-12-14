@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │                                                                          │  
+  │ Open elsewhere                                                           │  
+  │ v                  Open chat in a right split                   browsing │  
+  │ t                  Open chat in a new tab                       browsing │  
+  │ V                  Open chat in a split below                   browsing │  
+  │ P                  Choose where to open the chat                browsing │  
+  │ w                  Open in the web app                  browsing, picker │  
+  │                                                                          │  
+  │ App                                                                      │  
+  │ ctrl+p             Open or close commands                       anywhere │  
+  │ enter              Run the selected command                      palette │  
+  │ up                 Command cursor up                             palette │  
+  │ down               Command cursor down                           palette │  
+  │ ?                  Keys and help                      browsing, overlays │  
+  │ esc                Clear filter, or close          picker, help, palette │  
+  │ q                  Quit                          lists, git, stats, apps │  
+  │ ctrl+c             Quit now                              anywhere, fixed │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ quit.force  default ctrl+c                                               │  
+  │ Fixed: ctrl+c always quits tec-h, so it cannot be changed.               │  
+  ╰──────────────────────────────────────────────────────────────── 135/209 ─╯  
+ this Mac │ Quit now is fixed                                                   
+ j/k move  pgdown page  ?/esc close                                             

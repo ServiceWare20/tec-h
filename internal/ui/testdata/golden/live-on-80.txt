@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [a] Agents  10, 5 running ──────────────────╮
+│›● this Mac                   ││       task, role    ctx  mem work        ETA │
+╰──────────────────────────────╯│ ✓ ├── 0.1 curiosi…            18m            │
+╭─ [2] Projects  4 ────────────╮│ ✢ ├─▾ S1.R2 desig…  30%        6m     ~18:03 │
+│›No project   ~/.t/scratch 27 ││ ✢ │  ├─▾ Fetch Go…             1m            │
+│ GAMMA        ~/W/G/GAMMA   7 ││ ○ │  │  ├── Measu…             0s            │
+│ GAMMA        ~/GAMMA       1 ││ ✓ │  │  └── Read …            41s            │
+│ Gull         ~/W/G/Gull   17 ││ ◆ │  └── Ask abou…             2m            │
+╰──────────────────────────────╯│ ✢ ├── S3 engineer             43m   late 23m │
+╭─ [3] Chats  No project ──────╮│ ✢ ├── S4 engineer             21m      18:19 │
+│›✢ T3 CLI Availab…            ││ ∥ ├── S3.F1 engin…            10m            │
+│ ✓ Precomputes Sa…            ││ ✢ └── S5 qa-tester             5m            │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ S1.R2 designer  Do plan.md section S1b       │
+│                              ││ ● running  claudeAgent · opus-5-5  WebFetch  │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Bash…               
+ j/k move  enter read  o order  l expand  h collapse  a close  v split  ? help  

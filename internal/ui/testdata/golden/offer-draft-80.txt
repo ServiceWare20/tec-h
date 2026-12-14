@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                 ╭─ Open in tmux ─────────────────────────────╮                 
+                 │ No window to open over ssh.                │                 
+                 │ Run tec-h in tmux to open chats beside it: │                 
+                 │   tmux new -A -s tec-h tec-h               │                 
+                 │                                            │                 
+                 │ Start tmux and reopen tec-h inside it, on  │                 
+                 │ T3 CLI Availability?                       │                 
+                 │ Yes loses the unsent text in the message   │                 
+                 │ box.                                       │                 
+                 │ Yes, start tmux                            │                 
+                 │ No                                         │                 
+                 │                                            │                 
+                 │ tec-h closes here and opens again in tmux  │                 
+                 │ session tec-h.                             │                 
+                 ╰────────────────────────────────────────────╯                 
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…            
+ j/k move  enter choose  esc close  ? help                                      

@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Kit  Loaded · Context saver · History ──────╮
+╰──────────────────────────────╯│ Per level and role, last 7 days: median      │
+╭─ [2] Projects  4 ────────────╮│ tokens per run and must-fix findings per     │
+│›No project   …/.t/scratch 27 ││ check round.                                 │
+│ GAMMA        …x/W/G/GAMMA  7 ││                                              │
+│ GAMMA        /U/x/GAMMA    1 ││ level  role    tokens must-fix reduction     │
+│ Gull         …/x/W/G/Gull 17 ││ Auto   engineer  268k      1.0 varies        │
+╰──────────────────────────────╯│ Custom engineer  233k      1.0 varies        │
+╭─ [3] Chats  No project ──────╮│ Off    engineer  412k      1.2 baseline      │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ Custom · engineer: 233k a run, 44% under Off │
+│                              ││ 4 runs, 3 check rounds, 3 must-fix findings. │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────── last 7 days ─╯
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5                  
+ j/k move  { } views  m modes  ctrl+p commands  ? help  q quit                  

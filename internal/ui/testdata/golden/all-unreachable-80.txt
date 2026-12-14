@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Chat ───────────────────────────────────╮
+│ ● All machines               ││                                              │
+│ ● this Mac                   ││ No chat open.                                │
+│ ✕ devbox  ssh: connect to h… ││ Pick a chat on the left with enter, or press │
+│  ssh: connect to host devbox ││ n for a new chat.                            │
+│  port 22: Operation timed out││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [2] Projects  7 ────────────╮│                                              │
+│›No project …scratch this Mac ││                                              │
+│ GAMMA      …G/GAMMA this Mac ││                                              │
+│ GAMMA      ~/GAMMA  this Mac ││                                              │
+│ devbox is unreachable.       ││                                              │
+│ Press r to try again.        ││                                              │
+╰───────────────────── 3 of 7 ─╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter switch  tab pane  z hide sidebar  ctrl+p commands  ? help  q quit        

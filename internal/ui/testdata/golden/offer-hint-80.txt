@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                 ╭─ Open in tmux ─────────────────────────────╮                 
+                 │ No window to open over ssh.                │                 
+                 │ Run tec-h in tmux to open chats beside it: │                 
+                 │   tmux new -A -s tec-h tec-h               │                 
+                 ╰────────────────────────────────────────────╯                 
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…            
+ enter/esc close  ? help                                                        

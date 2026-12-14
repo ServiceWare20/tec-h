@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ up                 Command cursor up                                                     palette │                                                  
+                                                  │ down               Command cursor down                                                   palette │                                                  
+                                                  │ ?                  Keys and help                                              browsing, overlays │                                                  
+                                                  │ esc                Clear filter, or close                                  picker, help, palette │                                                  
+                                                  │ q                  Quit                                                  lists, git, stats, apps │                                                  
+                                                  │ ctrl+c             Quit now                                                      anywhere, fixed │                                                  
+                                                  │ enter              Change the selected key                                                  help │                                                  
+                                                  │ backspace          Put back the default key                                                 help │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Lists  built in, cannot be rebound                                                               │                                                  
+                                                  │ up, k              Up                                                    projects, chats, picke… │                                                  
+                                                  │ down, j            Down                                                  projects, chats, picke… │                                                  
+                                                  │ left, h, pgup, b,  Previous page                                         projects, chats, picke… │                                                  
+                                                  │ u                                                                                                │                                                  
+                                                  │ right, l, pgdown,  Next page                                             projects, chats, picke… │                                                  
+                                                  │ f, d                                                                                             │                                                  
+                                                  │ home, g            Go to start                                           projects, chats, picke… │                                                  
+                                                  │ end, G             Go to end                                             projects, chats, picke… │                                                  
+                                                  │ /                  Filter                                                projects, chats, agent… │                                                  
+                                                  │ up, k              Up                                                                     agents │                                                  
+                                                  │ down, j            Down                                                                   agents │                                                  
+                                                  │ pgup, b, u         Previous page                                                          agents │                                                  
+                                                  │ pgdown, f, d       Next page                                                              agents │                                                  
+                                                  │ home, g            Go to start                                                            agents │                                                  
+                                                  │ end, G             Go to end                                                              agents │                                                  
+                                                  │ esc                Clear the filter                                                       filter │                                                  
+                                                  │ enter, tab,        Keep the filter                                                        filter │                                                  
+                                                  │ shift+tab, ctrl+k,                                                                               │                                                  
+                                                  │ up, ctrl+j, down                                                                                 │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Scroll  built in, cannot be rebound                                                              │                                                  
+                                                  │ pgdown, space, f   Page down                                               transcript, help, git │                                                  
+                                                  │ pgup, b            Page up                                                 transcript, help, git │                                                  
+                                                  │ u                  Half page up                                            transcript, help, git │                                                  
+                                                  │ d, ctrl+d          Half page down                                          transcript, help, git │                                                  
+                                                  │ up, k              Up                                                      transcript, help, git │                                                  
+                                                  │ down, j            Down                                                    transcript, help, git │                                                  
+                                                  │ left, h            Scroll left                                             transcript, help, git │                                                  
+                                                  │ right, l           Scroll right                                            transcript, help, git │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Editing  built in, cannot be rebound                                                             │                                                  
+                                                  │ right, ctrl+f      Character forward                                     filter, palette, branch │                                                  
+                                                  │ left, ctrl+b       Character back                                        filter, palette, branch │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ list.Filter  built in, cannot be rebound                                                         │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ╰──────────────────────────────────────────────────────────────────────────────────────── 160/197 ─╯                                                  
+ this Mac │ Filter is built in, cannot be rebound                                                                                                                                                       
+ j/k move  pgdown page  ?/esc close                                                                                                                                                                     

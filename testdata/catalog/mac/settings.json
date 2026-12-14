@@ -1,0 +1,122 @@
+{
+  "favorites": [
+    {
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5"
+    },
+    {
+      "provider": "hermes",
+      "model": "openrouter:deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "provider": "claudeMax",
+      "model": "claude-opus-5-5"
+    },
+    {
+      "provider": "antigravity",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "provider": "codex",
+      "model": "gpt-6-astra"
+    },
+    {
+      "provider": "claudeAgent",
+      "model": "claude-fable-5-2"
+    },
+    {
+      "provider": "claudeMax",
+      "model": "claude-fable-5-2"
+    },
+    {
+      "provider": "codex",
+      "model": "gpt-6.2-astra"
+    },
+    {
+      "provider": "codex",
+      "model": "gpt-6.2-sol"
+    },
+    {
+      "provider": "claudeAgent",
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "provider": "claudeMax",
+      "model": "claude-sonnet-5-5"
+    }
+  ],
+  "fallbackModelSelection": {
+    "instanceId": "claudeAgent",
+    "model": "claude-opus-5-5"
+  },
+  "projectSettingsFolded": true,
+  "enableAgentDeviceAccess": true,
+  "enableDeviceSupport": true,
+  "deviceOnboardingCompleted": true,
+  "simlockDeviceHostsEnabled": true,
+  "idleCompaction": "onReturn",
+  "autoResumeLimitedThreads": true,
+  "linkedEnvironmentsEnabled": true,
+  "providerInstances": {
+    "antigravity": {
+      "driver": "antigravity",
+      "enabled": true
+    },
+    "pi": {
+      "driver": "pi",
+      "enabled": true
+    },
+    "hermes": {
+      "driver": "acpRegistry",
+      "displayName": "Hermes",
+      "enabled": true,
+      "config": {
+        "source": "local",
+        "commandPath": "/Users/x/.local/bin/hermes",
+        "commandArgs": [
+          "acp",
+          "--accept-hooks"
+        ]
+      }
+    },
+    "claudeMax": {
+      "driver": "claudeAgent",
+      "displayName": "Claude (Max)",
+      "enabled": true,
+      "config": {
+        "homePath": "/Users/x/.claude-max",
+        "launchArgs": "--chrome"
+      }
+    },
+    "claudeAgent": {
+      "driver": "claudeAgent",
+      "enabled": true,
+      "config": {
+        "launchArgs": "--chrome"
+      }
+    },
+    "claudeThird": {
+      "driver": "claudeAgent",
+      "displayName": "Claude (Third Subscription)",
+      "enabled": true,
+      "config": {
+        "homePath": "/Users/x/.claude-t3-third",
+        "launchArgs": "--chrome"
+      }
+    },
+    "adastrion": {
+      "driver": "acpRegistry",
+      "displayName": "Adastrion",
+      "enabled": true,
+      "config": {
+        "source": "local",
+        "commandPath": "/Users/x/.local/bin/hermes",
+        "commandArgs": [
+          "-p",
+          "adastrion",
+          "acp"
+        ]
+      }
+    }
+  }
+}

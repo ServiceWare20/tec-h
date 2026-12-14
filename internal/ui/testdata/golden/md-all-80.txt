@@ -1,0 +1,28 @@
+# Title one
+
+## The setup it can run
+
+Some bold and emph and strike text with `inline code`, a link
+https://example.com/x and https://bare.example.com.
+
+```bash
+echo hello   world
+```
+
+- item one
+- item two
+  - nested
+
+
+1. first
+2. second
+
+> quoted line here more
+
+ Name                                  │ Status
+──────────────────────────────────────────────────────────────────────────────
+ alpha                                 │ ok
+
+────────────────────────────────────────────────────────────────────────────────
+
+alt text https://img.example/x.png

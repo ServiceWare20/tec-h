@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Kit  Loaded · Context saver · History ──────╮
+╰──────────────────────────────╯│ Can't read 2 transcripts (permission         │
+╭─ [2] Projects  4 ────────────╮│ denied). Their runs show as not measured,    │
+│›No project   …/.t/scratch 27 ││ never as 0.                                  │
+│ GAMMA        …x/W/G/GAMMA  7 ││                                              │
+│ GAMMA        /U/x/GAMMA    1 ││ level  role    tokens must-fix reduction     │
+│ Gull         …/x/W/G/Gull 17 ││ Off    engineer  412k      1.2 baseline      │
+╰──────────────────────────────╯│ Medium engineer  251k      1.5 ◆ findings up │
+╭─ [3] Chats  No project ──────╮│ Medium checker  98.0k      0.0 estimate      │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ Off · engineer: 412k a run                   │
+│                              ││ 6 runs, 4 check rounds, 5 must-fix findings. │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────── last 7 days ─╯
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5                  
+ j/k move  { } views  m modes  ctrl+p commands  ? help  q quit                  

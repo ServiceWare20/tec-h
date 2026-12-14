@@ -1,0 +1,9 @@
+#!/bin/sh
+out="${T3C_FAKE_OUT}/${TMUX_PANE:-bare}"
+tmp="${out}.tmp.$$"
+: > "$tmp"
+for arg in "$@"; do
+	printf '%s\n' "$arg" >> "$tmp"
+done
+mv "$tmp" "$out"
+sleep 30

@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                        ╭─ Question from Precomputes Sample Previews on CPU ───────────────────────────────────╮                                                        
+                                                        │ Pick a colour                                                             one choice │                                                        
+                                                        │ Which colour should the button be?                                                   │                                                        
+                                                        │                                                                                      │                                                        
+                                                        │ ✓ Red                                                                                │                                                        
+                                                        │      warm                                                                            │                                                        
+                                                        │   Blue                                                                               │                                                        
+                                                        │      cool                                                                            │                                                        
+                                                        │   Green                                                                              │                                                        
+                                                        │      calm                                                                            │                                                        
+                                                        │   Other: type an answer                                                              │                                                        
+                                                        │                                                                                      │                                                        
+                                                        │   Sign in to T3 on this Mac                               tec-h makes a one-use code │                                                        
+                                                        │   Sign in to T3 with a code                                     code from the T3 app │                                                        
+                                                        │   Sign in to T3 in this Mac's browser                              opens the browser │                                                        
+                                                        │ Your picks are kept. One sign-in lasts 30 days.                                      │                                                        
+                                                        ╰──────────────────────────────────────────────────────────────────────────────────────╯                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ◆ waiting for you                                                                                                                             
+ j/k move  enter sign in  w answer in T3  esc close  ? help                                                                                                                                             

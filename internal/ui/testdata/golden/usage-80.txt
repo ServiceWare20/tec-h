@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  ╭─ Usage ──────────────────────────────────────────────────────────────────╮  
+  │ this Mac           5 hours                 week                   as of  │  
+  │ Codex              reset at 16:53          ─────  47% 10:53       17:23  │  
+  │ Claude             ─────  85% 19:53        ─────  19% Sat 15:53          │  
+  │ Claude (Max)     ✓ limited until 20:53     ─────  45% Sun 21:53          │  
+  │ Claude (Third S…   no numbers yet: send one message with it              │  
+  │ Antigravity        no data                                               │  
+  │                                                                          │  
+  │ devbox             5 hours                 week                   as of  │  
+  │ Codex              ─────   6% 18:53        ─────  45% Fri 09:53          │  
+  │ Claude             ─────  30% 18:53        ─────  45% Sun 11:53          │  
+  │ Claude (Team)      no numbers yet: send one message with it              │  
+  ╰───────────────────────────────────────────── ✓ this chat's subscription ─╯  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…            
+ j/k scroll  esc close  ? help                                                  

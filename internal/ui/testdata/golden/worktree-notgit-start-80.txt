@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] New chat in GAMMA ──────────────────────╮
+│›● this Mac                   ││ + new chat in a worktree  claudeAgent · opu… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ branch  tec-h/3f9a1c                         │
+│ No project   ~/.t/scratch 27 ││ folder  chosen by T3, under ~/.t3/worktrees  │
+│›GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││ Not a git repository.                        │
+│ Gull         ~/W/G/Gull   17 ││ GAMMA is not kept in git, so it has no       │
+╰──────────────────────────────╯│ branches. Press esc, then n for a normal     │
+╭─ [3] Chats  GAMMA ───────────╮│ chat.                                        │
+│›◆ Deploy to Integration… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › hi                                         │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ Couldn't start the chat: Not a git repository.                      
+ enter send  shift+tab branch  ctrl+j new line  esc leave box  esc ? help       

@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                 ╭─ Open in tmux ─────────────────────────────╮                 
+                 │ No window to open over ssh.                │                 
+                 │ tmux is not installed. Install it with     │                 
+                 │   sudo dnf install tmux                    │                 
+                 │ or                                         │                 
+                 │   sudo apt install tmux                    │                 
+                 │ then run tec-h in tmux:                    │                 
+                 │   tmux new -A -s tec-h tec-h               │                 
+                 ╰────────────────────────────────────────────╯                 
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…            
+ enter/esc close  ? help                                                        

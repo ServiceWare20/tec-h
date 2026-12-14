@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                                                     No project on this Mac 
+│›● this Mac                                         reachable │╭─ Stats  Chats · Sub-agents ────────────────────────────────────────────────────╮╭─ T3 CLI Availability ──────────────────────────────╮
+╰──────────────────────────────────────────────────────────────╯│   chat                                             tokens    cost~  work agents││ ● running  62 turns, 6h24 work                     │
+╭─ [2] Projects  4 ────────────────────────────────────────────╮│ ● T3 CLI Availability                               330M+    ~$175  6h24     84││ claudeAgent · opus-5-5                             │
+│›No project            ~/.t3/scratch                  27  now ││ ✓ Improve Agent Workflow Quality                    188M+     ~$96  1h19     59││                                                    │
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││ ✓ Masi Viler Cozeb Rebo Ziric                       110M+     ~$36   55m     13││ own       43.0M+    ~$15                           │
+│ GAMMA                 ~/GAMMA                         1  now ││ ✓ Content Studio sync                               102M+    ~$112  5h50      8││   cache read      42.1M                            │
+│ Gull                  ~/Work/GitHub_Repo/Gull        17  now ││ ✓ Project Harnesses for Quality Control             81.7M     ~$36  3h46     47││   cache write      729k                            │
+╰──────────────────────────────────────────────────────────────╯│                                                                                ││   new input         648                            │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                ││   output           164k                            │
+│›● T3 CLI Availability                        opus-5-5    now ││                                                                                ││ agents      288M   ~$160                           │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5    now ││                                                                                ││ total      330M+   ~$175                           │
+│                                                              ││                                                                                ││ provider counted 514M inside agents, not added     │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││ Agents  84, 28 in parent                           │
+│                                                              ││                                                                                ││ ● G-S1                               42s      2.7M │
+│                                                              ││                                                                                ││ ● U-S1.C.r2                          48s      1.5M │
+│                                                              ││                                                                                ││ ✓ Harness tie-breaker                40s      2.9M │
+│                                                              ││                                                                                ││ ✓ Codex review                        2m in parent │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││────────────────────────────────────────────────────────────────────────────────││                                                    │
+│                                                              ││   Total  5 chats                                    812M+    ~$455   18h    211││                                                    │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰─────────────────────────────────────────────── Running first  ·  this project ─╯╰────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ e close detail  j/k move  enter open  < > width  { } views  ctrl+p commands  ? help  q quit                                                                                                            

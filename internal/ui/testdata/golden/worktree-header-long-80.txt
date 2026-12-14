@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Login form ─────────────────────────────╮
+│›● this Mac                   ││ ✓ done  …me-for-the-login-form  claudeAgent… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│ No project   ~/.t/scratch 27 ││ ── unknown sender · 17:53 ────────────────── │
+│›GAMMA        ~/W/G/GAMMA   7 ││   add a login form                           │
+│ GAMMA        ~/GAMMA       1 ││                                              │
+│ Gull         ~/W/G/Gull   17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  GAMMA ───────────╮│                                              │
+│ ◆ Deploy to Integration… now ││                                              │
+│›✓ Login form    …in-form now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5 │ ✓ done     
+ enter send  ctrl+j new line  esc leave box  ctrl+p commands  esc ? help        

@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+      ╭─ Stop a process in Add retry to the invoice sync ────────────────╮      
+      │ claude  pid 48213                                                │      
+      │ 0 MB  limit 16 GB   CPU 0%   running 0s                          │      
+      │ claude                                                           │      
+      │ in ~/.t3/scratch                                                 │      
+      │ this chat's agent; it started no other process                   │      
+      │                                                                  │      
+      │ Nothing to stop. The memory is in the agent itself, and Guard    │      
+      │ never stops an agent.                                            │      
+      │ To end the run, press esc, then x on the chat.                   │      
+      ╰──────────────────────────────────────────────────────────────────╯      
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ● running             
+ esc close  ? help                                                              

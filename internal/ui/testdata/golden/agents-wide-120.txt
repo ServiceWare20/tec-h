@@ -1,0 +1,40 @@
+╭─ [1] Machine ──────────────────────╮╭─ [4] T3 CLI Availability ──────────╮╭─ [a] Agents  10, 5 running ──────────────╮
+│›● this Mac                         ││ ✢ Working…  claudeAgent · opus-5-5 ││       task, role         work        ETA │
+╰────────────────────────────────────╯├────────────────────────────────────┤│ ✓ ├── 0.1 curiosity-arc…  18m            │
+╭─ [2] Projects  4 ──────────────────╮│ Start of chat                      ││ ✢ ├─▾ S1.R2 designer       6m     ~18:03 │
+│›No project   ~/.t/scratch       27 ││ ── claudeAgent · 17:51 ─────────── ││ ✢ │  ├─▾ Fetch Google F…   1m            │
+│ GAMMA        ~/W/G/GAMMA         7 ││   Accepted and stored. Starting    ││ ○ │  │  ├── Measure gly…   0s            │
+│ GAMMA        ~/GAMMA             1 ││   layout phase 2 for the user      ││ ✓ │  │  └── Read unicod…  41s            │
+│ Gull         ~/W/G/Gull         17 ││   schedules in sequence.           ││ ◆ │  └── Ask about tree…   2m            │
+╰────────────────────────────────────╯│ ── you · 17:52 ─────────────────── ││ ✢ ├── S3 engineer         43m   late 23m │
+╭─ [3] Chats  No project ────────────╮│   progress, and minimize answers   ││ ✢ ├── S4 engineer         21m      18:19 │
+│›✢ T3 CLI Availability          now ││                                    ││ ∥ ├── S3.F1 engineer      10m            │
+│ ✓ Precomputes Sample Previews…  6m ││                                    ││ ✢ └── S5 qa-tester         5m            │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    ││                                          │
+│                                    ││                                    │├──────────────────────────────────────────┤
+│                                    ││                                    ││ 0.1 curiosity-architect  Write the plan  │
+│                                    ││                                    ││ ✓ done  claudeAgent · opus-5-5           │
+│                                    │╰────────────────────────────────────╯╰──────────────────────────────────────────╯
+│                                    │╭─ [5] Message ──────────────────────────────────────────────────────────────────╮
+│                                    ││ › Type a message                                                               │
+╰─────────────── 1 settled, s shows ─╯╰────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                                    
+ j/k move  enter read  o order  / filter  l expand  h collapse  a close  < > width  tab pane  ctrl+p commands  ? help   

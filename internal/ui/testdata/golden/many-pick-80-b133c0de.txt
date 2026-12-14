@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Git  Graph · Branches · PRs ────────────────╮
+╰──────────────────────────────╯│                                              │
+╭─ [2] Projects  4 ────────────╮│                                              │
+│›No project   ~/.t/scratch 27 ││                                              │
+│ GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││                                              │
+│ Gull         ~/W/G/Gull   17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│ ╭─ Chats that made b133c0de ───────────────╮ │
+│›● T3 CLI Availability    now ││ │ Lepuba Nomesag PR Tecore     run 9    8d │ │
+│ ✓ Precomputes Sample Pr… now ││ │ Rivalsee vs Acmex Product …  run 47   8d │ │
+│                              ││ ╰──────────────────────────────── 2 chats ─╯ │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+╰───────── 1 settled, s shows ─╯╰───── chat links: 6 of 60  ·  checked 0s ago ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ j/k move  enter open chat  esc close  ? help                                   

@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ Keys file: 2 problems  ~/.config/tec-h/keys                              │  
+  │ line 2  ctrl+i is not a key name: a terminal sends it as tab             │  
+  │ line 3  agent.toggle: unknown action                                     │  
+  │                                                                          │  
+  │ Move                                                                     │  
+  │ tab                Next panel                              browsing, box │  
+  │ shift+tab          Previous panel                          browsing, box │  
+  │ 1                  Machine panel                                browsing │  
+  │ 2                  Projects panel                               browsing │  
+  │ 3                  Chats panel                                  browsing │  
+  │ 4                  Transcript                                   browsing │  
+  │ 5                  Message box                                  browsing │  
+  │ alt+1              Machine panel, from anywhere                 anywhere │  
+  │ alt+2              Projects panel, from anywhere                anywhere │  
+  │ alt+3              Chats panel, from anywhere                   anywhere │  
+  │ alt+4              Transcript, from anywhere                    anywhere │  
+  │ alt+5              Message box, from anywhere                   anywhere │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ focus.next  default tab                                                  │  
+  │                                                                          │  
+  ╰───────────────────────────────────────────────────────────────── 17/203 ─╯  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close    

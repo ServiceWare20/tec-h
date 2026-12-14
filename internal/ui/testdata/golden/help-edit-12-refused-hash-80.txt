@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ esc                Clear filter, or go back      lists, agents, transcr… │  
+  │ k, up              Machine cursor up                             machine │  
+  │ j, down            Machine cursor down                           machine │  
+  │ g, home            Transcript top                             transcript │  
+  │ G, end             Transcript bottom                          transcript │  
+  │ esc                Leave the message box                     box, branch │  
+  │                                                                          │  
+  │ Chat                                                                     │  
+  │ enter              Send the message                                  box │  
+  │ i                  Type a message                             transcript │  
+  │ )                  Select the next agent or run               transcript │  
+  │                    marker                                                │  
+  │ (                  Select the previous marker                 transcript │  
+  │ enter              Open the selected agent                    transcript │  
+  │                    marker's chat                                         │  
+  │ n                  New chat in this project                     browsing │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ New chat in this project  browsing                                       │  
+  │ ›    Press the new key. esc cancels.                                     │  
+  │ The keys file cannot hold # or ,. Pick another key.                      │  
+  ╰───────────────────────────────────────────────────────────────── 40/209 ─╯  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ esc cancel  ctrl+c quit                                                        

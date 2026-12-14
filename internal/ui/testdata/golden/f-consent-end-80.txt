@@ -1,0 +1,24 @@
+  ╭─ Turn on Fallback ───────────────────────────────────────────────────────╮  
+  │ The risk, in the providers' words                                        │  
+  │ Anthropic: "Advertised usage limits for Pro, Max, and Ultra plans assume │  
+  │ ordinary, individual usage of Claude Code and the Agent SDK."            │  
+  │ Anthropic Consumer Terms: no access "through automated or non-human      │  
+  │ means, whether through a bot, script, or otherwise", and no "bypassing   │  
+  │ any of our systems or protective measures".                              │  
+  │ OpenAI: you may not "circumvent any rate limits or restrictions or       │  
+  │ bypass any protective measures or safety mitigations we put on our       │  
+  │ Services."                                                               │  
+  │ Moving to another account of the same provider when its limit hits is    │  
+  │ the case these lines may cover. tec-h can't tell you it is allowed. Read │  
+  │ the pages and decide:                                                    │  
+  │ https://code.claude.com/docs/en/legal-and-compliance                     │  
+  │ https://www.anthropic.com/legal/consumer-terms                           │  
+  │ https://openai.com/policies/row-terms-of-use/                            │  
+  │                                                                          │  
+  │ You can turn Fallback off here at any time.                              │  
+  │                                                                          │  
+  │ Agree and turn Fallback on                                               │  
+  │ Not now                                                                  │  
+  ╰────────────────────────────────────────────────────────────────── 37/37 ─╯  
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…     
+ j/k move  enter choose  esc not now  ? help                                    

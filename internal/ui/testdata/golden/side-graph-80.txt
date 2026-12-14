@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Commit 3212c0de ────────────────────────────╮
+╰──────────────────────────────╯│ Sasilu: suru the Batemujab leporo potu to    │
+╭─ [2] Projects  4 ────────────╮│ Dame                                         │
+│›No project   ~/.t/scratch 27 ││ Example Robin-Jackson                        │
+│ GAMMA        ~/W/G/GAMMA   7 ││ Sun 22 Nov 15:16, 8d ago                     │
+│ GAMMA        ~/GAMMA       1 ││                                              │
+│ Gull         ~/W/G/Gull   17 ││ Made in chat                                 │
+╰──────────────────────────────╯│ Kelera Batemujab Sasilu Leporo               │
+╭─ [3] Chats  No project ──────╮│   run 2  made it                             │
+│›● T3 CLI Availability    now ││   (guess: chats shared this checkout)        │
+│ ✓ Precomputes Sample Pr… now ││ c opens it                                   │
+│                              ││                                              │
+│                              ││ Batemujab cukuf libigiket from the zipera    │
+│                              ││ jima and the mejanu jima.                    │
+│                              ││                                              │
+│                              ││ Files  1 changed  +0 -3                      │
+│                              ││    +0   -3 …ontend/src/components/Header.tsx │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ e esc back to list  j/k move  enter open  ctrl+p commands  ? help  q quit      

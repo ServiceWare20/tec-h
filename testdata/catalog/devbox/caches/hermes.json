@@ -1,0 +1,3 @@
+{"instanceId": "hermes", "driver": "acpRegistry", "displayName": "Hermes", "enabled": true, "status": "ready", "models": [
+  {"slug": "anthropic:claude-opus-5-5", "name": "Anthropic · claude-opus-5-5", "isDefault": true, "capabilities": {"optionDescriptors": [{"id": "_t3/session-mode", "label": "Mode", "type": "select", "options": [{"id": "default", "label": "Default", "isDefault": true}]}]}}
+]}

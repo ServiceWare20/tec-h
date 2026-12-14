@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] New chat in No project ─────────────────╮
+│›● this Mac                   ││ + new chat  claudeAgent · opus-5-5           │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Type the first message and press enter. It   │
+│›No project   ~/.t/scratch 27 ││ starts a chat in /Users/x/.t3/scratch with   │
+│ GAMMA        ~/W/G/GAMMA   7 ││ claudeAgent · opus-5-5.                      │
+│ GAMMA        ~/GAMMA       1 ││                                              │
+│ Gull         ~/W/G/Gull   17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter send  ctrl+j new line  esc leave box  ctrl+p commands  esc ? help        

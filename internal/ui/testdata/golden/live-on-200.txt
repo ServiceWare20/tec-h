@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮╭─ [4] T3 CLI Availability ──────────────────────────────────────────────────────╮╭─ [a] Agents  10, 5 running ────────────────────────╮
+│›● this Mac                                         reachable ││ ✢ Bash…  claudeAgent · opus-5-5                                 checked 0s ago ││       task, role          ctx  mem work        ETA │
+╰──────────────────────────────────────────────────────────────╯│ Bash: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx…   active 5s ago  ctx 25% ││ ✓ ├── 0.1 curiosity-arc…            18m            │
+╭─ [2] Projects  4 ────────────────────────────────────────────╮├────────────────────────────────────────────────────────────────────────────────┤│ ✢ ├─▾ S1.R2 designer      30%        6m     ~18:03 │
+│›No project            ~/.t3/scratch                  27  now ││ Start of chat                                                                  ││ ✢ │  ├─▾ Fetch Google F…             1m            │
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││ ── claudeAgent · 17:51 ─────────────────────────────────────────────────────── ││ ○ │  │  ├── Measure gly…             0s            │
+│ GAMMA                 ~/GAMMA                         1  19h ││   Accepted and stored. Starting layout phase 2 for the user schedules in       ││ ✓ │  │  └── Read unicod…            41s            │
+│ Gull                  ~/Work/GitHub_Repo/Gull        17   1h ││   sequence.                                                                    ││ ◆ │  └── Ask about tree…             2m            │
+╰──────────────────────────────────────────────────────────────╯│ ── you · 17:52 ─────────────────────────────────────────────────────────────── ││ ✢ ├── S3 engineer                   43m   late 23m │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│   progress, and minimize answers                                               ││ ✢ ├── S4 engineer                   21m      18:19 │
+│›✢ T3 CLI Availability                                    now ││                                                                                ││ ∥ ├── S3.F1 engineer                10m            │
+│ ✓ Precomputes Sample Previews on C…                       6m ││                                                                                ││ ✢ └── S5 qa-tester                   5m            │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                │├────────────────────────────────────────────────────┤
+│                                                              ││                                                                                ││ S1.R2 designer  Do plan.md section S1b             │
+│                                                              ││                                                                                ││ ● running  claudeAgent · opus-5-5  WebFetch        │
+│                                                              │╰────────────────────────────────────────────────────────────────────────────────╯╰────────────────────────────────────────────────────╯
+│                                                              │╭─ [5] Message ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                              ││ › Type a message                                                                                                                     │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Bash…                                                                                                                                       
+ j/k move  enter read  o order  / filter  l expand  h collapse  a close  < > width  tab pane  v split  ctrl+p commands  E full text  ? help                                                             

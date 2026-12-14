@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✢ Working…  Guard rules not active  claudeA… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   …/.t/scratch 27 ││ ── claudeAgent · 17:51 ───────────────────── │
+│ GAMMA        …x/W/G/GAMMA  7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        /U/x/GAMMA    1 ││   2 for the user schedules in sequence.      │
+│ Gull         …/x/W/G/Gull 17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││ Guard rules not active (project settings     │
+│ ✓ Precomputes Sample Pr…  6m ││ turn hooks off):                             │
+│                              ││ /Users/x/.t3/scratch/.claude/settings.json   │
+│                              ││ sets disableAllHooks, so no tool call in     │
+│                              ││ this chat is checked. Guard rules protect    │
+│                              ││ edits and common shell writes, not every     │
+│                              ││ write a program makes.                       │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…     
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

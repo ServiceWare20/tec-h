@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ✓ done  claude · opus-5-5     checked 0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   …billing-api 27 ││ ── claude · 17:51 ────────────────────────── │
+│ GAMMA        …x/W/G/GAMMA  7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        /U/x/GAMMA    1 ││   2 for the user schedules in sequence.      │
+│ Gull         …/x/W/G/Gull 17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✓ Add retry to the invo… now ││ ✕ Fallback did not move this chat. It hit    │
+│ ✓ Precomputes Sample Pr…  6m ││ its limit 3 min ago and Fallback is on.      │
+│                              ││ Its log says: step 2 claude:work: claude     │
+│                              ││ auth status failed (exit 1).                 │
+│                              ││ Run tec-h fallback check to see which step   │
+│                              ││ can't run.                                   │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ Fallback stuck: 1 chat │ new: claudeAgent · opus-5-5 │ ✓ done       
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

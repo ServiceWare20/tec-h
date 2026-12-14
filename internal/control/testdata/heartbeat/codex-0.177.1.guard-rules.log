@@ -1,0 +1,2 @@
+{"chat":"c1","tool":"Bash","tool_use_id":"call_shell_1","decision":"allow"}
+{"chat":"c1","tool":"apply_patch","tool_use_id":"call_patch_1","decision":"allow"}

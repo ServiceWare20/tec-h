@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Git  Graph · Branches · PRs ────────────────╮
+╰──────────────────────────────╯│ │ ● │    Lusenuj musogu goni and piseca…   8d│
+╭─ [2] Projects  4 ────────────╮│ │ ● │    CI zebog negur: nenam the dufa…   8d│
+│›No project   ~/.t/scratch 27 ││ │ │ ●    origin/main, origin/dev  Vacok…   2d│
+│ GAMMA        ~/W/G/GAMMA   7 ││ │ ● │    Citumu 2027 tideku vopam: fefo…   2d│
+│ GAMMA        ~/GAMMA       1 ││ │ ● │    Citumu 2027 kome B: 20 feature…   2d│
+│ Gull         ~/W/G/Gull   17 ││ │ ● │    Citumu 2027 kome A: musatekor,…   2d│
+╰──────────────────────────────╯│ │ ● │    Citumu 2027 meseritelu: 22 Vac…   2d│
+╭─ [3] Chats  No project ──────╮│ │ ● │    Workbuilder: lura Remy ketuha     6d│
+│›● T3 CLI Availability    now ││ │ │ ●    main  Workbuilder: lura Remy k…   6d│
+│ ✓ Precomputes Sample Pr… now ││ │ │ │ ●  zosubo/main-fit-vumu-…  Zosubo…   8d│
+│                              ││ │ │ ● │  Lusenuj musogu goni and piseca…   8d│
+│                              ││ │ ● │ │  origin/RemysBranch  Luzoco, AI…   8d│
+│                              ││ │ │ ● │  CI zebog negur: nenam the dufa…   8d│
+│                              ││ │ │ ● │  Sasilu: suru the Batemujab lep…   8d│
+│                              ││ │ │ │ ●  Sasilu: suru the Batemujab lep…   8d│
+│                              │├──────────────────────────────────────────────┤
+│                              ││ 3212c0de  Sasilu: suru the Batemujab leporo …│
+│                              ││ Example Robin-Jackson  Sun 22 Nov 15:16, 8d …│
+│                              ││ made in: Kelera Batemujab … +1  run 2 (guess)│
+╰───────── 1 settled, s shows ─╯╰───── chat links: 6 of 60  ·  checked 0s ago ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter diff  c chat  e detail  { } views  ctrl+p commands  ? help  q quit       

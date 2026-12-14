@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                                                     No project on this Mac 
+│›● this Mac                                         reachable │╭─ Git  Graph · Branches · PRs ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+╰──────────────────────────────────────────────────────────────╯│ #    state   checks  title                                          branch                            made in chat                age│
+╭─ [2] Projects  4 ────────────────────────────────────────────╮│ #12  open    ✕       Bireru AI Zigenuseg / AI Meke as ropevepoli ja… RankViaAPI_branch → features      Rivalsee vs Acmex Produ…    1d│
+│›No project            ~/.t3/scratch                  27  now ││ #9   draft   ◌       RankViaAPI mabinob, ticoze-zov mocibim, Sibade… RankViaAPI_branch → main          Rivalsee vs Acmex Produ…   17d│
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││ #7   open            Sinusa vekac difav dufa on its own gupukacobo,… paj-sinusa-jogu-v… → main         Cipi Workbuilder           19d│
+│ GAMMA                 ~/GAMMA                         1  now ││ #13  merged  ✕       Gekecog linekur johom only kilecef lob kikejad… paj/gekecog-hujog… → main         Compact Row Totals a… +1   16d│
+│ Gull                  ~/Work/GitHub_Repo/Gull        17  now ││ #11  merged  ✓       Dev: RankViaAPI mabinob, ticoze gaps, AI gep h… RankViaAPI_branch → dev                                      17d│
+╰──────────────────────────────────────────────────────────────╯│ #4   closed  ✕       ACM-301, ACM-302: luva ganer ruhot buduz filoh… acm-301-302-scan-… → main                                    23d│
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                                                                      │
+│›● T3 CLI Availability                        opus-5-5    now ││                                                                                                                                      │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5    now ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              │├──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│                                                              ││ #13  Gekecog linekur johom only kilecef lob kikejadu gopu                                                                            │
+│                                                              ││ merged  checks ✕ failing  review none  main ← paj/gekecog-hujoge-kilecef-only  +47 -6  ExampleCorp20                                 │
+│                                                              ││ made in: Compact Row Totals and Extended Sorting +1  c lists them  w opens the PR                                                    │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰─────────────────────────────────────────────────────────────────────────────────────────────────── 6 PRs from gh  ·  checked 0s ago ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ enter details  c chat  w web  e detail  { } views  r refresh  ctrl+p commands  ? help  q quit                                                                                                          

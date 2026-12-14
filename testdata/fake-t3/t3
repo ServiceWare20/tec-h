@@ -1,0 +1,53 @@
+#!/bin/sh
+# Fake `t3`: logs argv (one per line, then "--") and stdin; replies from fixtures in $FAKE_T3_DIR.
+{ printf '%s\n' "$@"; echo "--"; } >> "$FAKE_T3_LOG"
+[ -n "$FAKE_T3_SLEEP" ] && sleep "$FAKE_T3_SLEEP"
+[ -n "$FAKE_T3_LONGERR" ] && { head -c 2000 /dev/zero | tr '\0' x >&2; exit 1; }
+# FAKE_T3_VERSION: the --version line (default "t3 v0.1.11"; set empty for no output). FAKE_T3_NO_OPTION set: help as v0.1.9, without --option.
+case "$*" in
+  --version) printf '%s\n' "${FAKE_T3_VERSION-t3 v0.1.11}"; exit 0 ;;
+  "thread start --help")
+    echo "Usage: t3 thread start <project> <message> [flags]"
+    echo "  --provider string   Provider instance id"
+    echo "  --model string      Model slug. Needs --provider"
+    [ -n "$FAKE_T3_NO_OPTION" ] || echo "  --option string     Model option as id=value. Needs --provider and --model"
+    echo "  --json              Print JSON"
+    exit 0 ;;
+esac
+case "$1 $2" in
+  "environment list") e=${FAKE_T3_ENVS:-environments.json}; case $e in /*) ;; *) e=$FAKE_T3_DIR/$e ;; esac; cat "$e" ;;
+  # FAKE_T3_LISTS: a folder of <project folder name>.json lists, used when one matches the --project value.
+  "thread list")
+    f=$FAKE_T3_DIR/${FAKE_T3_LIST:-thread-list.json}
+    [ -n "$FAKE_T3_LISTS" ] && [ -f "$FAKE_T3_LISTS/${4##*/}.json" ] && f=$FAKE_T3_LISTS/${4##*/}.json
+    cat "$f" ;;
+  "thread show") cat "$FAKE_T3_DIR/${FAKE_T3_SHOW:-thread-show.json}" ;;
+  "thread send") cat > "$FAKE_T3_LOG.stdin"; cat "$FAKE_T3_DIR/${FAKE_T3_SEND:-send-started.json}" ;;
+  "thread start") cat > "$FAKE_T3_LOG.stdin"; echo '{"threadId":"mcp:new-thread","link":"https://app.t3.codes/x"}' ;;
+  # FAKE_T3_SESSIONS: the session list, a name in $FAKE_T3_DIR or an absolute path. FAKE_T3_REVOKE_FAIL set: every revoke fails.
+  "auth session")
+    case "$3" in
+      list) s=${FAKE_T3_SESSIONS:-sessions.json}; case $s in /*) ;; *) s=$FAKE_T3_DIR/$s ;; esac; cat "$s" ;;
+      revoke) [ -n "$FAKE_T3_REVOKE_FAIL" ] && { echo "fake-t3: revoke refused" >&2; exit 1; }; echo "revoked $4" ;;
+      *) echo "fake-t3: unexpected: $*" >&2; exit 2 ;;
+    esac ;;
+  # FAKE_T3_PAIR_FAIL set: create exits 1. FAKE_T3_PAIR_BAD set: create prints that text and exits 0.
+  "auth pairing")
+    case "$3" in
+      create)
+        [ -n "$FAKE_T3_PAIR_FAIL" ] && { echo "fake-t3: pairing refused" >&2; exit 1; }
+        [ -n "$FAKE_T3_PAIR_BAD" ] && { printf '%s' "$FAKE_T3_PAIR_BAD"; exit 0; }
+        echo '{"id":"p1","credential":"ABCDEFGHJKMN","expiresAt":"2026-12-11T12:00:00Z","label":"t3c","scopes":[]}' ;;
+      revoke) echo "revoked $4" ;;
+      *) echo "fake-t3: unexpected: $*" >&2; exit 2 ;;
+    esac ;;
+  # FAKE_T3_DEVICES: the connect-device list JSON, a name in $FAKE_T3_DIR or an absolute path. FAKE_T3_DEV_FAIL set: exits 1.
+  "auth connect-device")
+    case "$3" in
+      list)
+        [ -n "$FAKE_T3_DEV_FAIL" ] && { echo "fake-t3: unknown command connect-device" >&2; exit 1; }
+        d=${FAKE_T3_DEVICES:-devices.json}; case $d in /*) ;; *) d=$FAKE_T3_DIR/$d ;; esac; cat "$d" ;;
+      *) echo "fake-t3: unexpected: $*" >&2; exit 2 ;;
+    esac ;;
+  *) echo "fake-t3: unexpected: $*" >&2; exit 2 ;;
+esac

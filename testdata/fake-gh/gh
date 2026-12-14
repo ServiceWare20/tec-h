@@ -1,0 +1,22 @@
+#!/bin/sh
+# Fake `gh`: logs argv (one per line, then "--") and the prompt env, then replies.
+# FAKE_GH_PRS: the `pr list` JSON file. FAKE_GH_FAIL set: `pr list` prints it to stderr and exits 1.
+# FAKE_GH_AUTH: the exit code of `auth status` (default 0). FAKE_GH_REPOS: a file of "asked current" lines for `api repos/<asked>`.
+# FAKE_GH_API_SLEEP: seconds each `api` call takes. FAKE_GH_API_LOG: a file that gets one line per `api` call.
+{ echo "GH_PROMPT_DISABLED=$GH_PROMPT_DISABLED GH_NO_UPDATE_NOTIFIER=$GH_NO_UPDATE_NOTIFIER NO_COLOR=$NO_COLOR"; printf '%s\n' "$@"; echo "--"; } >> "$FAKE_GH_LOG"
+case "$1 $2" in
+  "pr list")
+    [ -n "$FAKE_GH_FAIL" ] && { printf '%s\n' "$FAKE_GH_FAIL" >&2; exit 1; }
+    cat "$FAKE_GH_PRS" ;;
+  "auth status")
+    [ -n "$FAKE_GH_HOSTS" ] && [ -f "$FAKE_GH_HOSTS" ] && cat "$FAKE_GH_HOSTS"
+    exit "${FAKE_GH_AUTH:-0}" ;;
+  "api repos/"*)
+    [ -n "$FAKE_GH_API_LOG" ] && echo "$2" >> "$FAKE_GH_API_LOG" # one short write per call: lookups run side by side
+    [ -n "$FAKE_GH_API_SLEEP" ] && sleep "$FAKE_GH_API_SLEEP"
+    asked=${2#repos/}
+    cur=$(awk -v a="$asked" '$1 == a { print $2 }' "${FAKE_GH_REPOS:-/dev/null}")
+    [ -z "$cur" ] && { echo "gh: Not Found (HTTP 404)" >&2; exit 1; }
+    echo "$cur" ;;
+  *) echo "fake-gh: unexpected: $*" >&2; exit 2 ;;
+esac

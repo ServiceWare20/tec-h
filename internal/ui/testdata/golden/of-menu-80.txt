@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮                                                
+│›● this Mac                   │                                                
+╰──────────────────────────────╯                                                
+╭─ [2] Projects  4 ────────────╮      ╭─ Order and filter chats ─────────╮      
+│›No project   ~/.t/scratch 27 │      │ Order by                         │      
+│ GAMMA        ~/W/G/GAMMA   7 │      │ Status                         ✓ │      
+│ GAMMA        ~/GAMMA       1 │      │ Last active                      │      
+│ Gull         ~/W/G/Gull   17 │      │ Title                            │      
+╰──────────────────────────────╯      │                                  │      
+╭─ [3] Chats  No project ──────╮      │ Direction                        │      
+│ ◆ Wait one                1h │      │ Running first                  ✓ │      
+│ ◆ wait two                3h │      │ Running last                     │      
+│ ✢ run two                now │      │                                  │      
+│ ✢ Run one                 2h │      │ Show                             │      
+│ ✓ Idle one               30m │      │ All                          6 ✓ │      
+│ ○ idle two                5h │      │ Running only                 2   │      
+│                              │      │ Waiting for me               2   │      
+│                              │      │ Not running                  2   │      
+│                              │      ╰──────────────────────────────────╯      
+│                              │                                                
+│                              │                                                
+╰───────── 1 settled, s shows ─╯                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ j/k move  tab next group  enter choose  esc close  ? help                      

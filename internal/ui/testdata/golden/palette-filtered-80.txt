@@ -1,0 +1,24 @@
+                                                                                
+    ╭─ Commands ───────────────────────────────────────────────────────────╮    
+    │ › gho                                                                │    
+    │ Open the selected agent marker's chat    marker.open           enter │    
+    │ Read an agent's thread                   agents.open           enter │    
+    │ Usage of each subscription               usage.open           ctrl+u │    
+    │ Open chat in a right split               ghostty.split             v │    
+    │ Open chat in a new tab                   ghostty.tab               t │    
+    │ Open chat in a split below               ghostty.down              V │    
+    │ Choose where to open the chat            ghostty.place             P │    
+    │                                                                      │    
+    │                                                                      │    
+    │                                                                      │    
+    │                                                                      │    
+    │                                                                      │    
+    │                                                                      │    
+    │                                                                      │    
+    ├──────────────────────────────────────────────────────────────────────┤    
+    │ Open the selected agent marker's chat                                │    
+    │ marker.open  enter  transcript  Chat                                 │    
+    ╰──────────────────────────────────────────────────────────── 7 of 70 ─╯    
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter run  up/down move  type to filter  esc close                             

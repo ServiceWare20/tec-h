@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ u                                                                        │  
+  │ right, l, pgdown,  Next page                     projects, chats, picke… │  
+  │ f, d                                                                     │  
+  │ home, g            Go to start                   projects, chats, picke… │  
+  │ end, G             Go to end                     projects, chats, picke… │  
+  │ /                  Filter                        projects, chats, agent… │  
+  │ up, k              Up                                             agents │  
+  │ down, j            Down                                           agents │  
+  │ pgup, b, u         Previous page                                  agents │  
+  │ pgdown, f, d       Next page                                      agents │  
+  │ home, g            Go to start                                    agents │  
+  │ end, G             Go to end                                      agents │  
+  │ esc                Clear the filter                               filter │  
+  │ enter, tab,        Keep the filter                                filter │  
+  │ shift+tab, ctrl+k,                                                       │  
+  │ up, ctrl+j, down                                                         │  
+  │                                                                          │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ list.Filter  built in, cannot be rebound                                 │  
+  │                                                                          │  
+  ╰──────────────────────────────────────────────────────────────── 159/209 ─╯  
+ this Mac │ Filter is built in, cannot be rebound                               
+ j/k move  pgdown page  ?/esc close                                             

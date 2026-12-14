@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  ╭─ Question from Precomputes Sample Previews on CPU ───────────────────────╮  
+  │ Pick a colour                                                 one choice │  
+  │ Which colour should the button be?                                       │  
+  │                                                                          │  
+  │ ✓ Red                                                                    │  
+  │      warm                                                                │  
+  │   Blue                                                                   │  
+  │      cool                                                                │  
+  │   Green                                                                  │  
+  │      calm                                                                │  
+  │   Other: type an answer                                                  │  
+  │                                                                          │  
+  │   Send answers                                                / Sending… │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ Signed in to T3 for 30 days                                         
+ j/k move  enter send  w answer in T3  esc close  ? help                        

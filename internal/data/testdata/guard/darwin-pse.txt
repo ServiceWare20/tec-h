@@ -1,0 +1,3 @@
+39149 claude --output-format stream-json --session-id=sess-1 PATH=/usr/bin T3CODE_THREAD_ID=thread-1 HOME=/Users/x
+39300 claude --output-format stream-json --resume=sess-2 PATH=/usr/bin HOME=/Users/x
+39400 claude --output-format stream-json --session-id=unknown PATH=/usr/bin HOME=/Users/x

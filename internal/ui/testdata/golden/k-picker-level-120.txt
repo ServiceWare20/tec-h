@@ -1,0 +1,40 @@
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+            ╭─ Modes for Add retry to the invoice sync ────────────────────────────────────────────────────╮            
+            │ Applies to  this chat  ·  from this message  ·  this project                                 │            
+            │ Skills kept on                                                                               │            
+            │ ponytail                                                                           this chat │            
+            │ + Add a skill                                                                                │            
+            │ Send modes again                                                 once, with your next prompt │            
+            │                                                                                              │            
+            │ Context saver                                                                                │            
+            │   Off        nothing cut                                                                     │            
+            │ ✓ Lite       Terse replies, reports ≤150 words; CORE.md offered as firs…      5-15% estimate │            
+            │   Medium     Builders read CORE + own section + latest verdict only (co…     30-50% estimate │            
+            │   Harsh      Manager restarts from CORE + HANDOFF at about half context…     45-65% estimate │            
+            │   Aggressive needs symbol reader                                                             │            
+            │   Custom     depends on what you turn on                                              varies │            
+            │   Auto       picked per task, named in one line                                       varies │            
+            │                                                                                              │            
+            │ Turns on: Builders read CORE + own section + latest verdict only (core.sh, section 3a); plan │            
+            │ history archived; CORE 8,000 B, static first (6.1); old tool output kept out of context,     │            
+            │ path only (6.2)                                                                              │            
+            │ Downsides: Builder misses cross-section context, may add a check round; a kept-out line may  │            
+            │ be needed (re-read the evidence file)                                                        │            
+            │                                                                                              │            
+            │ Every level keeps: owner words verbatim; never-list tags and gates; checker, QA and          │            
+            │ tie-breaker full reads, model and effort; pasted evidence in verdicts; error output of a     │            
+            │ failing command; security and input validation; the bounded-runs rule.                       │            
+            ╰──────────────────────────────────────────────────────────────────────────────────────────────╯            
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+ this Mac │ ~/code/billing-api │ new: claudeAgent · opus-5-5 │ ✓ done                                                   
+ j/k move  enter set  tab applies to  x remove  esc close  ? help                                                       

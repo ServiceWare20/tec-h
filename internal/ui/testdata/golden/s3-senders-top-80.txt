@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✓ done  claudeAgent · opus-5-5        0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── claudeAgent · 16:00 ───────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Build passes. Now the e2e widget spec,     │
+│ GAMMA        ~/GAMMA       1 ││   desktop and mobile.                        │
+│ Gull         ~/W/G/Gull   17 ││ ── claudeAgent · 16:01 ───────────────────── │
+╰──────────────────────────────╯│   Partly. Both are close.                    │
+╭─ [3] Chats  No project ──────╮│ ── you · 16:02 ───────────────────────────── │
+│›✓ T3 CLI Availability    now ││   continue                                   │
+│ ✓ Precomputes Sample Pr…  6m ││ ── you · phone · 16:03 ───────────────────── │
+│                              ││   Another bug in CV creation: it put in all  │
+│                              ││   of my skills.                              │
+│                              ││ ── you · command · 16:04 ─────────────────── │
+│                              ││   /clear                                     │
+│                              ││ ── you · shell · 16:05 ───────────────────── │
+│                              ││   railway redeploy --service gull-core-api   │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✓ done                
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

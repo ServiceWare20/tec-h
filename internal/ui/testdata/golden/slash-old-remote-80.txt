@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● devbox                     ││ ✢ Working…  claudeAgent · opus-5-5    0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── claudeAgent · 17:51 ───────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        ~/GAMMA       1 ││   2 for the user schedules in sequence.      │
+│ Gull         ~/W/G/Gull   17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              │╭─ / commands ─────────────────────────────────╮
+│                              ││ Command list unavailable.                    │
+│                              ││ devbox answered: unknown verb commands       │
+│                              ││ devbox runs an older tec-h. Install the new  │
+│                              ││ one there.                                   │
+│                              │╰────────────────────────── from T3 on devbox ─╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › /                                          │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ devbox │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…              
+ enter send  esc close  ctrl+j new line  ctrl+p commands                        

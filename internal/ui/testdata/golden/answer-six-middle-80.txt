@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Question from Precomputes Sample Previews on CPU ───────────────────────╮  
+  │ iPhone dock                                                   one choice │  
+  │ app with one thumb while the case is on.                                 │  
+  │                                                                          │  
+  │   Option 1 keeps the dock as it is today and moves the rest              │  
+  │      Description 1 explains what changes for the owner and what stays    │  
+  │      the same. Description 1 explains what changes for the owner and     │  
+  │      what stays the same. Description 1 explains what changes for the    │  
+  │      owner and what stays the same.                                      │  
+  │   Option 2 keeps the dock as it is today and moves the rest              │  
+  │      Description 2 explains what changes for the owner and what stays    │  
+  │      the same. Description 2 explains what changes for the owner and     │  
+  │      what stays the same. Description 2 explains what changes for the    │  
+  │      owner and what stays the same.                                      │  
+  │   Option 3 keeps the dock as it is today and moves the rest              │  
+  │      Description 3 explains what changes for the owner and what stays    │  
+  │      the same. Description 3 explains what changes for the owner and     │  
+  │      what stays the same. Description 3 explains what changes for the    │  
+  │      owner and what stays the same.                                      │  
+  ╰────────────────────────────────────────────────────────────────── 30/48 ─╯  
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ◆ waiting for you     
+ j/k move  enter pick  w answer in T3  esc close  ? help                        

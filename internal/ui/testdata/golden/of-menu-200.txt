@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮                                                                                                                                        
+│›● this Mac                                         reachable │                                                                                                                                        
+╰──────────────────────────────────────────────────────────────╯                                                                                                                                        
+╭─ [2] Projects  4 ────────────────────────────────────────────╮                                                                                                                                        
+│›No project            ~/.t3/scratch                  27  now │                                                                                                                                        
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now │                                                                                                                                        
+│ GAMMA                 ~/GAMMA                         1  19h │                                                                                                                                        
+│ Gull                  ~/Work/GitHub_Repo/Gull        17   1h │                                                                                                                                        
+╰──────────────────────────────────────────────────────────────╯                                                                                                                                        
+╭─ [3] Chats  No project ──────────────────────────────────────╮                                                                                                                                        
+│ ✓ Idle one                                               30m │                                                                                                                                        
+│ ○ idle two                                                5h │                                                                                                                                        
+│ ◆ Wait one                                                1h │                                                                                                                                        
+│ ◆ wait two                                                3h │                                                                                                                                        
+│ ✢ run two                                                now │                                                                                                                                        
+│ ✢ Run one                                                 2h │                                                                                                                                        
+│                                                              │                                                  ╭─ Order and filter chats ─────────╮                                                  
+│                                                              │                                                  │ Order by                         │                                                  
+│                                                              │                                                  │ Status                         ✓ │                                                  
+│                                                              │                                                  │ Last active                      │                                                  
+│                                                              │                                                  │ Title                            │                                                  
+│                                                              │                                                  │                                  │                                                  
+│                                                              │                                                  │ Direction                        │                                                  
+│                                                              │                                                  │ Running first                    │                                                  
+│                                                              │                                                  │ Running last                   ✓ │                                                  
+│                                                              │                                                  │                                  │                                                  
+│                                                              │                                                  │ Show                             │                                                  
+│                                                              │                                                  │ All                          6 ✓ │                                                  
+│                                                              │                                                  │ Running only                 2   │                                                  
+│                                                              │                                                  │ Waiting for me               2   │                                                  
+│                                                              │                                                  │ Not running                  2   │                                                  
+│                                                              │                                                  ╰──────────────────────────────────╯                                                  
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+│                                                              │                                                                                                                                        
+╰─────────────────── status, running last  1 settled, s shows ─╯                                                                                                                                        
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  tab next group  enter choose  esc close  ? help                                                                                                                                              

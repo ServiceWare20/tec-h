@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Chat ───────────────────────────────────╮
+│›✕ this Mac       runner down ││                                              │
+╰──────────────────────────────╯│ No chat open.                                │
+╭─ [2] Projects ───────────────╮│ New chats can start once the runner is up    │
+│ tec-h's runner can't start   ││ again.                                       │
+│ on this Mac.                 ││                                              │
+│ ~/.local/state/tec-h is open ││                                              │
+│ to other users (mode 0755).  ││                                              │
+│ Run tec-h setup --check to   ││                                              │
+│ see the fix.                 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats ──────────────────╮│                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ new: claudeAgent · opus-5-5                                         
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

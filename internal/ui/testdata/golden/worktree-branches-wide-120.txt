@@ -1,0 +1,40 @@
+  ! Chats   @ Git   # Stats   $ Apps   % Kit                                                          GAMMA on this Mac 
+╭─ Git  Graph · Branches · PRs ────────────────────────────────────────────────────────────────────────────────────────╮
+│   branch                            upstream    worktree                            last commit                   age│
+│ Local  3                                                                                                             │
+│ * main                                          /Users/x/Work/GitHub_Repo/GAMMA     Base                          now│
+│   feat/login                                    ~/.l/s/t/w/GAMMA-1a2b3c/feat-login  Login form                    now│
+│   old                                                                               Old work                      now│
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+│                                                                                                                      │
+╰────────────────────────────────────────────────────────────────────────────────────── 3 branches  ·  checked 0s ago ─╯
+ this Mac │ /Users/x/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5                                               
+ enter graph of branch  D remove  e detail  { } views  w web  r refresh  ! chats  ctrl+p commands  ? help  q quit       

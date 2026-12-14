@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  ╭─ Question from Precomputes Sample Previews on CPU ───────────────────────╮  
+  │ Pick a colour                                                 one choice │  
+  │ Which colour should the button be?                                       │  
+  │                                                                          │  
+  │ ✓ Red                                                                    │  
+  │      warm                                                                │  
+  │   Blue                                                                   │  
+  │      cool                                                                │  
+  │   Green                                                                  │  
+  │      calm                                                                │  
+  │   Other: type an answer                                                  │  
+  │                                                                          │  
+  │   / Signing in…                                              esc cancels │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ◆ waiting for you     
+ esc cancel  w answer in T3  ? help                                             

@@ -1,0 +1,15 @@
+{
+  "sessionId": "REPLACED_BY_FAKE_AGENT",
+  "toolCall": {
+    "toolCallId": "call_1",
+    "title": "Write hello.txt",
+    "kind": "edit",
+    "status": "pending",
+    "locations": [{ "path": "hello.txt" }],
+    "rawInput": { "path": "hello.txt", "content": "hi" }
+  },
+  "options": [
+    { "optionId": "allow", "name": "Allow once", "kind": "allow_once" },
+    { "optionId": "reject", "name": "Reject", "kind": "reject_once" }
+  ]
+}

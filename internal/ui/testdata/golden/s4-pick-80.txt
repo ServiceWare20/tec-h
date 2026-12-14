@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✳ Bash…  claudeAgent · opus-5-5       0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── claudeAgent · 17:51 ───────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        ~/GAMMA       1 ││   2 for the user schedules in sequence.      │
+│ Gull        ╭─ Loading animation ──────────────────────────────╮──────────── │
+╰─────────────│ Used by loading lines. Running chats and agents  │             │
+╭─ [3] Chats  │ always use the star.                             │             │
+│›✳ T3 CLI Ava│ ✓ Line    | / - \                                │             │
+│ ✓ Precompute│   Points  ∙∙∙ ●∙∙ ∙●∙ ∙∙●                        │             │
+│             │   Pulse   █ ▓ ▒ ░                                │             │
+│             ╰──────────────────────────────────────────────────╯             │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✳ Bash…               
+ j/k move  enter choose  esc close  ? help                                      

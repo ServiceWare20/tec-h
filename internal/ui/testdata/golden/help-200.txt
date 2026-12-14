@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ Move                                                                                             │                                                  
+                                                  │ tab                Next panel                                                      browsing, box │                                                  
+                                                  │ shift+tab          Previous panel                                                  browsing, box │                                                  
+                                                  │ 1                  Machine panel                                                        browsing │                                                  
+                                                  │ 2                  Projects panel                                                       browsing │                                                  
+                                                  │ 3                  Chats panel                                                          browsing │                                                  
+                                                  │ 4                  Transcript                                                           browsing │                                                  
+                                                  │ 5                  Message box                                                          browsing │                                                  
+                                                  │ alt+1              Machine panel, from anywhere                                         anywhere │                                                  
+                                                  │ alt+2              Projects panel, from anywhere                                        anywhere │                                                  
+                                                  │ alt+3              Chats panel, from anywhere                                           anywhere │                                                  
+                                                  │ alt+4              Transcript, from anywhere                                            anywhere │                                                  
+                                                  │ alt+5              Message box, from anywhere                                           anywhere │                                                  
+                                                  │ enter              Open the selected row                                 lists, picker, git, st… │                                                  
+                                                  │ esc                Clear filter, or go back                              lists, agents, transcr… │                                                  
+                                                  │ k, up              Machine cursor up                                                     machine │                                                  
+                                                  │ j, down            Machine cursor down                                                   machine │                                                  
+                                                  │ g, home            Transcript top                                                     transcript │                                                  
+                                                  │ G, end             Transcript bottom                                                  transcript │                                                  
+                                                  │ esc                Leave the message box                                             box, branch │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Chat                                                                                             │                                                  
+                                                  │ enter              Send the message                                                          box │                                                  
+                                                  │ i                  Type a message                                                     transcript │                                                  
+                                                  │ )                  Select the next agent or run marker                                transcript │                                                  
+                                                  │ (                  Select the previous marker                                         transcript │                                                  
+                                                  │ enter              Open the selected agent marker's chat                              transcript │                                                  
+                                                  │ n                  New chat in this project                                             browsing │                                                  
+                                                  │ B                  New chat in a worktree                                               browsing │                                                  
+                                                  │ enter              Use this branch, then write the message                                branch │                                                  
+                                                  │ M                  Model for new chats                                                  browsing │                                                  
+                                                  │ s                  Show or hide settled chats                                           browsing │                                                  
+                                                  │ o                  Order and filter this list                               chats, agents, stats │                                                  
+                                                  │ tab                Next picker column or menu group                                       picker │                                                  
+                                                  │ shift+tab          Previous picker column or menu group                                   picker │                                                  
+                                                  │ 1, 2, 3, 4, 5, 6,  Choose a model by its number (1-9)                                     picker │                                                  
+                                                  │ 7, 8, 9                                                                                          │                                                  
+                                                  │ *                  Add or remove a favorite                                               picker │                                                  
+                                                  │ F                  Standard or Fast                                                       picker │                                                  
+                                                  │ U                  Ultracode on or off                                                    picker │                                                  
+                                                  │ T                  Update T3 on this machine                                              picker │                                                  
+                                                  │ R                  Answer the waiting question                                          browsing │                                                  
+                                                  │ space              Pick or unpick an option                                               picker │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ focus.next  default tab                                                                          │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ╰───────────────────────────────────────────────────────────────────────────────────────── 43/187 ─╯                                                  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close                                                                                                                            

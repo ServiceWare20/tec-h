@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+    ╭─ Remove worktree t3-08b2d921-a7eec3e33fbb7791 ───────────────────────╮    
+    │ branch feat/login                                                    │    
+    │ /Users/x/.t3/worktrees/GAMMA/t3-08b2d921-a7eec3e33fbb7791            │    
+    │                                                                      │    
+    │ Couldn't remove the worktree.                                        │    
+    │ worktree folder /Users/x/.t3/worktrees/GAMMA/t3-08b2d921-a7eec3e33fb │    
+    │ b7791 is gone and its repository is unknown                          │    
+    │ esc closes. Then run git worktree prune in                           │    
+    │ /Users/x/Work/GitHub_Repo/GAMMA to clear it.                         │    
+    ╰──────────────────────────────────────────────────────────────────────╯    
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ /Users/x/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5       
+ esc close  ? help                                                              

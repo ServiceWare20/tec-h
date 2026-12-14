@@ -1,0 +1,24 @@
+                                                                                
+    ╭─ Commands ───────────────────────────────────────────────────────────╮    
+    │ ›                                                                    │    
+    │ Next panel                               focus.next              tab │    
+    │ Previous panel                           focus.prev        shift+tab │    
+    │ Machine panel                            focus.1                   1 │    
+    │ Projects panel                           focus.2                   2 │    
+    │ Chats panel                              focus.3                   3 │    
+    │ Transcript                               focus.4                   4 │    
+    │ Message box                              focus.5                   5 │    
+    │ Open the selected row                    open                  enter │    
+    │ Clear filter, or go back                 back                    esc │    
+    │ Leave the message box                    box.leave               esc │    
+    │ Send the message                         chat.send             enter │    
+    │ Type a message                           box.focus                 i │    
+    │ Select the next agent or run marker      marker.next               ) │    
+    │ Select the previous marker               marker.prev               ( │    
+    ├──────────────────────────────────────────────────────────────────────┤    
+    │ Next panel                                                           │    
+    │ focus.next  tab  browsing, box  Move                                 │    
+    ╰────────────────────────────────────────────────── 17 of 70 commands ─╯    
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter run  up/down move  type to filter  esc close                             

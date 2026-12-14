@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────────────────────────────────╮
+│›● this Mac                                     reachable │
+╰──────────────────────────────────────────────────────────╯
+╭─ [2] Projects  4 ────────────────────────────────────────╮
+│›No project            ~/.t3/scratch              27  now │
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA    7  now │
+│ GAMMA                 ~/GAMMA                     1  19h │
+│ Gull                  ~/Work/GitHub_Repo/Gull    17   1h │
+╰──────────────────────────────────────────────────────────╯
+╭─ [3] Chats  No project ──────────────────────────────────╮
+│ ✢ T3 CLI Availability                    opus-5-5    now │
+│ ✓ Precomputes Sample Previews on…        opus-5-5     6m │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+╰───────────────────────────────────── 1 settled, s shows ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5     
+ enter open  tab pane  ctrl+p commands  ? help              

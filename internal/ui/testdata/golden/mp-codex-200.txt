@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                  ╭─ Model for new chats on this Mac ────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ Providers                  / Search models                                  Reasoning GPT-6.2-S… │                                                  
+                                                  │ Favorites                  GPT-6.2-Sol                                *     Low        default ✓ │                                                  
+                                                  │›Codex                      GPT-6-Astra                                      Medium               │                                                  
+                                                  │ Claude                                                                      High                 │                                                  
+                                                  │ Claude (Max)                                                                Extra High           │                                                  
+                                                  │ Antigravity            ✕                                                    Max                  │                                                  
+                                                  │                                                                             Ultra                │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ GPT-6.2-Sol  Codex · codex  gpt-6.2-sol                                                          │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ F Standard / Fast                                                              Access: set by T3 │                                                  
+                                                  ╰─────────────────────────────────────────────────────────────────────────────────────── 2 models ─╯                                                  
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 · medium                                                                                                                                        
+ j/k move  tab column  enter choose  / search  * star  1-9 favorite  F fast  esc close  ? help                                                                                                          

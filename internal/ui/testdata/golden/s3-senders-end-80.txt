@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✓ done  claudeAgent · opus-5-5        0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│     · 16:14 ──────────────────────────────── │
+│›No project   ~/.t/scratch 27 ││   Board ID: 3.Q   Model: opus, qa-tester     │
+│ GAMMA        ~/W/G/GAMMA   7 ││ ── Workflow · gull-section-colours-round-2   │
+│ GAMMA        ~/GAMMA       1 ││     · 16:15 ──────────────────────────────── │
+│ Gull         ~/W/G/Gull   17 ││   Board ID: 4.sitepages                      │
+╰──────────────────────────────╯│ ── T3 · 16:16 ────────────────────────────── │
+╭─ [3] Chats  No project ──────╮│   Continue where you left off.               │
+│›✓ T3 CLI Availability    now ││ ── you · 16:17 ───────────────────────────── │
+│ ✓ Precomputes Sample Pr…  6m ││   eta                                        │
+│                              ││ ── via T3 CLI · 16:18 ────────────────────── │
+│                              ││   Use the bash tool to run: python3 -c       │
+│                              ││   "import time"                              │
+│                              ││ ── unknown sender · 16:19 ────────────────── │
+│                              ││   A message whose createdBy tec-h does not   │
+│                              ││   know.                                      │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✓ done                
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

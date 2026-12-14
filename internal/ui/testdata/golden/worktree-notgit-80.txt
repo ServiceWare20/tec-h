@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Git  Graph · Branches · PRs ────────────────╮
+╰──────────────────────────────╯│                                              │
+╭─ [2] Projects  4 ────────────╮│ GAMMA is not a git repository.               │
+│ No project   ~/.t/scratch 27 ││ Git shows commits, branches and pull         │
+│›GAMMA        ~/W/G/GAMMA   7 ││ requests for projects kept in git.           │
+│ GAMMA        ~/GAMMA       1 ││                                              │
+│ Gull         ~/W/G/Gull   17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  GAMMA ───────────╮│                                              │
+│›◆ Deploy to Integration… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ GAMMA is not a git repository.                                      
+ enter diff  c chat  e detail  { } views  ctrl+p commands  ? help  q quit       

@@ -1,0 +1,4 @@
+Update T3 Code on this machine (devbox) from t3 v0.1.9 to v0.1.11, the version the Mac runs.
+Use `t3 update v0.1.11` (the running t3 is under ~/.t3/runtime/versions/); restarting the T3 server from here needs `--yes`, because there is no prompt. Do not change T3's settings, projects or chats.
+Before anything restarts the T3 server, reply with the exact commands you will run, because this chat runs on that server.
+When done, run `t3 --version` and `t3 thread start --help` and reply with both outputs. If the update needs a password, a login or a choice, stop and say what is needed.

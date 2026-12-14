@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [a] Agents  10, 5 running ──────────────────╮
+│›● this Mac                   ││       task, role             work        ETA │
+╰──────────────────────────────╯│ ✓ ├── 0.1 curiosity-archite…  18m            │
+╭─ [2] Projects  4 ────────────╮│ ✢ ├─▾ S1.R2 designer           6m     ~18:03 │
+│›No project   ~/.t/scratch 27 ││ ✢ │  ├─▾ Fetch Google Fonts…   1m            │
+│ GAMMA        ~/W/G/GAMMA   7 ││ ○ │  │  ├── Measure glyph w…   0s            │
+│ GAMMA        ~/GAMMA       1 ││ ✓ │  │  └── Read unicode-ra…  41s            │
+│ Gull         ~/W/G/Gull   17 ││ ◆ │  └── Ask about tree gly…   2m Glyphs     │
+╰──────────────────────────────╯│ ✢ ├── S3 engineer             43m   late 23m │
+╭─ [3] Chats  No project ──────╮│ ✢ ├── S4 engineer             21m      18:19 │
+│›◆ T3 CLI Ava… Pick a co… now ││ ∥ ├── S3.F1 engineer          10m            │
+│ ✓ Precomputes Sample Pr…  6m ││ ✢ └── S5 qa-tester             5m            │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ 0.1 curiosity-architect  Write the plan      │
+│                              ││ ✓ done  claudeAgent · opus-5-5               │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ new: claudeAgent · opus-5-5 │ ◆ waiting for you │ ◆ 1 waiting       
+ j/k move  enter read  o order  l expand  h collapse  a close  v split  ? help  

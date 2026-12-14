@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ✓ done  claude · opus-5-5     checked 0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   …billing-api 27 ││ ── claude · 17:51 ────────────────────────── │
+│ GAMMA        …x/W/G/GAMMA  7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        /U/x/GAMMA    1 ││   2 for the user schedules in sequence.      │
+│ Gull         …/x/W/G/Gull 17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│ ✕ Guard rules blocked Bash                   │
+│›✓ Add retry to the invo… now ││   rules.json line 2: EOF                     │
+│ ✓ Precomputes Sample Pr…  6m ││   Until rules.json reads cleanly, tec-h      │
+│                              ││   blocks shell commands and edits in         │
+│                              ││   billing-api.                               │
+│                              ││   claude was told why and carries on. Guard  │
+│                              ││   rules protect edits and common shell       │
+│                              ││   writes, not every write a program makes.   │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ rules.json line 2: EOF: fix it │ new: claudeAgent · opus-… │ ✓ done 
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

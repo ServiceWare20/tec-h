@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] New chat in GAMMA ──────────────────────╮
+│›● this Mac                   ││ + new chat in a worktree  claudeAgent · opu… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ branch  has space                            │
+│ No project   ~/.t/scratch 27 ││ folder  chosen by T3, under ~/.t3/worktrees  │
+│›GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││ "has space" is not a valid branch name.      │
+│ Gull         ~/W/G/Gull   17 ││ Branch names can't have spaces, ".." or a    │
+╰──────────────────────────────╯│ leading "-".                                 │
+╭─ [3] Chats  GAMMA ───────────╮│                                              │
+│›◆ Deploy to Integration… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › hi                                         │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ Couldn't start the chat: "has space" is not a valid branch name.    
+ enter use branch  esc leave  ctrl+p commands  esc ? help  ctrl+c quit          

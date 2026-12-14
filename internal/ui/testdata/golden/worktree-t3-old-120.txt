@@ -1,0 +1,40 @@
+╭─ [1] Machine ──────────────────────╮╭─ [4] New chat in GAMMA ────────────────────────────────────────────────────────╮
+│›● this Mac                         ││ + new chat in a worktree  claudeAgent · opus-5-5               M changes model │
+╰────────────────────────────────────╯├────────────────────────────────────────────────────────────────────────────────┤
+╭─ [2] Projects  4 ──────────────────╮│ branch  tec-h/3f9a1c                                                           │
+│ No project   ~/.t/scratch       27 ││ folder  chosen by T3, under ~/.t3/worktrees                                    │
+│›GAMMA        ~/W/G/GAMMA         7 ││                                                                                │
+│ GAMMA        ~/GAMMA             1 ││ this machine's t3 cannot start a chat in a worktree                            │
+│ Gull         ~/W/G/Gull         17 ││ Update T3 on this Mac, or press esc, then n for a chat in the main checkout.   │
+╰────────────────────────────────────╯│                                                                                │
+╭─ [3] Chats  GAMMA ─────────────────╮│                                                                                │
+│›◆ Deploy to Integration Works… now ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    │╰────────────────────────────────────────────────────────────────────────────────╯
+│                                    │╭─ [5] Message ──────────────────────────────────────────────────────────────────╮
+│                                    ││ › hi                                                                           │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ Couldn't start the chat: this machine's t3 cannot start a chat in a worktree                                
+ enter send  shift+tab branch  ctrl+j new line  esc leave box  tab pane  ctrl+p commands  esc ? help  ctrl+c quit       

@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Kit  Loaded · Context saver · History ──────╮
+╰──────────────────────────────╯│ claude: ~1.1k tokens at the start of each    │
+╭─ [2] Projects  4 ────────────╮│ chat · 1 not used in 30 days · 1 proposal    │
+│›No project   …/.t/scratch 27 ││ open                                         │
+│ GAMMA        …x/W/G/GAMMA  7 ││                                              │
+│ GAMMA        /U/x/GAMMA    1 ││ name                  tokens  last used      │
+│ Gull         …/x/W/G/Gull 17 ││ ponytail                ~600  2h ago         │
+╰──────────────────────────────╯│ humanizer               ~450  not in 30 days │
+╭─ [3] Chats  No project ──────╮│ context7                   -  2 days ago     │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ ponytail · skill · ~600 tokens               │
+│                              ││ Last used 2h ago.                            │
+│                              ││ tec-h only reports what is loaded; it chang… │
+╰───────── 1 settled, s shows ─╯╰───────────────────────────────────── claude ─╯
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5                  
+ j/k move  { } views  a account  ctrl+p commands  ? help  q quit                

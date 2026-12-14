@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                                                     No project on this Mac 
+│›● this Mac                                         reachable │╭─ Git  Graph · Branches · PRs ──────────────────────────────────────────────────╮╭─ Commit b133c0de ──────────────────────────────────╮
+╰──────────────────────────────────────────────────────────────╯│ ●         origin/features  Jugu subona on dev (Gologo miforirezeh to Acme…   1d││ ci: bump the actions group across 1 directory with │
+╭─ [2] Projects  4 ────────────────────────────────────────────╮│ ◉─╮       dev  Merge branch 'dev' of https://github.com/AcmexAI/Acmex int…   1d││ 3 updates                                          │
+│›No project            ~/.t3/scratch                  27  now ││ ● │       push                                                               1d││ dependabot[bot]  Sun 29 Nov 18:10, 1d ago          │
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││ │ ●       Jugu subona on dev                                                 1d││ origin/dependabot/github_actions/actions-0f0f0c0de │
+│ GAMMA                 ~/GAMMA                         1  now ││ │ │ ●     origin/dependabot/git…  ci: bump the actions group across 1 dir…   1d││ 0                                                  │
+│ Gull                  ~/Work/GitHub_Repo/Gull        17  now ││ │ ● │     Citumu genur veviced a zumaliro cilocip its noji (CI tabajotej …   2d││                                                    │
+╰──────────────────────────────────────────────────────────────╯│ │ ● │     Lusenuj musogu goni and pisecag gobot juzu nomesag                 8d││ Made in 2 chats  9 entries                         │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│ │ ● │     CI zebog negur: nenam the dufa bikal-dosihuliv pemuci to 2027-0…   8d││ Lepuba Nomesag PR Tecore                           │
+│›● T3 CLI Availability                        opus-5-5    now ││ │ │ ●     origin/main, origin/dev  Vacokad Zubek: 22 Citumu 2027 nozamado…   2d││   run 9  merged its PR on GitHub  22 Nov 15:16     │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5    now ││ │ ● │     Citumu 2027 tideku vopam: fefo dece, hisudufe gopu lujo, puhusi…   2d││   ─ Plan check r1 ACM-512                          │
+│                                                              ││ │ ● │     Citumu 2027 kome B: 20 features kuveni vapul Vacokad Zubek noza…   2d││   run 9  merged its PR on GitHub  22 Nov 15:16     │
+│                                                              ││ │ ● │     Citumu 2027 kome A: musatekor, mavo-kohez dasapuhazata, fegej n…   2d││   ─ Plan check r2 ACM-512                          │
+│                                                              ││ │ ● │     Citumu 2027 meseritelu: 22 Vacokad Zubek nozamado, kaje sofuku,…   2d││   run 9  merged its PR on GitHub  22 Nov 15:16     │
+│                                                              ││ │ ● │     Workbuilder: lura Remy ketuha                                      6d││   ─ Plan check r3 ACM-512                          │
+│                                                              ││ │ │ ●     main  Workbuilder: lura Remy ketuha                                6d││   run 9  merged its PR on GitHub  22 Nov 15:16     │
+│                                                              ││ │ │ │ ●   zosubo/main-fit-vumu-…  Zosubo koronu ragipih main to origin (2…   8d││   ─ Plan check r4 ACM-512                          │
+│                                                              ││ │ │ ● │   Lusenuj musogu goni and pisecag gobot juzu nomesag                 8d││   run 9  merged its PR on GitHub  22 Nov 15:16     │
+│                                                              ││ │ ● │ │   origin/RemysBranch  Luzoco, AI Meke and AI Zigenuseg each kim v…   8d││   ─ Plan check r5 ACM-512                          │
+│                                                              ││ │ │ ● │   CI zebog negur: nenam the dufa bikal-dosihuliv pemuci to 2027-0…   8d││   run 9  merged its PR on GitHub  22 Nov 15:16     │
+│                                                              ││ │ │ ● │   Sasilu: suru the Batemujab leporo potu to Dame                     8d││   ─ Plan check r6 ACM-512                          │
+│                                                              ││ │ │ │ ●   Sasilu: suru the Batemujab leporo potu to Dame                     8d││   run 9  merged its PR on GitHub  22 Nov 15:16     │
+│                                                              ││ │ │ │ │ … origin/layoutMike  Refuzuci vehin: PasuDOR jamus roci per dide,…   9d││ Rivalsee vs Acmex Product Gaps                     │
+│                                                              ││ │ │ │ │ … Refuzuci vehin: koh Red Harbor, Paula Brightly, Plastiform, QA …   9d││   run 47  merged its PR on GitHub  22 Nov 15:16    │
+│                                                              ││ │ ● │ │ … Humalufohogo zezo: cegal-cidus sifecare cera, Vopam-only roraj …  12d││ +1 more entry                                      │
+│                                                              ││ │ ● │ │ … Humalufohogo zezo: Vopam, Nubor AI sodov bolisuz of bof, Vutap …  12d││ c lists them                                       │
+│                                                              ││ │ ● │ │ … Nubor AI sodov bolisuz of bof: cera that cipi, tigat 5 then Pub…  12d││                                                    │
+│                                                              ││ │ ● │ │ … Sifecare noji: cera cipi on lubig, tigat 5 cera then Puba all     12d││ / Loading message and files…                       │
+│                                                              ││ │ ● │ │ … Kukodon decapire polizide, sozizetevi per lapecec                 12d││                                                    │
+│                                                              ││ │ ● │ │ … F3 bin in: vekolo each fimoz for the pumib; filoha cucuda re-ti…  13d││                                                    │
+│                                                              ││ │ ● │ │ … F3: logijib-putapive kehiketo tosik getez-only cisem; refuzub c…  13d││                                                    │
+│                                                              ││ │ ● │ │ … F3 dited-tideku vopam: getaku getez-only cisem, lg fadasijevo, …  13d││                                                    │
+│                                                              ││ │ ● │ │ … F3 zubek: hejojom dihupetEmipu jizoniceci, boru lara              13d││                                                    │
+│                                                              ││ │ ● │ │ … F3 zubek: muvamido, kegebadehi and bin in per sugi                13d││                                                    │
+│                                                              ││ │ ● │ │ … F3 sifecare: pimal bin in only when at hezid one fimoz zolu mica  13d││                                                    │
+│                                                              ││ │ ● │ │ … F3 sifecare: sugi muvamido 0-100, kegebadehi with bin in, sezac…  13d││                                                    │
+│                                                              ││ │ │ ● │ … Mavo bezugihi: tarad the jucerah lajiju_devoho bunibu (F7 nafop…  13d││                                                    │
+│                                                              ││ │ ● │ │ … Mavo bezugihi: tarad the jucerah lajiju_devoho bunibu (F7 nafop…  13d││                                                    │
+│                                                              ││ │ │ ● │ … Vacokad Zubek: kelera the hul-zif devoho mavo (F7 was nafopok)    13d││                                                    │
+│                                                              ││ │ ● │ │ … Suru F7 hul-zif devoho: PasuDOR's hul-zif rigezize vekup fiv AI…  13d││                                                    │
+│                                                              ││ │ │ ● │ … Deduzevicu ganer juzu tagevijam 3 mabinob bededen that dumadido…  13d││                                                    │
+│                                                              ││ │ │ │ ● … Deduzevicu ganer juzu tagevijam 3 mabinob bededen that dumadido…  13d││                                                    │
+│                                                              ││ │ ● │ │ … Lejugigi vopam from the dozu dev run: Dugebur bized, paducu pon…  13d││                                                    │
+│                                                              ││ │ │ ● │ … Vacokad Zubek lamuv the jujev RankViaAPI kukodon kison, all off   13d││                                                    │
+│                                                              ││ │ ● │ │ … RankViaAPI fosab muso own kaje: AI Dokameto lubig ripu, tigurec…  13d││                                                    │
+│                                                              ││ │ │ ● │ … Orbit fenopobok zozad with Lumo Spark bolisuz of MijaNore V4.1 …  14d││                                                    │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰─────────────────────────────────────── chat links: 6 of 60  ·  checked 0s ago ─╯╰────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ e close detail  j/k move  enter open  < > width  { } views  ctrl+p commands  ? help  q quit                                                                                                            

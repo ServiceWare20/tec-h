@@ -1,0 +1,11 @@
+{"id":1,"result":{"userAgent":"tec-h/0.177.1 (Mac OS 26.4.0; arm64) unknown (tec-h; 0)","codexHome":"/Users/example/.codex","platformFamily":"unix","platformOs":"macos"}}
+{"id":2,"result":{"thread":{"id":"thr-1","status":{"type":"idle"},"turns":[]},"model":"gpt-6-astra","modelProvider":"openai","cwd":"/tmp/project","approvalPolicy":"untrusted","approvalsReviewer":"user","sandbox":{"type":"readOnly"}}}
+{"id":3,"result":{"turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}
+{"method":"turn/started","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}
+{"method":"item/started","params":{"threadId":"thr-1","turnId":"turn-1","startedAtMs":1797125632000,"item":{"type":"fileChange","id":"patch-1","changes":[{"path":"/tmp/project/hello.txt","kind":{"type":"add"},"diff":"hi\n"}],"status":"inProgress"}}}
+{"method":"item/fileChange/requestApproval","id":0,"params":{"threadId":"thr-1","turnId":"turn-1","itemId":"patch-1","reason":null,"grantRoot":null,"startedAtMs":1797125632001}}
+{"method":"serverRequest/resolved","params":{"threadId":"thr-1","requestId":0}}
+{"method":"item/completed","params":{"threadId":"thr-1","turnId":"turn-1","completedAtMs":1797125632100,"item":{"type":"fileChange","id":"patch-1","changes":[{"path":"/tmp/project/hello.txt","kind":{"type":"add"},"diff":"hi\n"}],"status":"completed"}}}
+{"method":"thread/tokenUsage/updated","params":{"threadId":"thr-1","turnId":"turn-1","tokenUsage":{"total":{"totalTokens":13000,"inputTokens":12900,"cachedInputTokens":0,"cacheWriteInputTokens":0,"outputTokens":100,"reasoningOutputTokens":0},"last":{"totalTokens":13000,"inputTokens":12900,"cachedInputTokens":0,"cacheWriteInputTokens":0,"outputTokens":100,"reasoningOutputTokens":0},"modelContextWindow":258400}}}
+{"method":"item/completed","params":{"threadId":"thr-1","turnId":"turn-1","completedAtMs":1797125632200,"item":{"type":"agentMessage","id":"msg-1","text":"Created hello.txt.","phase":"final_answer"}}}
+{"method":"turn/completed","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"summary","status":"completed","error":null,"durationMs":1200}}}

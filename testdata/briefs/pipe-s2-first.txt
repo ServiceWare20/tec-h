@@ -1,0 +1,10 @@
+Board ID: S2   Model: Sonnet 5.5, engineer A
+Role: engineer   Task folder: /Users/testuser/.t3/scratch/2026-12-09-t3-do-you-have-a-3095ce71/.pipeline/2026-12-09-t3c-terminal-ux   Channel: channels/t3c-build.md (create it with "## Roster" and "## Messages" if missing; you are its first member; no thread tools needed — if you need to ask something, write a QUESTION line and say so in your report)
+
+Goal: Build the data layer exactly as plan.md section "S2 Data layer" (2.1-2.4) specifies, with the fixed interface in 2.1 unchanged, and make every S2 check pass. A code-checker on Opus reruns them.
+
+Owner's words: "it doesnt provide enough information, I want to be able to see the environment, change environments, easily change project, etc. The experience needs to be much better". Owner approved the plan with "go".
+
+Skills: superpowers:test-driven-development, ponytail:ponytail
+
+Read first: plan.md (whole S2 section, plus "Stack and reuse", "Code location and ownership", "Risks"); verdicts/t

@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Question from Precomputes Sample Previews on CPU ───────────────────────╮  
+  │ Pick a colour                                                 one choice │  
+  │                                                                          │  
+  │ ✓ Red                                                                    │  
+  │      warm                                                                │  
+  │   Blue                                                                   │  
+  │      cool                                                                │  
+  │   Green                                                                  │  
+  │      calm                                                                │  
+  │   Other: type an answer                                                  │  
+  │                                                                          │  
+  │ Make a Full access code in the T3 app (phone or Mac) and type it here    │  
+  │   Code: ∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙∙                                                │  
+  │                                                                          │  
+  │ or in a terminal:                                                        │  
+  │   t3 auth pairing create --scope orchestration:read \                    │  
+  │     --scope orchestration:operate --scope settings:write \               │  
+  │     --scope source-control:write --ttl 5m                                │  
+  │ Option-drag over the three lines copies one command.                     │  
+  ╰────────────────────────────────────────────────────────────────── 19/19 ─╯  
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ◆ waiting for you     
+ enter sign in  esc cancel  ctrl+p commands  ctrl+c quit                        

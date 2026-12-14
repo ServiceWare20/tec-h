@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Kit  Loaded · Context saver · History ──────╮
+╰──────────────────────────────╯│ time  kind      what                         │
+╭─ [2] Projects  4 ────────────╮│ 14:53 fallback  claude → claude:work, step … │
+│›No project   …/.t/scratch 27 ││ 16:53 fallback  failed: codex login status … │
+│ GAMMA        …x/W/G/GAMMA  7 ││                                              │
+│ GAMMA        /U/x/GAMMA    1 ││                                              │
+│ Gull         …/x/W/G/Gull 17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ 14:53 · fallback                             │
+│                              ││ claude → claude:work, step 2 of 3            │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────── 2 today ─╯
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5                  
+ j/k move  { } views  / filter  ctrl+p commands  ? help  q quit                 

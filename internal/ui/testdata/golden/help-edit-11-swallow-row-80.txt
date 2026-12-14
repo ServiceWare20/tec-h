@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ l, right           Expand agent                                   agents │  
+  │ h, left            Collapse agent                                 agents │  
+  │ enter              Read an agent's thread                         agents │  
+  │ >                  Agent pane or side detail                    browsing │  
+  │                    wider                                                 │  
+  │ <                  Agent pane or side detail                    browsing │  
+  │                    narrower                                              │  
+  │                                                                          │  
+  │ Machines and view                                                        │  
+  │ m                  Next machine                                 browsing │  
+  │ ctrl+g             Refresh                                      browsing │  
+  │                    Ghostty uses ctrl+g for new_tab; tec-h never sees it  │  
+  │ z                  Hide or show the sidebar                     browsing │  
+  │ L                  Live info on or off                          browsing │  
+  │ W                  Waiting details on or off                    browsing │  
+  │ N                  Animation on or off                          browsing │  
+  │ (none)             Pick the loading animation                   browsing │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ refresh  default r  keys file line 1                                     │  
+  │                                                                          │  
+  ╰───────────────────────────────────────────────────────────────── 89/210 ─╯  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close    

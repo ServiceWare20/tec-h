@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Kit  Loaded · Context saver · History ──────╮
+╰──────────────────────────────╯│                                              │
+╭─ [2] Projects  4 ────────────╮│ / Reading the last 30 days of chats on       │
+│›No project   …/.t/scratch 27 ││ claude…                                      │
+│ GAMMA        …x/W/G/GAMMA  7 ││                                              │
+│ GAMMA        /U/x/GAMMA    1 ││                                              │
+│ Gull         …/x/W/G/Gull 17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+╰───────── 1 settled, s shows ─╯╰───────────────────────────────────── claude ─╯
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5                  
+ { } views  a account  ctrl+p commands  ? help  q quit                          

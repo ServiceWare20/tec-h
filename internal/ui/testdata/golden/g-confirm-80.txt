@@ -1,0 +1,24 @@
+  ╭─ Confirm rules for billing-api ──────────────────────────────────────────╮  
+  │ ◆ Guard rules are paused in this project until you confirm.              │  
+  │ ~/code/billing-api/.tec-h/rules.json changed since you confirmed it on   │  
+  │ 9 Dec, 15:53.                                                            │  
+  │                                                                          │  
+  │ .tec-h/rules.json  +2 -1                                                 │  
+  │   {                                                                      │  
+  │     "off": [                                                             │  
+  │ -     {"id": "git.push-force", "reason": "solo repo"}                    │  
+  │ +     {"id": "git.push-force", "reason": "solo repo"},                   │  
+  │ +     {"id": "git.reset-hard", "reason": "scratch branch"}               │  
+  │     ]                                                                    │  
+  │   }                                                                      │  
+  │                                                                          │  
+  │ This change turns off git.reset-hard (destructive pack). Turning it off  │  
+  │ lets agents run it again: git reset --hard destroys all uncommitted      │  
+  │ changes permanently. Use 'git stash' first.                              │  
+  │                                                                          │  
+  │ Confirm these rules                                                      │  
+  │ Not now: keep Guard rules paused here                                    │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+ this Mac │ Guard rules paused: confirm rules.json │ new: claudeAgent… │ ✓ done 
+ j/k move  enter choose  esc not now  ? help                                    

@@ -1,0 +1,7 @@
+[
+  {"sessionId": "s-phone", "subject": "cloud-connect", "client": {"label": "T3 Connect mobile iOS"}, "scopes": ["access:write", "orchestration:read", "orchestration:operate"]},
+  {"sessionId": "s-link", "subject": "mcp-client", "client": {"label": "T3 Code · Mac"}, "scopes": ["orchestration:read", "orchestration:operate"]},
+  {"sessionId": "s-cli", "subject": "mcp-client", "client": {"label": "t3 thread cli"}, "scopes": ["orchestration:read", "orchestration:operate"]},
+  {"sessionId": "s-old", "subject": "mcp-client", "client": {"label": "t3c-old"}, "scopes": ["orchestration:read", "orchestration:operate", "settings:write", "source-control:write"]},
+  {"sessionId": "s-notmcp", "subject": "cloud-connect", "client": {"label": "t3c-not-mcp"}, "scopes": ["orchestration:read"]}
+]

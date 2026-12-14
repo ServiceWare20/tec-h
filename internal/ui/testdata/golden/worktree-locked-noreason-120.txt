@@ -1,0 +1,40 @@
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                        ╭─ Remove worktree feat-login ─────────────────────────────────────────╮                        
+                        │ branch feat/login                                                    │                        
+                        │ ~/.local/share/tec-h/worktrees/GAMMA-1a2b3c/feat-login               │                        
+                        │                                                                      │                        
+                        │ Worktree is locked.                                                  │                        
+                        │ Nothing was removed. Unlock it with git worktree unlock, then try    │                        
+                        │ again.                                                               │                        
+                        ╰──────────────────────────────────────────────────────────────────────╯                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+ this Mac │ /Users/x/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5                                               
+ esc close  ? help                                                                                                      

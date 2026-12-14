@@ -1,0 +1,40 @@
+╭─ [1] Machine ──────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                      
+│›● this Mac                         │╭─ Git  Graph · Branches · PRs ──────╮╭─ Commit 731fc0de ────────────────────────╮
+╰────────────────────────────────────╯│ ●         origin/features  Ju…   1d││ Jugu subona on dev (Gologo miforirezeh   │
+╭─ [2] Projects  4 ──────────────────╮│ ◉─╮       dev  Merge branch '…   1d││ to AcmexAI/Acmex)                        │
+│›No project   ~/.t/scratch       27 ││ ● │       push                   1d││ Example Robin-Jackson                    │
+│ GAMMA        ~/W/G/GAMMA         7 ││ │ ●       Jugu subona on dev     1d││ Sun 29 Nov 18:24, 1d ago                 │
+│ GAMMA        ~/GAMMA             1 ││ │ │ ●     origin/dependabot/g…   1d││ origin/features                          │
+│ Gull         ~/W/G/Gull         17 ││ │ ● │     Citumu genur vevice…   2d││                                          │
+╰────────────────────────────────────╯│ │ ● │     Lusenuj musogu goni…   8d││ Made in chat                             │
+╭─ [3] Chats  No project ────────────╮│ │ ● │     CI zebog negur: nen…   8d││ No chat linked to this commit.           │
+│›● T3 CLI Availability          now ││ │ │ ●     origin/main, origin…   2d││                                          │
+│ ✓ Precomputes Sample Previews… now ││ │ ● │     Citumu 2027 tideku …   2d││ / Loading message and files…             │
+│                                    ││ │ ● │     Citumu 2027 kome B:…   2d││                                          │
+│                                    ││ │ ● │     Citumu 2027 kome A:…   2d││                                          │
+│                                    ││ │ ● │     Citumu 2027 meserit…   2d││                                          │
+│                                    ││ │ ● │     Workbuilder: lura R…   6d││                                          │
+│                                    ││ │ │ ●     main  Workbuilder: …   6d││                                          │
+│                                    ││ │ │ │ ●   zosubo/main-fit-vum…   8d││                                          │
+│                                    ││ │ │ ● │   Lusenuj musogu goni…   8d││                                          │
+│                                    ││ │ ● │ │   origin/RemysBranch     8d││                                          │
+│                                    ││ │ │ ● │   CI zebog negur: nen…   8d││                                          │
+│                                    ││ │ │ ● │   Sasilu: suru the Ba…   8d││                                          │
+│                                    ││ │ │ │ ●   Sasilu: suru the Ba…   8d││                                          │
+│                                    ││ │ │ │ │ … origin/layoutMike  …   9d││                                          │
+│                                    ││ │ │ │ │ … Refuzuci vehin: koh…   9d││                                          │
+│                                    ││ │ ● │ │ … Humalufohogo zezo: …  12d││                                          │
+│                                    ││ │ ● │ │ … Humalufohogo zezo: …  12d││                                          │
+│                                    ││ │ ● │ │ … Nubor AI sodov boli…  12d││                                          │
+│                                    ││ │ ● │ │ … Sifecare noji: cera…  12d││                                          │
+│                                    ││ │ ● │ │ … Kukodon decapire po…  12d││                                          │
+│                                    ││ │ ● │ │ … F3 bin in: vekolo e…  13d││                                          │
+│                                    ││ │ ● │ │ … F3: logijib-putapiv…  13d││                                          │
+│                                    ││ │ ● │ │ … F3 dited-tideku vop…  13d││                                          │
+│                                    ││ │ ● │ │ … F3 zubek: hejojom d…  13d││                                          │
+│                                    ││ │ ● │ │ … F3 zubek: muvamido,…  13d││                                          │
+│                                    ││ │ ● │ │ … F3 sifecare: pimal …  13d││                                          │
+│                                    ││ │ ● │ │ … F3 sifecare: sugi m…  13d││                                          │
+╰─────────────── 1 settled, s shows ─╯╰─ chat links: 2 of 60  ·  checked… ─╯╰──────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                 
+ e close detail  j/k move  enter open  < > width  { } views  ctrl+p commands  ? help  q quit                            

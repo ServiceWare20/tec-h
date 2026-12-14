@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Kit  Loaded · Context saver · History ──────╮
+╰──────────────────────────────╯│ time  kind      what                         │
+╭─ [2] Projects  4 ────────────╮│ 14:53 fallback  claude → claude:work, step … │
+│›No project   …billing-api 27 ││ 17:40 tec-h     binary changed (9f2c41d0 → … │
+│ GAMMA        …x/W/G/GAMMA  7 ││ 17:53 alarm     fallback.json changed outsi… │
+│ GAMMA        /U/x/GAMMA    1 ││ 17:53 alarm     Guard rules paused: confirm… │
+│ Gull         …/x/W/G/Gull 17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✓ Add retry to the invo… now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ 17:53 · alarm · fallback.json                │
+│                              ││ Changed outside tec-h, so Fallback is off.   │
+│                              ││ Confirm it in Fallback settings (f).         │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────── 4 today ─╯
+ this Mac │ changed outside tec-h │ rules paused │ ✓ done                       
+ j/k move  { } views  / filter  ctrl+p commands  ? help  q quit                 

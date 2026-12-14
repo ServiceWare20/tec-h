@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Chat ───────────────────────────────────╮
+│›● this Mac                   ││                                              │
+╰──────────────────────────────╯│ No chat open.                                │
+╭─ [2] Projects  1 ────────────╮│ Press n to start the first chat in           │
+│›billing-api  …billing-api  0 ││ billing-api.                                 │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  billing-api ─────╮│                                              │
+│ No chats in billing-api yet. ││                                              │
+│ Press n to start one.        ││                                              │
+│ For another folder, quit and ││                                              │
+│ start tec-h in it.           ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/code/billing-api │ new: claudeAgent · opus-5-5                    
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Model for new chats on devbox ──────────────────────────────────────────╮  
+  │ Model list unavailable.                                                  │  
+  │ devbox answered: unknown verb catalog                                    │  
+  │ devbox runs an older tec-h. Install the new one there.                   │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+ devbox │ /home/x/.t3/scratch                                                   
+ esc close  ? help                                                              

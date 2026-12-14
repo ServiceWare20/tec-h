@@ -1,0 +1,21 @@
+#!/bin/sh
+# Fake `ssh`: asserts the exact argv from plan 2.3, logs stdin, then replies.
+# FAKE_SSH_BIN: the remote binary the argv must name (default .local/bin/tec-h).
+# FAKE_SSH_MISSING: a remote binary that is not installed there: logs "missing <bin>", the remote shell answers 127.
+# FAKE_SSH_DELAY set: wait that many seconds, then reply as usual. FAKE_SSH_SLEEP set: hang that many seconds.
+# FAKE_SSH_EXIT set: print FAKE_SSH_ERR to stderr and exit with it. FAKE_SSH_EXEC set: run it with "data" (the real remote side).
+# FAKE_SSH_XDG set: the remote side's XDG_CONFIG_HOME, so its config folder is not the local one.
+if [ -n "$FAKE_SSH_MISSING" ] && [ "${13}" = "$FAKE_SSH_MISSING" ]; then
+  printf 'missing %s\n' "${13}" >> "$FAKE_SSH_LOG"
+  echo "sh: ${13}: not found" >&2; exit 127
+fi
+[ "$#" -eq 14 ] && [ "$1" = -o ] && [ "$2" = BatchMode=yes ] && [ "$3" = -o ] && [ "$4" = ConnectTimeout=5 ] &&
+[ "$5" = -o ] && [ "$6" = ControlMaster=auto ] && [ "$7" = -o ] && [ "$8" = 'ControlPath=~/.ssh/tec-h-%C' ] &&
+[ "$9" = -o ] && [ "${10}" = ControlPersist=10m ] && [ "${11}" = -- ] && [ "${13}" = "${FAKE_SSH_BIN:-.local/bin/tec-h}" ] && [ "${14}" = data ] ||
+  { echo "fake-ssh: unexpected argv: $*" >&2; exit 97; }
+printf '%s\n' "${12}" >> "$FAKE_SSH_LOG"
+[ -n "$FAKE_SSH_DELAY" ] && sleep "$FAKE_SSH_DELAY"
+[ -n "$FAKE_SSH_SLEEP" ] && exec sleep "$FAKE_SSH_SLEEP"
+if [ -n "$FAKE_SSH_EXIT" ]; then echo "$FAKE_SSH_ERR" >&2; exit "$FAKE_SSH_EXIT"; fi
+[ -n "$FAKE_SSH_XDG" ] && export XDG_CONFIG_HOME="$FAKE_SSH_XDG"
+exec "$FAKE_SSH_EXEC" data

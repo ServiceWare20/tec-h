@@ -1,0 +1,11 @@
+Board ID: 1.2   Model: inherit, tools/sources research agent
+
+Goal: Produce a "sources" file telling search agents WHERE and HOW to find live vintage/modern mechanical watch listings under $700 that ship to Europe, and which fetch methods actually work from this machine (curl, WebFetch, Playwright MCP). Today is 2026-12-06.
+
+Owner's words: "I want more watches, I want you to search for more, you searched only the ones I told you, I want you to search more, broader, map what I like." Earlier: "I searched on instagram pages that still have these available, on reddit [WTS] pages and on ebay. The movement can be another one, but it should be equal if not better. The watches should be less than 700$". Target: vintage Seiko Lord Matic / LM Special / King Seiko with textured dials and faceted crystals, plus broader alternatives.
+
+Skills: none (research)
+
+Read first: -
+
+Already ruled out / known working: reddit old JSON (e.g. https://www.reddit.com/r/Watchexchange/search.json?q=...&restrict_s

@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Precomputes Sample Previews on CPU ─────╮
+│›● this Mac                   ││ ◆ waiting for you  claudeAgent · opus-5-5    │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── claudeAgent · 17:51 ───────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        ~/GAMMA       1 ││   2 for the user schedules in sequence.      │
+│ Gull         ~/W/G/Gull   17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›◆ Precomputes … approval  6m ││                                              │
+│ ○ Add retry to the invo… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ ◆ approval: Bash  claudeAgent asks           │
+│                              ││ go test ./...                                │
+│                              ││ Press R to allow or deny.                    │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ new: claudeAgent · opus-5-5 │ ◆ waiting for you │ ◆ 1 waiting       
+ j/k scroll  R answer  x stop  )/( markers  i type  z hide sidebar  ? help      

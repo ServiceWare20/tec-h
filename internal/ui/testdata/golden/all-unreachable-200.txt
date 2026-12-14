@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮╭─ [4] Chat ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│›● All machines                                    2 machines ││                                                                                                                                      │
+│ ● this Mac                                         reachable ││ No chat open.                                                                                                                        │
+│ ✕ devbox  ssh: connect to host devbox port 22: Operation ti… ││ Pick a chat on the left with enter, or press n for a new chat.                                                                       │
+╰──────────────────────────────────────────────────────────────╯│                                                                                                                                      │
+╭─ [2] Projects  7 ────────────────────────────────────────────╮│                                                                                                                                      │
+│›No project            ~/.t3/scratch        this Mac  27  now ││                                                                                                                                      │
+│ GAMMA                 ~/W/G/GAMMA          this Mac   7  now ││                                                                                                                                      │
+│ GAMMA                 ~/GAMMA              this Mac   1  19h ││                                                                                                                                      │
+│ Gull                  ~/W/GitHub_Repo/Gull this Mac  17   1h ││                                                                                                                                      │
+│ GitDocs               ~/.t/p/gitdocs       this Mac   1  16d ││                                                                                                                                      │
+│ MX-Learning-Workshop  …X-Learning-Workshop this Mac   1  now ││                                                                                                                                      │
+│ Fitness-Notebook      ~/C/Fitness-Notebook this Mac   0    - ││                                                                                                                                      │
+│ devbox is unreachable. Press r to try again.                 ││                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────╯│                                                                                                                                      │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                                                                      │
+│ ✢ T3 CLI Availability                        opus-5-5    now ││                                                                                                                                      │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5     6m ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              │╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│                                                              │╭─ [5] Message ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                              ││ › Type a message                                                                                                                     │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ enter open  tab pane  o order  / filter  a agents  @ git  T pin tabs  ctrl+p commands  m machine  M model  n new chat  B worktree chat  s settled  r refresh  z hide sidebar  v split  ? help  q quit  

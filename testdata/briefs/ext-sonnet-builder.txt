@@ -1,0 +1,7 @@
+Board ID: cvedit2/E1   Model: sonnet, builder
+
+Goal: Build row E1 of the approved plan `.harness/tasks/cvedit2/plan.md`: Playwright journeys on the web CV fix editor: (1) Rewrite with Acme comes back with a usable line on a clean bullet; (2) a refused rewrite opens the line editor with the tidied line and "Rephrase with a hint" (never a dead end); (3) edit contact details and a role title, add a role and remove a role; (4) an acted card folds to its outcome chip with Undo. Also update the existing spec for renamed buttons. The main thread and a checker judge it.
+
+Owner's words: "There is an error when doing a CV where it says: Acme could not a write a better version of this line, WHICH IS AWFULL, it needs to be able to rephrase it for the user. The text should be editable on every aspect and needed sections need to stand out, as well as boxes that the user took action to, need to look that way and offer that feedback."
+
+Skills: - (test-layers rules: happy path plus the one failure that

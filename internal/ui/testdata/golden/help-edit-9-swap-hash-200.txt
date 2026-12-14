@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ up                 Previous / command                                                      slash │                                                  
+                                                  │ tab, enter         Put the / command in the box                                            slash │                                                  
+                                                  │ esc                Close the / menu, keep the text                                         slash │                                                  
+                                                  │ (none)             Slash commands                                                  browsing, box │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Agents                                                                                           │                                                  
+                                                  │ a                  Show or hide agents                                                  browsing │                                                  
+                                                  │ l, right           Expand agent                                                           agents │                                                  
+                                                  │ h, left            Collapse agent                                                         agents │                                                  
+                                                  │ enter              Read an agent's thread                                                 agents │                                                  
+                                                  │ >                  Agent pane or side detail wider                                      browsing │                                                  
+                                                  │ <                  Agent pane or side detail narrower                                   browsing │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Machines and view                                                                                │                                                  
+                                                  │ m                  Next machine                                                         browsing │                                                  
+                                                  │ r                  Refresh                                                              browsing │                                                  
+                                                  │ z                  Hide or show the sidebar                                             browsing │                                                  
+                                                  │ L                  Live info on or off                                                  browsing │                                                  
+                                                  │ W                  Waiting details on or off                                            browsing │                                                  
+                                                  │ N                  Animation on or off                                                  browsing │                                                  
+                                                  │ (none)             Pick the loading animation                                           browsing │                                                  
+                                                  │ E                  Show the selected item's full text under its list;    lists, agents, transcr… │                                                  
+                                                  │                    closes on move                                                                │                                                  
+                                                  │ ctrl+u             Usage of each subscription                            lists, agents, transcr… │                                                  
+                                                  │ #                  Stats view                                                           browsing │                                                  
+                                                  │ S                  Tokens column on chat and agent rows                                 browsing │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Views                                                                                            │                                                  
+                                                  │ !                  Chats view                                                           browsing │                                                  
+                                                  │ @                  Git: commits, branches and PRs                                       browsing │                                                  
+                                                  │ #                  Stats: tokens and cost~                                              browsing │                                                  
+                                                  │ $                  Apps: what is connected                                              browsing │                                                  
+                                                  │ %                  Kit: what is loaded, Context saver, History                          browsing │                                                  
+                                                  │ ]                  Next view                                                            browsing │                                                  
+                                                  │ [                  Previous view                                                        browsing │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ Stats view  browsing                                                                             │                                                  
+                                                  │ S is used by Token column on or off (browsing).                                                  │                                                  
+                                                  │   Swap is off: the keys file cannot hold #.                                                      │                                                  
+                                                  │   Use ctrl+s                                                                                     │                                                  
+                                                  │   Use A                                                                                          │                                                  
+                                                  │   Use D                                                                                          │                                                  
+                                                  │ No alt+ keys offered: Ghostty types a character for Option+key on this keyboard. Setting         │                                                  
+                                                  │ macos-option-as-alt = true in Ghostty's config changes that.                                     │                                                  
+                                                  │   Take it anyway (Token column on or off will have no key)                                       │                                                  
+                                                  │   Cancel                                                                                         │                                                  
+                                                  ╰───────────────────────────────────────────────────────────────────────────────────────── 94/199 ─╯                                                  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  enter choose  esc cancel                                                                                                                                                                     

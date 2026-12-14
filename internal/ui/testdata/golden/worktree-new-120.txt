@@ -1,0 +1,40 @@
+╭─ [1] Machine ──────────────────────╮╭─ [4] New chat in GAMMA ────────────────────────────────────────────────────────╮
+│›● this Mac                         ││ + new chat in a worktree  claudeAgent · opus-5-5               M changes model │
+╰────────────────────────────────────╯├────────────────────────────────────────────────────────────────────────────────┤
+╭─ [2] Projects  4 ──────────────────╮│ branch  tec-h/3f9a1c                                                           │
+│ No project   ~/.t/scratch       27 ││ folder  chosen by T3, under ~/.t3/worktrees                                    │
+│›GAMMA        ~/W/G/GAMMA         7 ││                                                                                │
+│ GAMMA        ~/GAMMA             1 ││ Keep this name or type your own, then press enter to write the first message.  │
+│ Gull         ~/W/G/Gull         17 ││                                                                                │
+╰────────────────────────────────────╯│                                                                                │
+╭─ [3] Chats  GAMMA ─────────────────╮│                                                                                │
+│›◆ Deploy to Integration Works… now ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    │╰────────────────────────────────────────────────────────────────────────────────╯
+│                                    │╭─ [5] Message ──────────────────────────────────────────────────────────────────╮
+│                                    ││ › Type a message                                                               │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ ~/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5                                                      
+ enter use branch  esc leave  ctrl+p commands  esc ? help  ctrl+c quit                                                  

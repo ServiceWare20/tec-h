@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                ╭─ Commands ───────────────────────────────────────────────────────────╮                                                                
+                                                                │ › zzz                                                                │                                                                
+                                                                │                                                                      │                                                                
+                                                                │ No command matches "zzz".                                            │                                                                
+                                                                │ backspace edits the filter, esc closes.                              │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                │                                                                      │                                                                
+                                                                ╰──────────────────────────────────────────────────────────── 0 of 70 ─╯                                                                
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ enter run  up/down move  type to filter  esc close                                                                                                                                                     

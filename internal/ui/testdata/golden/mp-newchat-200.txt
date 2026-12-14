@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮╭─ [4] New chat in No project ─────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│›● All machines                                    2 machines ││ + new chat  claudeAgent · opus-5-5 · high · fast · ultracode                                                         M changes model │
+│ ● this Mac                                         reachable │├──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ ● devbox                                           reachable ││ Type the first message and press enter. It starts a chat in /Users/x/.t3/scratch with claudeAgent · opus-5-5 · high · fast ·         │
+╰──────────────────────────────────────────────────────────────╯│ ultracode.                                                                                                                           │
+╭─ [2] Projects  8 ────────────────────────────────────────────╮│                                                                                                                                      │
+│›No project            ~/.t3/scratch        this Mac  27  now ││                                                                                                                                      │
+│ GAMMA                 ~/W/G/GAMMA          this Mac   7  now ││                                                                                                                                      │
+│ GAMMA                 ~/GAMMA              this Mac   1  19h ││                                                                                                                                      │
+│ Gull                  ~/W/GitHub_Repo/Gull this Mac  17   1h ││                                                                                                                                      │
+│ No project            /home/x/.t3/scratch  devbox    19  now ││                                                                                                                                      │
+│ GAMMA                 /h/x/Dev/Work/GAMMA  devbox     3  now ││                                                                                                                                      │
+│ Gull                  /h/x/Dev/Work/Gull   devbox     3  now ││                                                                                                                                      │
+│ gitdocs               /h/x/.t/p/gitdocs    devbox     2    - ││                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────╯│                                                                                                                                      │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                                                                      │
+│›✢ T3 CLI Availability                        opus-5-5    now ││                                                                                                                                      │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5     6m ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              │╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│                                                              │╭─ [5] Message ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                              ││ › Type a message                                                                                                                     │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 · high · fast · ultracode                                                                                                                       
+ enter send  ctrl+j new line  esc leave box  tab pane  ctrl+p commands  esc ? help  ctrl+c quit                                                                                                         

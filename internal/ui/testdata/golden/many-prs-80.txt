@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Git  Graph · Branches · PRs ────────────────╮
+╰──────────────────────────────╯│ #12  open    ✕ Bireru AI Zigenuseg / AI…   1d│
+╭─ [2] Projects  4 ────────────╮│ #9   draft   ◌ RankViaAPI mabinob, tico…  17d│
+│›No project   ~/.t/scratch 27 ││ #7   open      Sinusa vekac difav dufa …  19d│
+│ GAMMA        ~/W/G/GAMMA   7 ││ #13  merged  ✕ Gekecog linekur johom on…  16d│
+│ GAMMA        ~/GAMMA       1 ││ #11  merged  ✓ Dev: RankViaAPI mabinob,…  17d│
+│ Gull         ~/W/G/Gull   17 ││ #4   closed  ✕ ACM-301, ACM-302: luva g…  23d│
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›● T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │├──────────────────────────────────────────────┤
+│                              ││ #13  Gekecog linekur johom only kilecef lob …│
+│                              ││ merged  checks ✕ failing  review none  main …│
+│                              ││ made in: Compact Row Totals and Extended … +1│
+╰───────── 1 settled, s shows ─╯╰─────────── 6 PRs from gh  ·  checked 0s ago ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter details  c chat  w web  { } views  ctrl+p commands  ? help  q quit       

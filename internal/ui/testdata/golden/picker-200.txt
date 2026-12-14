@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                  ╭─ Model for new chats on this Mac ────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ Providers                  / Search models                                  Reasoning claude-op… │                                                  
+                                                  │›Favorites                  1 claude-opus-5-5               claudeAgent  ✓   No reasoning levels  │                                                  
+                                                  │                            2 claude-sonnet-5-5             claudeMax        for this model.      │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ claude-opus-5-5  claudeAgent  claude-opus-5-5                                                    │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │                                                                                Access: set by T3 │                                                  
+                                                  ╰──────────────────────────────────────────────────────────────────────────────────── 2 favorites ─╯                                                  
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  tab column  enter choose  / search  * star  1-9 favorite  esc close  ? help                                                                                                                  

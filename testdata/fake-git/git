@@ -1,0 +1,6 @@
+#!/bin/sh
+# Fake `git`: logs the lock and prompt env, then argv (one per line, then "--"), then runs the real git ($FAKE_GIT_REAL).
+# FAKE_GIT_FAIL: an argument (a subcommand such as reflog) whose calls fail with exit 1 instead of running.
+{ echo "GIT_OPTIONAL_LOCKS=$GIT_OPTIONAL_LOCKS GIT_TERMINAL_PROMPT=$GIT_TERMINAL_PROMPT"; printf '%s\n' "$@"; echo "--"; } >> "$FAKE_GIT_LOG"
+for a in "$@"; do [ -n "$FAKE_GIT_FAIL" ] && [ "$a" = "$FAKE_GIT_FAIL" ] && { echo "fatal: $a failed" >&2; exit 1; }; done
+exec "$FAKE_GIT_REAL" "$@"

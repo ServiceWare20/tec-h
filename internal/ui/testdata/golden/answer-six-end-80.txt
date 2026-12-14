@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Question from Precomputes Sample Previews on CPU ───────────────────────╮  
+  │ iPhone dock                                                   one choice │  
+  │      Description 4 explains what changes for the owner and what stays    │  
+  │      the same. Description 4 explains what changes for the owner and     │  
+  │      what stays the same. Description 4 explains what changes for the    │  
+  │      owner and what stays the same.                                      │  
+  │   Option 5 keeps the dock as it is today and moves the rest              │  
+  │      Description 5 explains what changes for the owner and what stays    │  
+  │      the same. Description 5 explains what changes for the owner and     │  
+  │      what stays the same. Description 5 explains what changes for the    │  
+  │      owner and what stays the same.                                      │  
+  │   Option 6 keeps the dock as it is today and moves the rest              │  
+  │      Description 6 explains what changes for the owner and what stays    │  
+  │      the same. Description 6 explains what changes for the owner and     │  
+  │      what stays the same. Description 6 explains what changes for the    │  
+  │      owner and what stays the same.                                      │  
+  │   Other: type an answer                                                  │  
+  │                                                                          │  
+  │   Send answers                                           1 question left │  
+  ╰────────────────────────────────────────────────────────────────── 48/48 ─╯  
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ◆ waiting for you     
+ j/k move  enter send  w answer in T3  esc close  ? help                        

@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Job colors by Sample worktrees ─────────╮
+│›● this Mac                   ││ ✢ Working…  claudeAgent · opus-5-5    0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── unknown sender ────────────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Run the mutation tests on the classifier.  │
+│ GAMMA        ~/GAMMA       1 ││ ── claudeAgent ───────────────────────────── │
+│ Gull         ~/W/G/Gull   17 ││   Running the mutation suite now.            │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ Job colors by Sa…  19G now ││                                              │
+│ ✢ Plain writing guide f… 10m ││                                              │
+│ ✢ Compact Row Totals an…  2h ││                                              │
+│ ✓ Get Docs Pages Checked  5h ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ 19 GB over 16: Job colors by Sample worktr… │ new: cl… │ ✢ Working… 
+ j/k scroll  K stop  )/( markers  G end  i type  z hide sidebar  w web  ? help  

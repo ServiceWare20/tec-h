@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ up                 Previous / command                                                      slash │                                                  
+                                                  │ tab, enter         Put the / command in the box                                            slash │                                                  
+                                                  │ esc                Close the / menu, keep the text                                         slash │                                                  
+                                                  │ (none)             Slash commands                                                  browsing, box │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Agents                                                                                           │                                                  
+                                                  │ a                  Show or hide agents                                                  browsing │                                                  
+                                                  │ l, right           Expand agent                                                           agents │                                                  
+                                                  │ h, left            Collapse agent                                                         agents │                                                  
+                                                  │ enter              Read an agent's thread                                                 agents │                                                  
+                                                  │ >                  Agent pane or side detail wider                                      browsing │                                                  
+                                                  │ <                  Agent pane or side detail narrower                                   browsing │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Machines and view                                                                                │                                                  
+                                                  │ m                  Next machine                                                         browsing │                                                  
+                                                  │ ctrl+g             Refresh                                                              browsing │                                                  
+                                                  │                    Ghostty uses ctrl+g for new_tab; tec-h never sees it                          │                                                  
+                                                  │ z                  Hide or show the sidebar                                             browsing │                                                  
+                                                  │ L                  Live info on or off                                                  browsing │                                                  
+                                                  │ W                  Waiting details on or off                                            browsing │                                                  
+                                                  │ N                  Animation on or off                                                  browsing │                                                  
+                                                  │ (none)             Pick the loading animation                                           browsing │                                                  
+                                                  │ E                  Show the selected item's full text under its list;    lists, agents, transcr… │                                                  
+                                                  │                    closes on move                                                                │                                                  
+                                                  │ ctrl+u             Usage of each subscription                            lists, agents, transcr… │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Views                                                                                            │                                                  
+                                                  │ !                  Chats view                                                           browsing │                                                  
+                                                  │ @                  Git: commits, branches and PRs                                       browsing │                                                  
+                                                  │ #                  Stats: tokens and cost~                                              browsing │                                                  
+                                                  │ $                  Apps: what is connected                                              browsing │                                                  
+                                                  │ %                  Kit: what is loaded, Context saver, History                          browsing │                                                  
+                                                  │ ]                  Next view                                                            browsing │                                                  
+                                                  │ [                  Previous view                                                        browsing │                                                  
+                                                  │ T                  Pin or unpin the tab bar                                             browsing │                                                  
+                                                  │ }                  Next sub-view                                                 git, stats, kit │                                                  
+                                                  │ {                  Previous sub-view                                             git, stats, kit │                                                  
+                                                  │ f                  Fallback settings, from Kit                                               kit │                                                  
+                                                  │ m                  Mode picker, from Kit                                                     kit │                                                  
+                                                  │ a                  Next account in Kit                                                       kit │                                                  
+                                                  │ e                  Side detail on or off                                        git, stats, apps │                                                  
+                                                  │ S                  Token column on or off                                               browsing │                                                  
+                                                  │ A                  Sub-agents on or off                                                    stats │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ refresh  default r  keys file line 1                                                             │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ╰──────────────────────────────────────────────────────────────────────────────────────── 102/198 ─╯                                                  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close                                                                                                                            

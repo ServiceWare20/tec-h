@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Chat ───────────────────────────────────╮
+│ ● All machines               ││                                              │
+│ ● this Mac                   ││ No chat open.                                │
+│ ● devbox     T3 link expired ││ Pick a chat on the left with enter, or press │
+│  T3 link expired             ││ n for a new chat.                            │
+╰──────────────────────────────╯│                                              │
+╭─ [2] Projects  4 ────────────╮│                                              │
+│›No project …scratch this Mac ││                                              │
+│ GAMMA      …G/GAMMA this Mac ││                                              │
+│ GAMMA      ~/GAMMA  this Mac ││                                              │
+│ Gull       …/G/Gull this Mac ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ enter switch  tab pane  z hide sidebar  ctrl+p commands  ? help  q quit        

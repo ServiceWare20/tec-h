@@ -1,0 +1,40 @@
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                      ╭─ Fallback ───────────────────────────────────────────────────────────────╮                      
+                      │ ✓ Fallback is on. You agreed on 1 Dec, 12:00.                            │                      
+                      │ When a chat hits its usage limit, tec-h moves it to the next step that   │                      
+                      │ is not limited. It does not move back when that limit resets.            │                      
+                      │                                                                          │                      
+                      │ Steps, in order                                                          │                      
+                      │ 1  claude        opus-5-5    ✓ ready                                     │                      
+                      │ 2  claude:work   opus-5-5    ◆ not signed in: run tec-h setup            │                      
+                      │ 3  codex         default     ✓ ready                                     │                      
+                      │ + Add a step                                                             │                      
+                      │                                                                          │                      
+                      │ This chat                                                                │                      
+                      │ T3 CLI Availability: uses the steps above                                │                      
+                      │                                                                          │                      
+                      │ Turn Fallback off                                                        │                      
+                      ╰──────────────────────────────────────────────────────────────────────────╯                      
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                             
+ j/k move  enter choose  J/K reorder  x remove  esc close  ? help                                                       

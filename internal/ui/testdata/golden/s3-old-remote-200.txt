@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮╭─ [4] Jitter sorter ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│›● All machines                                    2 machines ││ ✓ done  claudeAgent · opus-5-5                                                                                        checked 0s ago │
+│ ● this Mac                                         reachable │├──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ ● devbox                                           reachable ││ devbox runs an older tec-h, so senders, times and earlier messages are not shown. Install the new one there.                         │
+╰──────────────────────────────────────────────────────────────╯│ ── unknown sender ────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+╭─ [2] Projects  11 ───────────────────────────────────────────╮│   cut the puzzle into 24 pieces                                                                                                      │
+│ No project            ~/.t3/scratch        this Mac  27  now ││ ── claudeAgent ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────── │
+│ GAMMA                 ~/W/G/GAMMA          this Mac   7  now ││   Done: 24 pieces.                                                                                                                   │
+│ GAMMA                 ~/GAMMA              this Mac   1  19h ││                                                                                                                                      │
+│ Gull                  ~/W/GitHub_Repo/Gull this Mac  17   1h ││                                                                                                                                      │
+│ GitDocs               ~/.t/p/gitdocs       this Mac   1  16d ││                                                                                                                                      │
+│ MX-Learning-Workshop  …X-Learning-Workshop this Mac   1  now ││                                                                                                                                      │
+│ Fitness-Notebook      ~/C/Fitness-Notebook this Mac   0    - ││                                                                                                                                      │
+│›No project            /home/x/.t3/scratch  devbox    19  now ││                                                                                                                                      │
+│ GAMMA                 /h/x/Dev/Work/GAMMA  devbox     3  now ││                                                                                                                                      │
+│ Gull                  /h/x/Dev/Work/Gull   devbox     3  now ││                                                                                                                                      │
+│ gitdocs               /h/x/.t/p/gitdocs    devbox     2    - ││                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────╯│                                                                                                                                      │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                                                                      │
+│›✓ Jitter sorter                              opus-5-5    now ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              │╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│                                                              │╭─ [5] Message ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                              ││ › Type a message                                                                                                                     │
+╰──────────────────────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ devbox │ /home/x/.t3/scratch │ new: codex · gpt-6.2-sol │ ✓ done                                                                                                                                       
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  a agents  S token column  ctrl+p commands  v split  w web  E full text  ? help                                                       

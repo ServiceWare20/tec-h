@@ -1,0 +1,18 @@
+Board ID: cvedit/C2   Model: opus, checker
+
+Goal: Check builder row R2 (editShift helper) and write `.harness/tasks/cvedit/verdict-R2.json` (PASS or FIX).
+
+Owner's words:
+- "I want us to update the edit mechanism, to be able to edit mechanism, since it is currently not respecting the boundaries set for the page"
+- "Also, I cant modify dates that are already set, I cant set: Present as the date and so on. I want you to call the team, implement usefull features, Ui UX flows and polishing in order to provide the best experience"
+- "I can see we store teh dates for the jobs, USE THOSE"
+
+Skills: -
+
+Read first: `.harness/tasks/cvedit/plan.md` (Decisions 1-2, row R2, Tests per layer Unit).
+
+Already ruled out: -
+
+Owns: `.harness/tasks/cvedit/verdict-R2.json` only.
+
+Must not touch: all product code. Other rows (R1, R4, R7) are being built in the same worktree right now, so look only at R2's files: packages/shared-types/src/cv-layout.ts, packages/shared-types/src/cv-layout.test.mjs, extensions/b

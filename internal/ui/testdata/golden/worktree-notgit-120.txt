@@ -1,0 +1,40 @@
+╭─ [1] Machine ──────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                      
+│›● this Mac                         │╭─ Git  Graph · Branches · PRs ──────────────────────────────────────────────────╮
+╰────────────────────────────────────╯│                                                                                │
+╭─ [2] Projects  4 ──────────────────╮│ GAMMA is not a git repository.                                                 │
+│ No project   ~/.t/scratch       27 ││ Git shows commits, branches and pull requests for projects kept in git.        │
+│›GAMMA        ~/W/G/GAMMA         7 ││                                                                                │
+│ GAMMA        ~/GAMMA             1 ││                                                                                │
+│ Gull         ~/W/G/Gull         17 ││                                                                                │
+╰────────────────────────────────────╯│                                                                                │
+╭─ [3] Chats  GAMMA ─────────────────╮│                                                                                │
+│›◆ Deploy to Integration Works… now ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ GAMMA is not a git repository.                                                                              
+ enter diff  c chat  e detail  y copy hash  w web  { } views  r refresh  ! chats  ctrl+p commands  ? help  q quit       

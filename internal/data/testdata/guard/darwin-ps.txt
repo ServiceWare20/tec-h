@@ -1,0 +1,16 @@
+    1     0     1     0 Ss   Fri Dec 11 05:25:41 2026      23888   0.0 /sbin/launchd
+25452     1 25452   501 S    Fri Dec 11 11:38:47 2026     277040   0.0 /Applications/T3 Code (Beta).app/Contents/MacOS/T3 Code (Beta)
+25455 25452 25452   501 S    Fri Dec 11 11:38:47 2026      57968   0.0 /Applications/T3 Code (Beta).app/Contents/Frameworks/T3 Code (Beta) Helper.app/Contents/MacOS/T3 Code (Beta) Helper --type=utility
+25461 25452 25461   501 Ss   Fri Dec 11 11:38:47 2026     627184   1.9 /Applications/T3 Code (Beta).app/Contents/MacOS/T3 Code (Beta) /Applications/T3 Code (Beta).app/Contents/Resources/app.asar/apps/server/dist/bin.mjs --bootstrap-fd 3
+39149 25461 39149   501 Ss   Fri Dec 11 15:21:37 2026     300000   5.0 claude --output-format stream-json --session-id=sess-1
+39162 39149 39149   501 S    Fri Dec 11 15:21:37 2026        640   0.0 /bin/sh -c { trap '' TERM; read -r _ <&3; kill -TERM 0; }
+39200 39149 39200   501 S    Fri Dec 11 15:22:00 2026      10000   1.0 /bin/zsh -c node --test
+39201 39200 39200   501 R    Fri Dec 11 15:22:01 2026   10000000 400.0 node --test --test-concurrency=15 test/mutation/run-mutants.test.mjs
+39202 39149 39149   501 S    Fri Dec 11 15:22:05 2026     500000  20.0 python3 worker.py
+39203 39149 39149   501 Z+   Fri Dec 11 15:22:06 2026    9999999  99.0 defunct-child
+39300 25461 39300   501 Ss   Fri Dec 11 15:25:00 2026     200000   2.0 claude --output-format stream-json --resume=sess-2
+39301 39300 39300   501 S    Fri Dec 11 15:25:05 2026     100000   3.0 go test ./...
+39400 25461 39400   501 Ss   Fri Dec 11 15:26:00 2026     150000   1.0 claude --output-format stream-json --session-id=unknown
+39500     1 39200   501 S    Fri Dec 11 15:22:10 2026      50000   1.5 orphan-in-desc-group
+39501     1 25452   501 S    Fri Dec 11 15:22:11 2026      80000   2.5 orphan-in-other-group
+39502 25452 39200   501 S    Fri Dec 11 15:22:12 2026      70000   0.5 t3-joiner-helper

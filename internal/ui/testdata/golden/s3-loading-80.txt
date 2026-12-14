@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✓ done  claudeAgent · opus-5-5        0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ / Loading earlier messages…                  │
+│›No project   ~/.t/scratch 27 ││ ── you · 09:20 ───────────────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   question 020                               │
+│ GAMMA        ~/GAMMA       1 ││ ── claudeAgent · 09:21 ───────────────────── │
+│ Gull         ~/W/G/Gull   17 ││   answer 021                                 │
+╰──────────────────────────────╯│ ── you · 09:22 ───────────────────────────── │
+╭─ [3] Chats  No project ──────╮│   question 022                               │
+│›✓ T3 CLI Availability    now ││ ── claudeAgent · 09:23 ───────────────────── │
+│ ✓ Precomputes Sample Pr…  6m ││   answer 023                                 │
+│                              ││ ── you · 09:24 ───────────────────────────── │
+│                              ││   question 024                               │
+│                              ││ ── claudeAgent · 09:25 ───────────────────── │
+│                              ││   answer 025                                 │
+│                              ││ ── you · 09:26 ───────────────────────────── │
+│                              ││   question 026                               │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✓ done                
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

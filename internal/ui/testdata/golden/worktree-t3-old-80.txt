@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] New chat in GAMMA ──────────────────────╮
+│›● this Mac                   ││ + new chat in a worktree  claudeAgent · opu… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ branch  tec-h/3f9a1c                         │
+│ No project   ~/.t/scratch 27 ││ folder  chosen by T3, under ~/.t3/worktrees  │
+│›GAMMA        ~/W/G/GAMMA   7 ││                                              │
+│ GAMMA        ~/GAMMA       1 ││ this machine's t3 cannot start a chat in a   │
+│ Gull         ~/W/G/Gull   17 ││ worktree                                     │
+╰──────────────────────────────╯│ Update T3 on this Mac, or press esc, then n  │
+╭─ [3] Chats  GAMMA ───────────╮│ for a chat in the main checkout.             │
+│›◆ Deploy to Integration… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › hi                                         │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ Couldn't start the chat: this machine's t3 cannot start a chat in … 
+ enter send  shift+tab branch  ctrl+j new line  esc leave box  esc ? help       

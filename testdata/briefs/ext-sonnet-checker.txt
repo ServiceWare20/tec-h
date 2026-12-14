@@ -1,0 +1,15 @@
+Board ID: cvedit2/CA2   Model: sonnet, checker
+
+Goal: Check builder row A2 (API service: Rewrite with Acme via the 5-version path, asked mode, credits, specs, perf) and write `.harness/tasks/cvedit2/verdict-A2.json` (PASS or FIX).
+
+Owner's words: "There is an error when doing a CV where it says: Acme could not a write a better version of this line, WHICH IS AWFULL, it needs to be able to rephrase it for the user." At approval: Fix with Acme over all lines keeps one version per line (cost as today).
+
+Skills: -
+
+Read first: `.harness/tasks/cvedit2/plan.md` (Decisions, A2 row, Tests per layer incl. performance), `.harness/tasks/cvedit2/research/rewrite-refused.md`, `.claude/rules/test-layers.md` (Performance section). A1 is committed (`git log --oneline origin/main..HEAD`).
+
+Already ruled out: more than one version per line for Fix with Acme over all lines.
+
+Owns: `.harness/tasks/cvedit2/verdict-A2.json` only.
+
+Must not touch: product code. Review only `git diff -- apps/core-api/src/ext/c

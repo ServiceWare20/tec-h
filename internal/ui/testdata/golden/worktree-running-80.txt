@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+    ╭─ Remove worktree feat-login ─────────────────────────────────────────╮    
+    │ branch feat/login                                                    │    
+    │ ~/.local/share/tec-h/worktrees/GAMMA-1a2b3c/feat-login               │    
+    │                                                                      │    
+    │ A chat is running in this worktree. Stop it first.                   │    
+    │ Nothing was removed.                                                 │    
+    ╰──────────────────────────────────────────────────────────────────────╯    
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ /Users/x/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5       
+ esc close  ? help                                                              

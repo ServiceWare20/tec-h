@@ -1,0 +1,6 @@
+{"id":1,"result":{"userAgent":"tec-h/0.177.1 (Mac OS 26.4.0; arm64) unknown (tec-h; 0)","codexHome":"/Users/example/.codex","platformFamily":"unix","platformOs":"macos"}}
+{"id":2,"result":{"thread":{"id":"thr-1","status":{"type":"idle"},"turns":[]},"model":"gpt-6-astra","modelProvider":"openai","cwd":"/tmp/project","approvalPolicy":"untrusted","approvalsReviewer":"user","sandbox":{"type":"readOnly"}}}
+{"fake":"await"}
+{"method":"turn/started","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}
+{"method":"turn/completed","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"summary","status":"completed","error":null,"durationMs":10}}}
+{"id":3,"result":{"turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}

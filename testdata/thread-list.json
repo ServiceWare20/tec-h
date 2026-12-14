@@ -1,0 +1,2 @@
+[{"threadId":"t-run","title":"Map Project","link":"https://app.t3.codes/threads/p/t-run","status":"running","latestRunId":"run:t-run:ordinal:5","providerInstanceId":"claudeMax","model":"claude-opus-5-5","pullRequests":[{"state":"open"},{"state":"merged"}],"pullRequestCount":2,"openPullRequestCount":1,"settled":false,"pinned":true,"updatedAt":"2026-12-09T11:46:45.486Z"},
+{"threadId":"t-wait","title":"Needs you","status":"waiting","providerInstanceId":"claudeAgent","model":"claude-opus-5-5","pullRequests":[],"settled":true,"updatedAt":"2026-12-08T10:00:00.000Z"}]

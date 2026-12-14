@@ -1,0 +1,6 @@
+[{"environmentId":"1","label":"devbox","urls":["https://x"],"access":"full-access","linkedAt":"2026-11-15T16:46:52.675Z","expiresAt":"2099-12-15T16:46:52.675Z","lastReachedAt":null,"lastError":null,"status":"reachable"},
+{"environmentId":"2","label":"-oProxyCommand=x","expiresAt":"2099-01-01T00:00:00Z","status":"reachable"},
+{"environmentId":"3","label":"a b","expiresAt":"2099-01-01T00:00:00Z","status":"reachable"},
+{"environmentId":"4","label":"devbox;id","expiresAt":"2099-01-01T00:00:00Z","status":"reachable"},
+{"environmentId":"5","label":"local","expiresAt":"2099-01-01T00:00:00Z","status":"reachable"},
+{"environmentId":"6","label":"oldbox","expiresAt":"2020-01-01T00:00:00Z","status":"expired"}]

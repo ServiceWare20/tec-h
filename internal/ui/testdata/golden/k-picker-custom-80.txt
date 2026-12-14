@@ -1,0 +1,24 @@
+  ╭─ Modes for Add retry to the invoice sync ────────────────────────────────╮  
+  │ ✓ Custom     5 on: Terse replies, CORE first, Scope…              varies │  
+  │   ✓ Terse replies    Terse replies; reports of 150 words or…        Lite │  
+  │   ✓ CORE first       Offer CORE.md as the first read in eve…        Lite │  
+  │   ✓ Scoped reads     Builders read CORE.md, their own plan …      Medium │  
+  │   ✓ Plan history     plan.md keeps only the latest change b…      Medium │  
+  │     Small CORE       CORE.md stays within 8,000 bytes, stat…      Medium │  
+  │     Output by path   Old tool output stays out of context: …      Medium │  
+  │     Restart at half  The manager restarts from CORE.md and …       Harsh │  
+  │     Short reports    Subagent reports of 80 words or fewer         Harsh │  
+  │     Trim modes       Sticky modes trimmed to the skills the…       Harsh │  
+  │   ✓ Head and tail    Long tool output cut to its head and t…       Harsh │  
+  │     Diff hunks       Builders get diff hunks, not whole fil…  Aggressive │  
+  │     One-line reports Reports are one line                     Aggressive │  
+  │     Read by symbol   needs symbol reader                                 │  
+  │   Auto       picked per task, named in one line                   varies │  
+  │                                                                          │  
+  │ Turns on (from Harsh): Long tool output cut to its head and tail; a      │  
+  │ failing command's error output is never cut                              │  
+  │ Downsides: Cut output can hide a failure's cause                         │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+ this Mac │ Head and tail on, this chat                                         
+ j/k move  enter on/off  tab this chat  x remove  esc close  ? help             

@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ✓ done  codex · opus-5-5      checked 0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── codex · 17:51 ─────────────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        ~/GAMMA       1 ││   2 for the user schedules in sequence.      │
+│ Gull         ~/W/G/Gull   17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✓ Add retry to the invo… now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╭─ / commands ─────────────────────────────────╮
+│                              ││ /compact          Summarize the chat to fre… │
+│                              ││ $gh-fix-ci skill  Fix failing GitHub CI che… │
+│                              ││ $imagegen skill   Make or edit images        │
+│                              │╰─────────────────────────────── 3 from Codex ─╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › /                                          │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✓ done                
+ tab/enter fill  up/down move  esc close  ctrl+p commands                       

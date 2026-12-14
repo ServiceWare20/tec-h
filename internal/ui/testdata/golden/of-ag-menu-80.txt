@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮                                                
+│›● this Mac                   │                                                
+╰──────────────────────────────╯      ╭─ Order and filter agents ────────╮      
+╭─ [2] Projects  4 ────────────╮      │ Order by                         │      
+│›No project   ~/.t/scratch 27 │      │ Tree                           ✓ │      
+│ GAMMA        ~/W/G/GAMMA   7 │      │ Status                           │      
+│ GAMMA        ~/GAMMA       1 │      │ Started                          │      
+│ Gull         ~/W/G/Gull   17 │      │ Work time                        │      
+╰──────────────────────────────╯      │ Title                            │      
+╭─ [3] Chats  No project ──────╮      │                                  │      
+│›✢ T3 CLI Availability    now │      │ Direction                        │      
+│ ✓ Precomputes Sample Pr…  6m │      │ Tree has no direction            │      
+│                              │      │                                  │      
+│                              │      │ Show                             │      
+│                              │      │ All                         10 ✓ │      
+│                              │      │ Running only                 5   │      
+│                              │      │ Waiting for me               1   │      
+│                              │      │ Not running                  4   │      
+│                              │      ╰──────────────────────────────────╯      
+│                              │                                                
+│                              │                                                
+╰───────── 1 settled, s shows ─╯                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…            
+ j/k move  tab next group  enter choose  esc close  ? help                      

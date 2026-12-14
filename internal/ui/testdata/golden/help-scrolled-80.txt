@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │ s                  Show or hide settled chats                   browsing │  
+  │ o                  Order and filter this list       chats, agents, stats │  
+  │ tab                Next picker column or menu                     picker │  
+  │                    group                                                 │  
+  │ shift+tab          Previous picker column or                      picker │  
+  │                    menu group                                            │  
+  │ 1, 2, 3, 4, 5, 6,  Choose a model by its number                   picker │  
+  │ 7, 8, 9            (1-9)                                                 │  
+  │ *                  Add or remove a favorite                       picker │  
+  │ F                  Standard or Fast                               picker │  
+  │ U                  Ultracode on or off                            picker │  
+  │ T                  Update T3 on this machine                      picker │  
+  │ R                  Answer the waiting question                  browsing │  
+  │ space              Pick or unpick an option                       picker │  
+  │ K                  Stop a chat's runaway process chats, agents, transcr… │  
+  │ (none)             Fallback                                     browsing │  
+  │ (none)             Confirm rules.json                           browsing │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ picker.column  default tab                                               │  
+  │                                                                          │  
+  ╰───────────────────────────────────────────────────────────────── 51/199 ─╯  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close    

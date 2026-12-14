@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Model for new chats on this Mac ────────────────────────────────────────╮  
+  │ Providers        / zzz                                 Reasoning         │  
+  │›Favorites        No model matches "zzz".                                 │  
+  │ Codex            backspace edits the search, esc                         │  
+  │ Claude           clears it.                                              │  
+  │ Claude (Max)                                                             │  
+  │ Antigravity  ✕                                                           │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │                                                        Access: set by T3 │  
+  ╰───────────────────────────────────────────────────────────────── 0 of 5 ─╯  
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 · medium                
+ enter keep  esc clear filter  esc ? help  ctrl+c quit                          

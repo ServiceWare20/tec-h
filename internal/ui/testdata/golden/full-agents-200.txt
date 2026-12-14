@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮╭─ [4] T3 CLI Availability ──────────────────────────────────────────────────────╮╭─ [a] Agents  10, 5 running ────────────────────────╮
+│›● this Mac                                         reachable ││ ✢ Working…  claudeAgent · opus-5-5                              checked 0s ago ││       task, role        model      work        ETA │
+╰──────────────────────────────────────────────────────────────╯├────────────────────────────────────────────────────────────────────────────────┤│ ✓ ├── 0.1 curiosity-ar… opus-5-5    18m            │
+╭─ [2] Projects  5 ────────────────────────────────────────────╮│ Start of chat                                                                  ││ ✢ ├─▾ S1.R2 designer    opus-5-5     6m     ~18:03 │
+│›No project            ~/.t3/scratch                  27  now ││ ── claudeAgent · 17:51 ─────────────────────────────────────────────────────── ││ ✢ │  ├─▾ Fetch Google … haiku-5-5    1m            │
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││   Accepted and stored. Starting layout phase 2 for the user schedules in       ││ ○ │  │  ├── Measure gl… haiku-5-5    0s            │
+│ GAMMA                 ~/GAMMA                         1  19h ││   sequence.                                                                    ││ ✓ │  │  └── Read unico… haiku-5-5   41s            │
+│ Gull                  ~/Work/GitHub_Repo/Gull        17   1h ││ ── you · 17:52 ─────────────────────────────────────────────────────────────── ││ ◆ │  └── Ask about tre… sonnet-5-5   2m            │
+│ Fitness-Notebook      …/f/Fitness-Notebook-monorepo   0    - ││   progress, and minimize answers                                               ││ ✢ ├── S3 engineer       sonnet-5-5  43m   late 23m │
+╰──────────────────────────────────────────────────────────────╯│                                                                                ││ ✢ ├── S4 engineer       sonnet-5-5  21m      18:19 │
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                ││ ∥ ├── S3.F1 engineer    sonnet-5-5  10m            │
+│›✢ T3 CLI Availability                        opus-5-5    now ││                                                                                ││ ✢ └── S5 qa-tester      fable-5-2    5m            │
+│ ✓ 2.2 Saved answers: rule and matchi…  2 PR  opus-5-5     6m ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                ││                                                    │
+│                                                              ││                                                                                │├────────────────────────────────────────────────────┤
+│                                                              ││                                                                                ││ S3 engineer  Build S3 of the plan: the speaker     │
+│                                                              ││                                                                                ││ labels, the boundaries between runs, the agent and │
+│                                                              ││                                                                                ││ run markers and the older pages, with every test   │
+│                                                              ││                                                                                ││ the plan names, then report back to the manager    │
+│                                                              ││                                                                                ││ with the checks pasted.                            │
+│                                                              ││                                                                                ││ ● running  claudeAgent · sonnet-5-5  work 43m  go  │
+│                                                              ││                                                                                ││   test                                             │
+│                                                              ││                                                                                ││ chat S3 TUI                                        │
+│                                                              │╰────────────────────────────────────────────────────────────────────────────────╯╰────────────────────────────────────────────────────╯
+│                                                              │╭─ [5] Message ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                              ││ › Type a message                                                                                                                     │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                                                                                                                    
+ j/k move  E close  enter read  o order  / filter  l expand  h collapse  a close  < > width  tab pane  v split  ctrl+p commands  ? help                                                                 

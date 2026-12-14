@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                  ╭─ Stop a process in Job colors by Sample worktrees ───────────────╮                                                                  
+                                                                  │ node  pid 48213                                                  │                                                                  
+                                                                  │ 19 GB  limit 16 GB   CPU 1240%   running 1m 12s                  │                                                                  
+                                                                  │ node --test --test-concurrency=15 test/mutation/run-mutants…     │                                                                  
+                                                                  │ in ~/Work/GitHub_Repo/Gull                                       │                                                                  
+                                                                  │ under claude (pid 27819), this chat's agent                      │                                                                  
+                                                                  │                                                                  │                                                                  
+                                                                  │ Nothing stopped: pid 48213 changed.                              │                                                                  
+                                                                  │ pid 48213 is now T3 Code (Beta) Helper (Renderer), part of T3.   │                                                                  
+                                                                  │ Guard stops only a process this chat started, under its agent or │                                                                  
+                                                                  │ left behind by it: never T3, tec-h or an agent.                  │                                                                  
+                                                                  │                                                                  │                                                                  
+                                                                  │ esc closes. K on the chat reads its processes again.             │                                                                  
+                                                                  ╰──────────────────────────────────────────────────────────────────╯                                                                  
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ process changed; nothing stopped                                                                                                                                                            
+ esc close  ? help                                                                                                                                                                                      

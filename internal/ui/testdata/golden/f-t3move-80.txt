@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✢ Working…  Guard rules not active  claudeA… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ → Moved to codex · default at 17:52          │
+│›No project   …/.t/scratch 27 ││   claudeAgent hit its usage limit at 17:52;  │
+│ GAMMA        …x/W/G/GAMMA  7 ││   it resets at 20:53. T3 switched this chat  │
+│ GAMMA        /U/x/GAMMA    1 ││   to codex in place, so codex has the        │
+│ Gull         …/x/W/G/Gull 17 ││   earlier turns, and tec-h sent "Continue    │
+╰──────────────────────────────╯│   where you left off." to carry on. Step 3   │
+╭─ [3] Chats  No project ──────╮│   of 3 in Fallback. Shown to you only.       │
+│›✢ T3 CLI Availability    now ││ ── tec-h Fallback · 17:52 ────────────────── │
+│ ✓ Precomputes Sample Pr…  6m ││   progress, and minimize answers             │
+│                              ││                                              │
+│                              ││ Guard rules not active: T3 chats are checked │
+│                              ││ only once the tec-h hook is in Claude's user │
+│                              ││ settings. Guard rules protect edits and      │
+│                              ││ common shell writes, not every write a       │
+│                              ││ program makes.                               │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ on codex since 17:52 │ new: claudeAgent · opus-5-5 │ ✢ Working…     
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

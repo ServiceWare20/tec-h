@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ T3 CLI Availability ────────────────────────╮
+╰──────────────────────────────╯│ ● running  62 turns, 6h24 work               │
+╭─ [2] Projects  4 ────────────╮│ claudeAgent · opus-5-5                       │
+│›No project   ~/.t/scratch 27 ││                                              │
+│ GAMMA        ~/W/G/GAMMA   7 ││ own       43.0M+    ~$15                     │
+│ GAMMA        ~/GAMMA       1 ││   cache read      42.1M                      │
+│ Gull         ~/W/G/Gull   17 ││   cache write      729k                      │
+╰──────────────────────────────╯│   new input         648                      │
+╭─ [3] Chats  No project ──────╮│   output           164k                      │
+│›● T3 CLI Availability    now ││ agents      288M   ~$160                     │
+│ ✓ Precomputes Sample Pr… now ││ total      330M+   ~$175                     │
+│                              ││ provider counted 514M inside agents, not     │
+│                              ││ added                                        │
+│                              ││                                              │
+│                              ││ Agents  84, 28 in parent                     │
+│                              ││ ● G-S1                         42s      2.7M │
+│                              ││ ● U-S1.C.r2                    48s      1.5M │
+│                              ││ ✓ Harness tie-breaker          40s      2.9M │
+│                              ││ ✓ Codex review                  2m in parent │
+│                              ││                                              │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ e esc back to list  j/k move  enter open  ctrl+p commands  ? help  q quit      

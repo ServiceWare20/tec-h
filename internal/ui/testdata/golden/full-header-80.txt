@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] 2.2 Saved answers: rule and matching,… ─╮
+│›● this Mac                   ││ ✢ Working…  claudeAgent · opus-5-5    0s ago │
+╰──────────────────────────────╯│ 2.2 Saved answers: rule and matching, with   │
+╭─ [2] Projects  5 ────────────╮│ ruling (Opus 5.5 implementer)                │
+│›No project   ~/.t/scratch 27 ││ No project  ~/.t3/scratch  this Mac          │
+│ GAMMA        ~/W/G/GAMMA   7 │├──────────────────────────────────────────────┤
+│ GAMMA        ~/GAMMA       1 ││ Start of chat                                │
+│ Gull         ~/W/G/Gull   17 ││ ── claudeAgent · 17:51 ───────────────────── │
+│ Fitness-Not… …ok-monorepo  0 ││   Accepted and stored. Starting layout phase │
+╰──────────────────────────────╯│   2 for the user schedules in sequence.      │
+╭─ [3] Chats  No project ──────╮│ ── you · 17:52 ───────────────────────────── │
+│›✢ T3 CLI Availability    now ││   progress, and minimize answers             │
+│ ✓ 2.2 Saved answers: ru…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…            
+ j/k scroll  E close  )/( markers  G end  i type  z hide sidebar  ? help        

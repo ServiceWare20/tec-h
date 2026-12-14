@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ● running  no output for 12 min  claude · o… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── claude · 17:51 ────────────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        ~/GAMMA       1 ││   2 for the user schedules in sequence.      │
+│ Gull         ~/W/G/Gull   17 ││ ── you · 17:52 ───────────────────────────── │
+╰──────────────────────────────╯│   progress, and minimize answers             │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›● Add retry to the invo… now ││ No output for 12 min. Long commands can be   │
+│ ✓ Precomputes Sample Pr…  6m ││ quiet, so tec-h lets the run go on. Press x  │
+│                              ││ to stop it.                                  │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ new: claudeAgent · opus-5-5 │ ● running  no output for 12 min       
+ j/k scroll  x stop  )/( markers  G end  i type  z hide sidebar  ? help         

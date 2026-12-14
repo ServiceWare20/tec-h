@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  ╭─ Question from Precomputes Sample Previews on CPU ───────────────────────╮  
+  │ Pick a colour                                                 one choice │  
+  │ Which colour should the button be?                                       │  
+  │                                                                          │  
+  │ ✓ Red                                                                    │  
+  │      warm                                                                │  
+  │   Blue                                                                   │  
+  │      cool                                                                │  
+  │   Green                                                                  │  
+  │      calm                                                                │  
+  │   Other: type an answer                                                  │  
+  │                                                                          │  
+  │   Send answers                                                / Sending… │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ Revoke old tec-h-1b7e0d (+2 more) in T3 Settings → Connections      
+ j/k move  enter send  w answer in T3  esc close  ? help                        

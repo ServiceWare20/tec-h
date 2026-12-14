@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ k, up              Machine cursor up                                                     machine │                                                  
+                                                  │ j, down            Machine cursor down                                                   machine │                                                  
+                                                  │ g, home            Transcript top                                                     transcript │                                                  
+                                                  │ G, end             Transcript bottom                                                  transcript │                                                  
+                                                  │ esc                Leave the message box                                             box, branch │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Chat                                                                                             │                                                  
+                                                  │ enter              Send the message                                                          box │                                                  
+                                                  │ i                  Type a message                                                     transcript │                                                  
+                                                  │ )                  Select the next agent or run marker                                transcript │                                                  
+                                                  │ (                  Select the previous marker                                         transcript │                                                  
+                                                  │ enter              Open the selected agent marker's chat                              transcript │                                                  
+                                                  │ n                  New chat in this project                                             browsing │                                                  
+                                                  │ B                  New chat in a worktree                                               browsing │                                                  
+                                                  │ enter              Use this branch, then write the message                                branch │                                                  
+                                                  │ M                  Model for new chats                                                  browsing │                                                  
+                                                  │ s                  Show or hide settled chats                                           browsing │                                                  
+                                                  │ o                  Order and filter this list                               chats, agents, stats │                                                  
+                                                  │ tab                Next picker column or menu group                                       picker │                                                  
+                                                  │ shift+tab          Previous picker column or menu group                                   picker │                                                  
+                                                  │ 1, 2, 3, 4, 5, 6,  Choose a model by its number (1-9)                                     picker │                                                  
+                                                  │ 7, 8, 9                                                                                          │                                                  
+                                                  │ *                  Add or remove a favorite                                               picker │                                                  
+                                                  │ F                  Standard or Fast                                                       picker │                                                  
+                                                  │ U                  Ultracode on or off                                                    picker │                                                  
+                                                  │ T                  Update T3 on this machine                                              picker │                                                  
+                                                  │ R                  Answer the waiting question                                          browsing │                                                  
+                                                  │ space              Pick or unpick an option                                               picker │                                                  
+                                                  │ K                  Stop a chat's runaway process                         chats, agents, transcr… │                                                  
+                                                  │ (none)             Fallback                                                             browsing │                                                  
+                                                  │ (none)             Confirm rules.json                                                   browsing │                                                  
+                                                  │ (none)             Modes for this chat                                                  browsing │                                                  
+                                                  │ x                  Stop this run                                               transcript, chats │                                                  
+                                                  │ down               Next / command                                                          slash │                                                  
+                                                  │ up                 Previous / command                                                      slash │                                                  
+                                                  │ tab, enter         Put the / command in the box                                            slash │                                                  
+                                                  │ esc                Close the / menu, keep the text                                         slash │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ New chat in this project  browsing                                                               │                                                  
+                                                  │ s is used by Show or hide settled chats (browsing).                                              │                                                  
+                                                  │   Swap (Show or hide settled chats gets n)                                                       │                                                  
+                                                  │   Use ctrl+s                                                                                     │                                                  
+                                                  │ No alt+ keys offered: Ghostty types a character for Option+key on this keyboard. Setting         │                                                  
+                                                  │ macos-option-as-alt = true in Ghostty's config changes that.                                     │                                                  
+                                                  │   Take it anyway (Show or hide settled chats will have no key)                                   │                                                  
+                                                  │   Cancel                                                                                         │                                                  
+                                                  ╰───────────────────────────────────────────────────────────────────────────────────────── 62/197 ─╯                                                  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  enter choose  esc cancel                                                                                                                                                                     

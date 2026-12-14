@@ -1,0 +1,24 @@
+  ╭─ Modes for Add retry to the invoice sync ────────────────────────────────╮  
+  │ Applies to  this chat  ·  from this message  ·  this project             │  
+  │ Skills kept on                                                           │  
+  │ + Add a skill                                                            │  
+  │ Send modes again                             once, with your next prompt │  
+  │                                                                          │  
+  │ Context saver                                                            │  
+  │   Off        nothing cut                                                 │  
+  │   Lite       Terse replies, reports ≤150 words; COR…      5-15% estimate │  
+  │   Medium     Builders read CORE + own section + lat…     30-50% estimate │  
+  │   Harsh      Manager restarts from CORE + HANDOFF a…     45-65% estimate │  
+  │   Aggressive needs symbol reader                                         │  
+  │   Custom     depends on what you turn on                          varies │  
+  │ ✓ Auto       picked per task, named in one line                   varies │  
+  │                                                                          │  
+  │ Turns on: the agent picks per task from 12 techniques (all but Read by   │  
+  │ symbol) and starts its first reply with Context saver picks: <names, or  │  
+  │ none>. What you say you need wins; when unsure, it picks less.           │  
+  │ Downsides: picks change per task; say "full detail" to stop a cut.       │  
+  │                                                                          │  
+  │ Every level keeps: owner words verbatim; never-list tags and gates;      │  
+  ╰────────────────────────────────────────────────────────────────── 20/23 ─╯  
+ this Mac │ ~/code/billing-api │ new: claudeAgent · opus-5-5 │ ✓ done           
+ j/k move  enter set  tab applies to  x remove  esc close  ? help               

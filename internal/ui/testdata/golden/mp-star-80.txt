@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Model for new chats on this Mac ────────────────────────────────────────╮  
+  │ Providers        / Search models                       Reasoning  Opus 5 │  
+  │ Favorites        Claude Opus 5.5                 * ✓   Low               │  
+  │ Codex            Claude Sonnet 5.5               *     Medium  default ✓ │  
+  │›Claude           Claude Opus 5                   *     High              │  
+  │ Claude (Max)     Claude Haiku 4.5                      Extra High        │  
+  │ Antigravity  ✕                                         Max               │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ Claude Opus 5  Claude · claudeAgent  claude-opus-5                       │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ F Standard / Fast   U Ultracode off                    Access: set by T3 │  
+  ╰─────────────────────────────────────────────────────────────── 4 models ─╯  
+                                                                                
+ this Mac │ Claude Opus 5 added to favorites                                    
+ j/k move  tab column  enter choose  / search  * star  esc close  ? help        

@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✓ done  claudeAgent · opus-5-5        0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Could not load earlier messages.             │
+│›No project   ~/.t/scratch 27 ││ this Mac answered: ssh: connect to host      │
+│ GAMMA        ~/W/G/GAMMA   7 ││ devbox port 22: Operation timed out          │
+│ GAMMA        ~/GAMMA       1 ││ Scroll up or press g to try again.           │
+│ Gull         ~/W/G/Gull   17 ││ ── you · 09:20 ───────────────────────────── │
+╰──────────────────────────────╯│   question 020                               │
+╭─ [3] Chats  No project ──────╮│ ── claudeAgent · 09:21 ───────────────────── │
+│›✓ T3 CLI Availability    now ││   answer 021                                 │
+│ ✓ Precomputes Sample Pr…  6m ││ ── you · 09:22 ───────────────────────────── │
+│                              ││   question 022                               │
+│                              ││ ── claudeAgent · 09:23 ───────────────────── │
+│                              ││   answer 023                                 │
+│                              ││ ── you · 09:24 ───────────────────────────── │
+│                              ││   question 024                               │
+│                              ││ ── claudeAgent · 09:25 ───────────────────── │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✓ done                
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

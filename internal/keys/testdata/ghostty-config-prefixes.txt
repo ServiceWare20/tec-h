@@ -1,0 +1,5 @@
+# A made-up user Ghostty config (plan 1.2.d): prefixed keybinds act only when they can, so the key still reaches t3c.
+font-size = 13
+keybind = performable:ctrl+g=new_tab
+keybind = global:unconsumed:ctrl+o=toggle_quick_terminal
+keybind = ctrl+y=new_split:right

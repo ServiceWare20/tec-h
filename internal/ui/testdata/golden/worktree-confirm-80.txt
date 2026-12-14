@@ -1,0 +1,24 @@
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+    ╭─ Remove worktree feat-login ─────────────────────────────────────────╮    
+    │ branch feat/login                                                    │    
+    │ ~/.local/share/tec-h/worktrees/GAMMA-1a2b3c/feat-login               │    
+    │                                                                      │    
+    │ Removes this folder from disk. The branch feat/login and its commits │    
+    │ stay.                                                                │    
+    │ If the folder has uncommitted or untracked files, you are asked      │    
+    │ again.                                                               │    
+    │                                                                      │    
+    │ Remove the worktree                                                  │    
+    │ Cancel                                                               │    
+    ╰──────────────────────────────────────────────────────────────────────╯    
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ this Mac │ /Users/x/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5       
+ j/k move  enter choose  esc cancel  ? help                                     

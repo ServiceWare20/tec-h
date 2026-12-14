@@ -1,0 +1,24 @@
+╭─ [4] T3 CLI Availability ────────────────────────────────╮
+│ ✢ Working…  claudeAgent · opus-5-5        checked 0s ago │
+├──────────────────────────────────────────────────────────┤
+│ Start of chat                                            │
+│ ── unknown sender ────────────────────────────────────── │
+│   go                                                     │
+│ ── claudeAgent ───────────────────────────────────────── │
+│   working on it                                          │
+│ ◌ queued  sends when this run ends                       │
+│   Once it is green                                       │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+╰──────────────────────────────────────────────────────────╯
+╭─ [5] Message ────────────────────────────────────────────╮
+│ › Type a message                                         │
+╰──────────────────────────────────────────────────────────╯
+ this Mac │ No project │ T3 CLI A… │ ✢ Working…  ◌ 1 queued 
+ enter send  esc leave box  esc z sidebar  esc ? help       

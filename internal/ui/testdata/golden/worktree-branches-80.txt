@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Git  Graph · Branches · PRs ────────────────╮
+╰──────────────────────────────╯│ Local  3                                     │
+╭─ [2] Projects  4 ────────────╮│ * main                                    now│
+│ No project   …/.t/scratch 27 ││   feat/login                              now│
+│›GAMMA        …x/W/G/GAMMA  7 ││   old                                     now│
+│ GAMMA        /U/x/GAMMA    1 ││                                              │
+│ Gull         …/x/W/G/Gull 17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  GAMMA ───────────╮│                                              │
+│›◆ Deploy to Integration… now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+╰──────────────────────────────╯╰────────────── 3 branches  ·  checked 0s ago ─╯
+ this Mac │ /Users/x/Work/GitHub_Repo/GAMMA │ new: claudeAgent · opus-5-5       
+ enter graph of branch  D remove  { } views  ctrl+p commands  ? help  q quit    

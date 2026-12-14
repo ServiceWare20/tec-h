@@ -1,0 +1,40 @@
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                      ╭─ tec-h changed while a chat was running: was this you? ──────────────────╮                      
+                      │ ~/go/bin/tec-h changed at 17:40 while T3 CLI Availability had a turn     │                      
+                      │ running.                                                                 │                      
+                      │ was 9f2c41d0   now 41aa0e6c                                              │                      
+                      │ An update or a rebuild does this. If it was not you, something replaced  │                      
+                      │ the program that checks Guard rules.                                     │                      
+                      │                                                                          │                      
+                      │ Yes, I updated or rebuilt it                                             │                      
+                      │ No: keep the alarm                                                       │                      
+                      │                                                                          │                      
+                      │ Either way it stays in Kit › History.                                    │                      
+                      ╰──────────────────────────────────────────────────────────────────────────╯                      
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+ this Mac │ tec-h changed while a chat was running │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5                 
+ j/k move  enter choose  esc not now  ? help                                                                            

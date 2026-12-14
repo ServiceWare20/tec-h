@@ -1,0 +1,40 @@
+                                                                                                                        
+            ╭─ Modes for Add retry to the invoice sync ────────────────────────────────────────────────────╮            
+            │ Applies to  this chat  ·  from this message  ·  this project                                 │            
+            │ Skills kept on                                                                               │            
+            │ + Add a skill                                                                                │            
+            │ Send modes again                                                 once, with your next prompt │            
+            │                                                                                              │            
+            │ Context saver                                                                                │            
+            │   Off        nothing cut                                                                     │            
+            │   Lite       Terse replies, reports ≤150 words; CORE.md offered as firs…      5-15% estimate │            
+            │   Medium     Builders read CORE + own section + latest verdict only (co…     30-50% estimate │            
+            │   Harsh      Manager restarts from CORE + HANDOFF at about half context…     45-65% estimate │            
+            │   Aggressive needs symbol reader                                                             │            
+            │ ✓ Custom     5 on: Terse replies, CORE first, Scoped reads, Plan histor…              varies │            
+            │   ✓ Terse replies    Terse replies; reports of 150 words or fewer                       Lite │            
+            │   ✓ CORE first       Offer CORE.md as the first read in every brief                     Lite │            
+            │   ✓ Scoped reads     Builders read CORE.md, their own plan section and the late…      Medium │            
+            │   ✓ Plan history     plan.md keeps only the latest change block; older ones go …      Medium │            
+            │     Small CORE       CORE.md stays within 8,000 bytes, static parts first             Medium │            
+            │     Output by path   Old tool output stays out of context: keep its file path, …      Medium │            
+            │     Restart at half  The manager restarts from CORE.md and its HANDOFF file at …       Harsh │            
+            │     Short reports    Subagent reports of 80 words or fewer                             Harsh │            
+            │     Trim modes       Sticky modes trimmed to the skills the chat has used              Harsh │            
+            │   ✓ Head and tail    Long tool output cut to its head and tail; a failing comma…       Harsh │            
+            │     Diff hunks       Builders get diff hunks, not whole files                     Aggressive │            
+            │     One-line reports Reports are one line                                         Aggressive │            
+            │     Read by symbol   needs symbol reader                                                     │            
+            │   Auto       picked per task, named in one line                                       varies │            
+            │                                                                                              │            
+            │ Turns on (from Harsh): Long tool output cut to its head and tail; a failing command's error  │            
+            │ output is never cut                                                                          │            
+            │ Downsides: Cut output can hide a failure's cause                                             │            
+            │                                                                                              │            
+            │ Every level keeps: owner words verbatim; never-list tags and gates; checker, QA and          │            
+            │ tie-breaker full reads, model and effort; pasted evidence in verdicts; error output of a     │            
+            │ failing command; security and input validation; the bounded-runs rule.                       │            
+            ╰──────────────────────────────────────────────────────────────────────────────────────────────╯            
+                                                                                                                        
+ this Mac │ Head and tail on, this chat                                                                                 
+ j/k move  enter on/off  tab applies to  x remove  esc close  ? help                                                    

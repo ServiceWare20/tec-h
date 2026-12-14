@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit    
+│›● this Mac                   │╭─ Kit  Loaded · Context saver · History ──────╮
+╰──────────────────────────────╯│                                              │
+╭─ [2] Projects  4 ────────────╮│ Nothing in History yet.                      │
+│›No project   …/.t/scratch 27 ││ Fallback moves, alarms, rules confirms and   │
+│ GAMMA        …x/W/G/GAMMA  7 ││ tec-h changes show here as they happen.      │
+│ GAMMA        /U/x/GAMMA    1 ││                                              │
+│ Gull         …/x/W/G/Gull 17 ││                                              │
+╰──────────────────────────────╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✢ T3 CLI Availability    now ││                                              │
+│ ✓ Precomputes Sample Pr…  6m ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────── 0 today ─╯
+ this Mac │ /Users/x/.t3/scratch │ new: claudeAgent · opus-5-5                  
+ { } views  ctrl+p commands  ? help  q quit                                     

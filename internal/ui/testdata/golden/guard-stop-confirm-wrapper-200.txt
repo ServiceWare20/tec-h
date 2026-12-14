@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                  ╭─ Stop a process in Job colors by Sample worktrees ───────────────╮                                                                  
+                                                                  │ node  pid 48213                                                  │                                                                  
+                                                                  │ 19 GB  limit 16 GB   CPU 1240%   running 1m 12s                  │                                                                  
+                                                                  │ node --test --test-concurrency=15 test/mutation/run-mutants…     │                                                                  
+                                                                  │ in ~/Work/GitHub_Repo/Gull                                       │                                                                  
+                                                                  │ started by the wrapper below, which this chat left behind        │                                                                  
+                                                                  │                                                                  │                                                                  
+                                                                  │ wrapper  sh  pid 48200                                           │                                                                  
+                                                                  │ /bin/sh -c while :; do npm run mutants; done                     │                                                                  
+                                                                  │                                                                  │                                                                  
+                                                                  │ Stop sends SIGTERM to the wrapper sh (pid 48200), then to node   │                                                                  
+                                                                  │ (pid 48213). Stopping the wrapper ends its loop, so node does    │                                                                  
+                                                                  │ not start again. After 5 s, SIGKILL to either one still running. │                                                                  
+                                                                  │ The agent is not touched.                                        │                                                                  
+                                                                  │                                                                  │                                                                  
+                                                                  │ Stop sh and node (pids 48200, 48213)                             │                                                                  
+                                                                  │ Cancel                                                           │                                                                  
+                                                                  ╰──────────────────────────────────────────────────────────────────╯                                                                  
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ 19 GB over 16: Job colors by Sample worktr… │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                                                                      
+ j/k move  enter choose  esc cancel  ? help                                                                                                                                                             

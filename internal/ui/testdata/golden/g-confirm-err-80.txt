@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Confirm rules for billing-api ──────────────────────────────────────────╮  
+  │ ◆ Guard rules are paused in this project until you confirm.              │  
+  │ First time tec-h sees ~/code/billing-api/.tec-h/rules.json. Rules that   │  
+  │ only add blocks are trusted the first time; rules that turn something    │  
+  │ off or loosen a cap wait for you.                                        │  
+  │                                                                          │  
+  │ .tec-h/rules.json  +1  (new: no confirmed file to compare)               │  
+  │ + {"off":[{"id":"git.push-force","reason":"solo repo"}]}                 │  
+  │                                                                          │  
+  │ These rules turn off git.push-force (destructive pack). Turning it off   │  
+  │ lets agents run it again: git push --force destroys remote history. Use  │  
+  │ --force-with-lease for safer force push.                                 │  
+  │                                                                          │  
+  │ Confirm these rules                                                      │  
+  │ Not now: keep Guard rules paused here                                    │  
+  │ Couldn't confirm: rules.json changed after it was shown; review it       │  
+  │ again.                                                                   │  
+  │ Guard rules stay paused here. enter tries again.                         │  
+  ╰──────────────────────────────────────────────────────────────────────────╯  
+                                                                                
+                                                                                
+ this Mac │ Guard rules paused: confirm rules.json │ new: claudeAgent… │ ✓ done 
+ j/k move  enter choose  esc not now  ? help                                    

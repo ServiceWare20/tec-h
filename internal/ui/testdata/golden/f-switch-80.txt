@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Add retry to the invoice sync ──────────╮
+│›● this Mac                   ││ ✓ done  claude:work · opus-5-5        0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   …billing-api 27 ││ ── claude · 17:51 ────────────────────────── │
+│ GAMMA        …x/W/G/GAMMA  7 ││   Accepted and stored. Starting layout phase │
+│ GAMMA        /U/x/GAMMA    1 ││   2 for the user schedules in sequence.      │
+│ Gull         …/x/W/G/Gull 17 ││ → Moved to claude:work · opus-5-5 at 17:52   │
+╰──────────────────────────────╯│   claude hit its usage limit at 17:52; it    │
+╭─ [3] Chats  No project ──────╮│   resets at 20:53. Step 2 of 3 in Fallback.  │
+│›✓ Add retry to the invo… now ││   Shown to you only.                         │
+│ ✓ Precomputes Sample Pr…  6m ││ ── tec-h Fallback · 17:52 ────────────────── │
+│                              ││   progress, and minimize answers             │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ on claude:work since 17:52 │ new: claudeAgent · opus-5-5 │ ✓ done   
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

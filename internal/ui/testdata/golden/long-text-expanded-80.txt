@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] A very long chat title that cannot po… ─╮
+│›● this Mac                   ││ ◆ waiting for you  hermes · openrouter:deep… │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── unknown sender ────────────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   word_that_is_much_longer_than_the_width_of │
+│ GAMMA        ~/GAMMA       1 ││   _the_transcript_pane_and_must_be_broken_by │
+│ Gull         ~/W/G/Gull   17 ││   _the_wrapper_into_pieces_without_overflowi │
+╰──────────────────────────────╯│   ng                                         │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›◆ A very long chat titl… now ││ ◆ Waiting for your answer. Press R to answer │
+│                              ││ here, or w to answer in the web app or on    │
+│                              ││ your phone.                                  │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ◆ waiting for you     
+ j/k scroll  R answer  )/( markers  G end  i type  z hide sidebar  ? help       

@@ -1,0 +1,50 @@
+╭─ [1] Machine ────────────────────────────────────────────────╮  ! Chats   @ Git   # Stats   $ Apps   % Kit                                                                     No project on this Mac 
+│›● this Mac                                         reachable │╭─ Git  Graph · Branches · PRs ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+╰──────────────────────────────────────────────────────────────╯│   branch                            upstream    base            worktree                            last commit                   age│
+╭─ [2] Projects  4 ────────────────────────────────────────────╮│ Local  5                                                                                                                             │
+│›No project            ~/.t3/scratch                  27  now ││   dev                               ↑133 ↓13                    ~/W/GitHub_Repo/GAMMA-dev-nohozizo  Merge branch 'dev' of https…   1d│
+│ GAMMA                 ~/Work/GitHub_Repo/GAMMA        7  now ││ * main                              ↓1                          ~/Work/GitHub_Repo/GAMMA            Workbuilder: lura Remy ketu…   6d│
+│ GAMMA                 ~/GAMMA                         1  now ││   zosubo/main-fit-vumu-2026-12-01               main (guess)                                        Zosubo koronu ragipih main …   8d│
+│ Gull                  ~/Work/GitHub_Repo/Gull        17  now ││   RankViaAPI_branch                             main            ~/W/GitHub_Repo/GAMMA-RankViaAPI    Bireru AI Zigenuseg and AI …  17d│
+╰──────────────────────────────────────────────────────────────╯│   gazup-kison-new-features          gone        main (guess)    ~/W/GitHub_Repo/GAMMA-pejegisoko    Vacokad Zubek lamuv the guh…  17d│
+╭─ [3] Chats  No project ──────────────────────────────────────╮│                                                                                                                                      │
+│›● T3 CLI Availability                        opus-5-5    now ││ Remote  3                                                                                                                            │
+│ ✓ Precomputes Sample Previews on CPU         opus-5-5    now ││   origin/features                                                                                   Jugu subona on dev (Gologo …   1d│
+│                                                              ││   origin/dev                                                                                        Vacokad Zubek: 22 Citumu 20…   2d│
+│                                                              ││   origin/main                                                                                       Vacokad Zubek: 22 Citumu 20…   2d│
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+│                                                              ││                                                                                                                                      │
+╰───────────────────────────────────────── 1 settled, s shows ─╯╰────────────────────────────────────────────────────────────────────────────────────────────────────── 8 branches  ·  checked 0s ago ─╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ enter graph of branch  D remove  e detail  { } views  w web  r refresh  ! chats  ctrl+p commands  ? help  q quit                                                                                       

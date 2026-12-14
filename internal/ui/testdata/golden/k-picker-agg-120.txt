@@ -1,0 +1,40 @@
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+            ╭─ Modes for Add retry to the invoice sync ────────────────────────────────────────────────────╮            
+            │ Applies to  this chat  ·  from this message  ·  this project                                 │            
+            │ Skills kept on                                                                               │            
+            │ + Add a skill                                                                                │            
+            │ Send modes again                                                 once, with your next prompt │            
+            │                                                                                              │            
+            │ Context saver                                                                                │            
+            │ ✓ Off        nothing cut                                                                     │            
+            │   Lite       Terse replies, reports ≤150 words; CORE.md offered as firs…      5-15% estimate │            
+            │   Medium     Builders read CORE + own section + latest verdict only (co…     30-50% estimate │            
+            │   Harsh      Manager restarts from CORE + HANDOFF at about half context…     45-65% estimate │            
+            │   Aggressive needs symbol reader                                                             │            
+            │   Custom     depends on what you turn on                                              varies │            
+            │   Auto       picked per task, named in one line                                       varies │            
+            │                                                                                              │            
+            │ Not available until a symbol reader (serena or token-savior) passes its trial and licence    │            
+            │ check. Turns on: Code read by symbol (serena or token-savior), builders get diff hunks not   │            
+            │ whole files, one-line reports                                                                │            
+            │ Downsides: More misses and fix rounds; GPL-3.0 (serena) or MCP tool-list cost; harder        │            
+            │ debugging; can cost more than it saves on short tasks                                        │            
+            │                                                                                              │            
+            │ Every level keeps: owner words verbatim; never-list tags and gates; checker, QA and          │            
+            │ tie-breaker full reads, model and effort; pasted evidence in verdicts; error output of a     │            
+            │ failing command; security and input validation; the bounded-runs rule.                       │            
+            ╰──────────────────────────────────────────────────────────────────────────────────────────────╯            
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+ this Mac │ Aggressive needs a symbol reader; it is not available yet.                                                  
+ j/k move  enter set  tab applies to  x remove  esc close  ? help                                                       

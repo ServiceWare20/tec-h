@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] T3 CLI Availability ────────────────────╮
+│›● this Mac                   ││ ✓ done  claudeAgent · opus-5-5        0s ago │
+╰──────────────────────────────╯├──────────────────────────────────────────────┤
+╭─ [2] Projects  4 ────────────╮│ Start of chat                                │
+│›No project   ~/.t/scratch 27 ││ ── claudeAgent · 16:29 ───────────────────── │
+│ GAMMA        ~/W/G/GAMMA   7 ││   The second review passed.                  │
+│ GAMMA        ~/GAMMA       1 ││ ── claudeAgent · 16:30 ───────────────────── │
+│ Gull         ~/W/G/Gull   17 ││   Checked the clash table: 0 conflicts.      │
+╰──────────────────────────────╯│ ── claudeAgent · 16:31 ───────────────────── │
+╭─ [3] Chats  No project ──────╮│   Summary written.                           │
+│›✓ T3 CLI Availability    now ││ ── claudeAgent · 16:32 ───────────────────── │
+│ ✓ Precomputes Sample Pr…  6m ││   Plan loaded.                               │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰───────── 1 settled, s shows ─╯╰──────────────────────────────────────────────╯
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✓ done                
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

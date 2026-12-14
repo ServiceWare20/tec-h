@@ -1,0 +1,50 @@
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                  ╭─ Stop a process in Job colors by Sample worktrees ───────────────╮                                                                  
+                                                                  │ node  pid 48213                                                  │                                                                  
+                                                                  │ 19 GB  limit 16 GB   CPU 1240%   running 1m 12s                  │                                                                  
+                                                                  │ node --test --test-concurrency=15 test/mutation/run-mutants…     │                                                                  
+                                                                  │ in ~/Work/GitHub_Repo/Gull                                       │                                                                  
+                                                                  │ under claude (pid 27819), this chat's agent                      │                                                                  
+                                                                  │                                                                  │                                                                  
+                                                                  │ Stop sends SIGTERM to pid 48213 alone. After 5 s, SIGKILL if it  │                                                                  
+                                                                  │ is still running.                                                │                                                                  
+                                                                  │ The agent keeps running and sees its command end.                │                                                                  
+                                                                  │                                                                  │                                                                  
+                                                                  │ Stop node (pid 48213)                                            │                                                                  
+                                                                  │ Cancel                                                           │                                                                  
+                                                                  ╰──────────────────────────────────────────────────────────────────╯                                                                  
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+ this Mac │ 19 GB over 16: Job colors by Sample worktr… │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 │ ✢ Working…                                                                                      
+ j/k move  enter choose  esc cancel  ? help                                                                                                                                                             

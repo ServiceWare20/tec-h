@@ -1,0 +1,2 @@
+{"session_id":"s-1","transcript_path":"/tmp/home/.claude/projects/-tmp-work/s-1.jsonl","cwd":"/tmp/work","hook_event_name":"SessionStart","source":"startup"}
+{"session_id":"s-1","transcript_path":"/tmp/home/.claude/projects/-tmp-work/s-1.jsonl","cwd":"/tmp/work","prompt_id":"p1","permission_mode":"bypassPermissions","hook_event_name":"UserPromptSubmit","prompt":"go"}

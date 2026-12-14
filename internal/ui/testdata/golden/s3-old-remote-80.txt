@@ -1,0 +1,24 @@
+╭─ [1] Machine ────────────────╮╭─ [4] Jitter sorter ──────────────────────────╮
+│›● All machines               ││ ✓ done  claudeAgent · opus-5-5        0s ago │
+│ ● this Mac                   │├──────────────────────────────────────────────┤
+│ ● devbox                     ││ devbox runs an older tec-h, so senders,      │
+╰──────────────────────────────╯│ times and earlier messages are not shown.    │
+╭─ [2] Projects  11 ───────────╮│ Install the new one there.                   │
+│ GAMMA      ~/GAMMA  this Mac ││ ── unknown sender ────────────────────────── │
+│ Gull       …/G/Gull this Mac ││   cut the puzzle into 24 pieces              │
+│ GitDocs    …gitdocs this Mac ││ ── claudeAgent ───────────────────────────── │
+│ MX-Learni… …orkshop this Mac ││   Done: 24 pieces.                           │
+│ Fitness-N… …otebook this Mac ││                                              │
+│›No project …scratch devbox   ││                                              │
+╰──────────────────── 6 of 11 ─╯│                                              │
+╭─ [3] Chats  No project ──────╮│                                              │
+│›✓ Jitter sorter          now ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              ││                                              │
+│                              │╰──────────────────────────────────────────────╯
+│                              │╭─ [5] Message ────────────────────────────────╮
+│                              ││ › Type a message                             │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ devbox │ /home/x/.t3/scratch │ new: codex · gpt-6.2-sol │ ✓ done               
+ j/k scroll  )/( markers  G end  i type  tab pane  z hide sidebar  ? help       

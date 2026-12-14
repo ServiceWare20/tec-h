@@ -1,0 +1,7 @@
+{"id":1,"result":{"userAgent":"tec-h/0.177.1 (Mac OS 26.4.0; arm64) unknown (tec-h; 0)","codexHome":"/Users/example/.codex","platformFamily":"unix","platformOs":"macos"}}
+{"id":2,"result":{"thread":{"id":"thr-1","status":{"type":"idle"},"turns":[]},"model":"gpt-6-astra","modelProvider":"openai","cwd":"/tmp/project","approvalPolicy":"untrusted","approvalsReviewer":"user","sandbox":{"type":"readOnly"}}}
+{"id":3,"result":{"turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}
+{"method":"turn/started","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"notLoaded","status":"inProgress","error":null}}}
+{"method":"account/rateLimits/updated","params":{"rateLimits":{"limitId":"codex","limitName":null,"primary":{"usedPercent":50,"windowDurationMins":300,"resetsAt":1797129565},"secondary":{"usedPercent":41,"windowDurationMins":10080,"resetsAt":1797678377},"credits":null,"planType":null,"rateLimitReachedType":null}}}
+{"method":"account/rateLimits/updated","params":{"rateLimits":{"limitId":"codex_other_model","limitName":"other","primary":{"usedPercent":100,"windowDurationMins":300,"resetsAt":1797129999},"secondary":null,"credits":null,"planType":null,"rateLimitReachedType":"primary"}}}
+{"method":"turn/completed","params":{"threadId":"thr-1","turn":{"id":"turn-1","items":[],"itemsView":"summary","status":"failed","error":{"message":"You've hit your usage limit. Upgrade to Pro, or try again at Dec 20th, 2036 12:05 PM.","codexErrorInfo":"usageLimitExceeded","additionalDetails":null},"durationMs":300}}}

@@ -1,0 +1,24 @@
+  ╭─ Keys and help ──────────────────────────────────────────────────────────╮  
+  │                    on move                                               │  
+  │ ctrl+u             Usage of each subscription    lists, agents, transcr… │  
+  │ #                  Stats view                                   browsing │  
+  │ S                  Tokens column on chat and                    browsing │  
+  │                    agent rows                                            │  
+  │                                                                          │  
+  │ Views                                                                    │  
+  │ !                  Chats view                                   browsing │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ Stats view  browsing                                                     │  
+  │ S is used by Token column on or off (browsing).                          │  
+  │   Swap is off: the keys file cannot hold #.                              │  
+  │   Use ctrl+s                                                             │  
+  │   Use A                                                                  │  
+  │   Use D                                                                  │  
+  │ No alt+ keys offered: Ghostty types a character for Option+key on this   │  
+  │ keyboard. Setting macos-option-as-alt = true in Ghostty's config changes │  
+  │ that.                                                                    │  
+  │   Take it anyway (Token column on or off will have no key)               │  
+  │   Cancel                                                                 │  
+  ╰───────────────────────────────────────────────────────────────── 98/212 ─╯  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                         
+ j/k move  enter choose  esc cancel                                             

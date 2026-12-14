@@ -1,0 +1,50 @@
+                                                  ╭─ Keys and help ──────────────────────────────────────────────────────────────────────────────────╮                                                  
+                                                  │ Move                                                                                             │                                                  
+                                                  │ tab                Next panel                                                      browsing, box │                                                  
+                                                  │ shift+tab          Previous panel                                                  browsing, box │                                                  
+                                                  │ 1                  Machine panel                                                        browsing │                                                  
+                                                  │ 2                  Projects panel                                                       browsing │                                                  
+                                                  │ 3                  Chats panel                                                          browsing │                                                  
+                                                  │ 4                  Transcript                                                           browsing │                                                  
+                                                  │ 5                  Message box                                                          browsing │                                                  
+                                                  │ alt+1              Machine panel, from anywhere                                         anywhere │                                                  
+                                                  │                    Ghostty types a character for Option+1 on this keyboard; tec-h never sees     │                                                  
+                                                  │                    alt+1                                                                         │                                                  
+                                                  │ alt+2              Projects panel, from anywhere                                        anywhere │                                                  
+                                                  │                    Ghostty types a character for Option+2 on this keyboard; tec-h never sees     │                                                  
+                                                  │                    alt+2                                                                         │                                                  
+                                                  │ alt+3              Chats panel, from anywhere                                           anywhere │                                                  
+                                                  │                    Ghostty types a character for Option+3 on this keyboard; tec-h never sees     │                                                  
+                                                  │                    alt+3                                                                         │                                                  
+                                                  │ alt+4              Transcript, from anywhere                                            anywhere │                                                  
+                                                  │                    Ghostty types a character for Option+4 on this keyboard; tec-h never sees     │                                                  
+                                                  │                    alt+4                                                                         │                                                  
+                                                  │ alt+5              Message box, from anywhere                                           anywhere │                                                  
+                                                  │                    Ghostty types a character for Option+5 on this keyboard; tec-h never sees     │                                                  
+                                                  │                    alt+5                                                                         │                                                  
+                                                  │ enter              Open the selected row                                 lists, picker, git, st… │                                                  
+                                                  │ esc                Clear filter, or go back                              lists, agents, transcr… │                                                  
+                                                  │ k, up              Machine cursor up                                                     machine │                                                  
+                                                  │ j, down            Machine cursor down                                                   machine │                                                  
+                                                  │ g, home            Transcript top                                                     transcript │                                                  
+                                                  │ G, end             Transcript bottom                                                  transcript │                                                  
+                                                  │ esc                Leave the message box                                             box, branch │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  │ Chat                                                                                             │                                                  
+                                                  │ enter              Send the message                                                          box │                                                  
+                                                  │ i                  Type a message                                                     transcript │                                                  
+                                                  │ )                  Select the next agent or run marker                                transcript │                                                  
+                                                  │ (                  Select the previous marker                                         transcript │                                                  
+                                                  │ enter              Open the selected agent marker's chat                              transcript │                                                  
+                                                  │ n                  New chat in this project                                             browsing │                                                  
+                                                  │ B                  New chat in a worktree                                               browsing │                                                  
+                                                  │ enter              Use this branch, then write the message                                branch │                                                  
+                                                  │ M                  Model for new chats                                                  browsing │                                                  
+                                                  │ s                  Show or hide settled chats                                           browsing │                                                  
+                                                  │ o                  Order and filter this list                               chats, agents, stats │                                                  
+                                                  ├──────────────────────────────────────────────────────────────────────────────────────────────────┤                                                  
+                                                  │ chat.new  default n                                                                              │                                                  
+                                                  │                                                                                                  │                                                  
+                                                  ╰───────────────────────────────────────────────────────────────────────────────────────── 43/197 ─╯                                                  
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5                                                                                                                                                 
+ j/k move  enter change key  backspace default key  pgdown page  ?/esc close                                                                                                                            

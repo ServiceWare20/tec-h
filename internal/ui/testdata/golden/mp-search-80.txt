@@ -1,0 +1,24 @@
+                                                                                
+  ╭─ Model for new chats on this Mac ────────────────────────────────────────╮  
+  │ Providers        / son                                 Reasoning Sonnet… │  
+  │›Favorites        3 Claude Sonnet 5.5  Claude           Low               │  
+  │ Codex                                                  Medium  default ✓ │  
+  │ Claude                                                 High              │  
+  │ Claude (Max)                                           Extra High        │  
+  │ Antigravity  ✕                                         Max               │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  │                                                                          │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ Claude Sonnet 5.5  Claude · claudeAgent  claude-sonnet-5-5               │  
+  ├──────────────────────────────────────────────────────────────────────────┤  
+  │ U Ultracode off                                        Access: set by T3 │  
+  ╰───────────────────────────────────────────────────────────────── 1 of 5 ─╯  
+                                                                                
+ this Mac │ ~/.t3/scratch │ new: claudeAgent · opus-5-5 · medium                
+ enter keep  esc clear filter  esc ? help  ctrl+c quit                          
